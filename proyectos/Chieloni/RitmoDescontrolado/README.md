@@ -31,9 +31,9 @@ The linked gameplay video is the available demonstration. The public repository 
 
 Demostración proporcionada por la autora. / Demonstration provided by the contributor.
 
-<p>
-  <a href="https://youtu.be/FkVBnXNqU3s"><img src="../../../.github/assets/demo-video.png" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Ritmo Descontrolado"></a><br>
-  <a href="https://youtu.be/FkVBnXNqU3s">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="https://youtu.be/FkVBnXNqU3s"><img src="../../../.github/assets/demo-video.png" width="480" alt="Miniatura del video de Ritmo Descontrolado"></a><br>
+  <a href="https://youtu.be/FkVBnXNqU3s"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Documentation gaps / Pendientes:** source code, reproducible build, authorized full screenshots, detailed credits and license references, and IAS/CI/AI-use records where required by the course.

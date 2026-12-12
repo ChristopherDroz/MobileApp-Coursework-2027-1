@@ -1,6 +1,11 @@
 # JulioCesarCaballero · Portafolio DAMN 2027-1
 
-IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/JulioCesarCaballero)
+<p align="center"><img src="docs/img/edutycoon-banner.svg" width="760" alt="Banner original de EduTycoon"></p>
+
+<p align="center">
+  <a href="https://github.com/JulioCesarCaballero"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub"></a>
+  <a href="../../README.es.md#catálogo-del-semestre"><img src="https://img.shields.io/static/v1?label=&amp;message=Cat%C3%A1logo%20DAMN&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Catálogo DAMN"></a>
+</p>
 
 ## EduTycoon
 
@@ -8,24 +13,43 @@ IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/J
 
 **EN.** An isometric campus management game for Android. Julio contributed the day and night cycle, decision events, purchase rules, autosave, and CI integration.
 
-[Ficha del proyecto](README.md#detalle-técnico) · [PR #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20%2B%20libGDX&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin + libGDX">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Android%201.4&amp;color=237D52&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android 1.4">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=37%20pruebas&amp;color=21813D&amp;style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="37 pruebas">
+</p>
 
-**Video demostrativo / Demo video**
+<p align="center">
+  <a href="README.md#detalle-técnico"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — EduTycoon"></a><br>
-  <a href="https://youtu.be/moZpKvzN_bs">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2313&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #13"></a>
+</p>
+
+**Video / Demo**
+
+<p align="center">
+  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/maxresdefault.jpg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
+  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas / Screenshots**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="docs/img/dn-03-night-lights.jpg"><img src="docs/img/dn-03-night-lights.jpg" width="148" loading="lazy" alt="Luces del campus de noche"></a><br><sub>Luces del campus de noche</sub></td>
-    <td align="center" valign="top"><a href="docs/img/de-01-decision-event.jpg"><img src="docs/img/de-01-decision-event.jpg" width="148" loading="lazy" alt="Evento de decisión"></a><br><sub>Evento de decisión</sub></td>
-    <td align="center" valign="top"><a href="docs/img/pc-01-building-window.jpg"><img src="docs/img/pc-01-building-window.jpg" width="148" loading="lazy" alt="Compra bloqueada por saldo"></a><br><sub>Compra bloqueada por saldo</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="docs/img/dn-03-night-lights.jpg"><img src="docs/img/dn-03-night-lights.jpg" width="720" alt="Luces del campus de noche"></a><br>
+  <sub>Luces del campus de noche</sub>
+</p>
+
+<p align="center">
+  <a href="docs/img/de-01-decision-event.jpg"><img src="docs/img/de-01-decision-event.jpg" width="720" alt="Evento de decisión"></a><br>
+  <sub>Evento de decisión</sub>
+</p>
+
+<p align="center">
+  <a href="docs/img/pc-01-building-window.jpg"><img src="docs/img/pc-01-building-window.jpg" width="720" alt="Compra bloqueada por saldo"></a><br>
+  <sub>Compra bloqueada por saldo</sub>
+</p>
 
 ## Detalle técnico
 

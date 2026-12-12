@@ -1,6 +1,9 @@
 # Javier-Gamez · Portafolio DAMN 2027-1
 
-IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/Javier-Gamez)
+<p align="center">
+  <a href="https://github.com/Javier-Gamez"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub"></a>
+  <a href="../../README.es.md#catálogo-del-semestre"><img src="https://img.shields.io/static/v1?label=&amp;message=Cat%C3%A1logo%20DAMN&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Catálogo DAMN"></a>
+</p>
 
 ## EduTycoon
 
@@ -8,24 +11,37 @@ IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/J
 
 **EN.** Physical-device QA and AI-use disclosure for the rival difficulty change.
 
-[Ficha del proyecto](edu-tycoon/README.md) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10)
+<p align="center">
+  <a href="edu-tycoon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+</p>
 
-**Video demostrativo / Demo video**
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/10"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2310&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #10"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — EduTycoon"></a><br>
-  <a href="https://youtu.be/24CzgLC0EOA">▶ Ver video demostrativo</a>
+**Video / Demo**
+
+<p align="center">
+  <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/maxresdefault.jpg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
+  <a href="https://youtu.be/24CzgLC0EOA"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas / Screenshots**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="edu-tycoon/docs/img/01_selector_dificultad.jpg"><img src="edu-tycoon/docs/img/01_selector_dificultad.jpg" width="148" loading="lazy" alt="Selector de dificultad"></a><br><sub>Selector de dificultad</sub></td>
-    <td align="center" valign="top"><a href="edu-tycoon/docs/img/02_inteligencia_rival.jpg"><img src="edu-tycoon/docs/img/02_inteligencia_rival.jpg" width="148" loading="lazy" alt="Panel del rival"></a><br><sub>Panel del rival</sub></td>
-    <td align="center" valign="top"><a href="edu-tycoon/docs/img/04_guardar_partida.jpg"><img src="edu-tycoon/docs/img/04_guardar_partida.jpg" width="148" loading="lazy" alt="Guardado de partida"></a><br><sub>Guardado de partida</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="edu-tycoon/docs/img/01_selector_dificultad.jpg"><img src="edu-tycoon/docs/img/01_selector_dificultad.jpg" width="720" alt="Selector de dificultad"></a><br>
+  <sub>Selector de dificultad</sub>
+</p>
+
+<p align="center">
+  <a href="edu-tycoon/docs/img/02_inteligencia_rival.jpg"><img src="edu-tycoon/docs/img/02_inteligencia_rival.jpg" width="720" alt="Panel del rival"></a><br>
+  <sub>Panel del rival</sub>
+</p>
+
+<p align="center">
+  <a href="edu-tycoon/docs/img/04_guardar_partida.jpg"><img src="edu-tycoon/docs/img/04_guardar_partida.jpg" width="720" alt="Guardado de partida"></a><br>
+  <sub>Guardado de partida</sub>
+</p>
 
 ## Agenda IA
 
@@ -33,21 +49,35 @@ IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/J
 
 **EN.** Assistant tools for editing or deleting notes and viewing pending reminders.
 
-[Ficha del proyecto](agenda-ia/README.md) · [PR #7](https://github.com/jesusGoliat/Agenda_AI/pull/7) · [PR #8](https://github.com/jesusGoliat/Agenda_AI/pull/8)
+<p align="center">
+  <a href="agenda-ia/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+</p>
 
-**Video demostrativo / Demo video**
+<p align="center">
+  <a href="https://github.com/jesusGoliat/Agenda_AI/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #7"></a>
+  <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #8"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Agenda IA"></a><br>
-  <a href="https://youtu.be/D8VQOgi1uKE">▶ Ver video demostrativo</a>
+**Video / Demo**
+
+<p align="center">
+  <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/maxresdefault.jpg" width="480" alt="Miniatura del video de Agenda IA"></a><br>
+  <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas / Screenshots**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="agenda-ia/docs/img/01_plan_tres_acciones.jpg"><img src="agenda-ia/docs/img/01_plan_tres_acciones.jpg" width="148" loading="lazy" alt="Plan de tres acciones"></a><br><sub>Plan de tres acciones</sub></td>
-    <td align="center" valign="top"><a href="agenda-ia/docs/img/02_resultado_confirmado.jpg"><img src="agenda-ia/docs/img/02_resultado_confirmado.jpg" width="148" loading="lazy" alt="Resultado de la ejecución"></a><br><sub>Resultado de la ejecución</sub></td>
-    <td align="center" valign="top"><a href="agenda-ia/docs/img/04_recordatorios_pendientes.jpg"><img src="agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="148" loading="lazy" alt="Recordatorios pendientes"></a><br><sub>Recordatorios pendientes</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="agenda-ia/docs/img/01_plan_tres_acciones.jpg"><img src="agenda-ia/docs/img/01_plan_tres_acciones.jpg" width="300" alt="Plan de tres acciones"></a><br>
+  <sub>Plan de tres acciones</sub>
+</p>
+
+<p align="center">
+  <a href="agenda-ia/docs/img/02_resultado_confirmado.jpg"><img src="agenda-ia/docs/img/02_resultado_confirmado.jpg" width="300" alt="Resultado de la ejecución"></a><br>
+  <sub>Resultado de la ejecución</sub>
+</p>
+
+<p align="center">
+  <a href="agenda-ia/docs/img/04_recordatorios_pendientes.jpg"><img src="agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="300" alt="Recordatorios pendientes"></a><br>
+  <sub>Recordatorios pendientes</sub>
+</p>

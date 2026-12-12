@@ -23,35 +23,55 @@ La [Actividad 6. Entrega final de proyectos y pruebas cerradas](ACTIVIDAD_06.md)
 
 ## Catálogo del semestre
 
-Abre un portafolio para ver su descripción, sus videos y sus capturas. Selecciona una miniatura para abrir el video o la captura original.
+Abre un portafolio para ver sus fichas, videos y capturas. Puedes ampliar cada captura al seleccionarla.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
 
-[Portafolio completo](proyectos/Chieloni/README.md)
+<p align="center">
+  <a href="proyectos/Chieloni/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=713BB5&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio"></a>
+</p>
 
 ### Freedom Knight
 
 Prototipo del primer capítulo del modo historia en Godot 4, con combate, objetivos y progresión.
 
-[Ficha del proyecto](proyectos/Chieloni/FreedomKnight/README.md) · [PR #11](https://github.com/gabrielhuav/Freedom-Knight/pull/11)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Godot%204&amp;color=236B9A&amp;style=flat-square&amp;logo=godotengine&amp;logoColor=white" alt="Godot 4">
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="proyectos/Chieloni/FreedomKnight/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=713BB5&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/Chieloni/FreedomKnight"><img src="https://img.shields.io/static/v1?label=&amp;message=C%C3%B3digo%20y%20documentaci%C3%B3n&amp;color=713BB5&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código y documentación"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver video · portada con boceto — Freedom Knight"></a><br>
-  <a href="https://youtu.be/Wf9zA7XW_Wg">▶ Ver video · portada con boceto</a>
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/11"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2311&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #11"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="480" alt="Miniatura del video de Freedom Knight"></a><br>
+  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20%C2%B7%20portada%20con%20boceto&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video · portada con boceto"></a>
 </p>
 
 **Bocetos de diseño**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg" width="148" loading="lazy" alt="Introducción de la historia"></a><br><sub>Introducción de la historia</sub></td>
-    <td align="center" valign="top"><a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="148" loading="lazy" alt="Diseño de la pantalla de juego"></a><br><sub>Diseño de la pantalla de juego</sub></td>
-    <td align="center" valign="top"><a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg" width="148" loading="lazy" alt="Cierre propuesto de la etapa"></a><br><sub>Cierre propuesto de la etapa</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg" width="720" alt="Introducción de la historia"></a><br>
+  <sub>Introducción de la historia</sub>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="720" alt="Diseño de la pantalla de juego"></a><br>
+  <sub>Diseño de la pantalla de juego</sub>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg" width="720" alt="Cierre propuesto de la etapa"></a><br>
+  <sub>Cierre propuesto de la etapa</sub>
+</p>
 
 _Bocetos de Chieloni. Las capturas de ejecución siguen pendientes._
 
@@ -59,13 +79,20 @@ _Bocetos de Chieloni. Las capturas de ejecución siguen pendientes._
 
 Juego musical 2D original en Godot 4, con cuatro jefes, batallas de ritmo y controles táctiles.
 
-[Ficha del proyecto](proyectos/Chieloni/RitmoDescontrolado/README.md)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Godot%204&amp;color=236B9A&amp;style=flat-square&amp;logo=godotengine&amp;logoColor=white" alt="Godot 4">
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="proyectos/Chieloni/RitmoDescontrolado/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=B91D6E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/Chieloni/RitmoDescontrolado"><img src="https://img.shields.io/static/v1?label=&amp;message=C%C3%B3digo%20y%20documentaci%C3%B3n&amp;color=B91D6E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código y documentación"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/FkVBnXNqU3s"><img src=".github/assets/demo-video.png" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Ritmo Descontrolado"></a><br>
-  <a href="https://youtu.be/FkVBnXNqU3s">▶ Ver video demostrativo</a>
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/FkVBnXNqU3s"><img src=".github/assets/demo-video.png" width="480" alt="Miniatura del video de Ritmo Descontrolado"></a><br>
+  <a href="https://youtu.be/FkVBnXNqU3s"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 _Las capturas de ejecución siguen pendientes._
@@ -75,189 +102,318 @@ _Las capturas de ejecución siguen pendientes._
 <details>
 <summary><b>Gera120312</b> · Freedom Knight · Politécnico Open World (POW) · Torre Pixel</summary>
 
-[Portafolio completo](proyectos/Gera120312/README.md)
+<p align="center"><img src="proyectos/Gera120312/docs/img/banner.svg" width="760" alt="Banner original del portafolio de Gera120312"></p>
+
+<p align="center">
+  <a href="proyectos/Gera120312/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio"></a>
+</p>
 
 ### Freedom Knight
 
 Modo historia con tres capítulos, guardianes, botín e inventario para el juego de acción 2D en Godot.
 
-[Ficha del proyecto](proyectos/Gera120312/freedom-knight/README.md) · [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12) · [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Godot%204&amp;color=236B9A&amp;style=flat-square&amp;logo=godotengine&amp;logoColor=white" alt="Godot 4">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Android&amp;color=237D52&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android">
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="proyectos/Gera120312/freedom-knight/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/gabrielhuav/Freedom-Knight"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Freedom Knight"></a><br>
-  <a href="https://youtu.be/pWk3d_x1iHk">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/12"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2312&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #12"></a>
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/2"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%232&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/maxresdefault.jpg" width="480" alt="Miniatura del video de Freedom Knight"></a><br>
+  <a href="https://youtu.be/pWk3d_x1iHk"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg" width="148" loading="lazy" alt="Inicio de la historia con Aldric"></a><br><sub>Inicio de la historia con Aldric</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg" width="148" loading="lazy" alt="Combate con Ascuarión"></a><br><sub>Combate con Ascuarión</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="148" loading="lazy" alt="Inventario y equipo"></a><br><sub>Inventario y equipo</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/Gera120312/freedom-knight/docs/img/historia_04_dialogo_aldric.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/historia_04_dialogo_aldric.jpg" width="720" alt="Inicio de la historia con Aldric"></a><br>
+  <sub>Inicio de la historia con Aldric</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Gera120312/freedom-knight/docs/img/historia_11_dragon_ascuarion.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/historia_11_dragon_ascuarion.jpg" width="720" alt="Combate con Ascuarión"></a><br>
+  <sub>Combate con Ascuarión</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Gera120312/freedom-knight/docs/img/inventario_01.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/inventario_01.jpg" width="720" alt="Inventario y equipo"></a><br>
+  <sub>Inventario y equipo</sub>
+</p>
 
 ### Politécnico Open World (POW)
 
 Corrección en español e inglés de la indicación del botón de ataque del modo historia.
 
-[Ficha del proyecto](proyectos/Gera120312/politecnico-open-world/README.md) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20Multiplatform&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin Multiplatform">
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="proyectos/Gera120312/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio"></a>
+</p>
 
-<p>
-  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Politécnico Open World (POW)"></a><br>
-  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23161&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #161"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="480" alt="Miniatura del video de Politécnico Open World (POW)"></a><br>
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=226D91&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg" width="148" loading="lazy" alt="Indicación anterior"></a><br><sub>Indicación anterior</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="148" loading="lazy" alt="Corrección en español"></a><br><sub>Corrección en español</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg" width="148" loading="lazy" alt="Corrección en inglés"></a><br><sub>Corrección en inglés</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/Gera120312/politecnico-open-world/docs/img/01_antes_hud.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/01_antes_hud.jpg" width="720" alt="Indicación anterior"></a><br>
+  <sub>Indicación anterior</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="720" alt="Corrección en español"></a><br>
+  <sub>Corrección en español</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg" width="720" alt="Corrección en inglés"></a><br>
+  <sub>Corrección en inglés</sub>
+</p>
 
 ### Torre Pixel
 
 Juego de plataformas verticales con Flutter y Flame que se controla inclinando el teléfono.
 
-[Ficha del proyecto](proyectos/Gera120312/torre-pixel/README.md)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Flutter&amp;color=2562A7&amp;style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Flame&amp;color=A64129&amp;style=flat-square" alt="Flame">
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="proyectos/Gera120312/torre-pixel/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Torre Pixel"></a><br>
-  <a href="https://youtu.be/3xWv-lUZhpg">▶ Ver video demostrativo</a>
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/maxresdefault.jpg" width="480" alt="Miniatura del video de Torre Pixel"></a><br>
+  <a href="https://youtu.be/3xWv-lUZhpg"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="148" loading="lazy" alt="Tienda de aspectos"></a><br><sub>Tienda de aspectos</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="148" loading="lazy" alt="Murciélago y resorte"></a><br><sub>Murciélago y resorte</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="148" loading="lazy" alt="Nuevo récord"></a><br><sub>Nuevo récord</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="300" alt="Tienda de aspectos"></a><br>
+  <sub>Tienda de aspectos</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="300" alt="Murciélago y resorte"></a><br>
+  <sub>Murciélago y resorte</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="300" alt="Nuevo récord"></a><br>
+  <sub>Nuevo récord</sub>
+</p>
 
 </details>
 
 <details>
 <summary><b>Javier-Gamez</b> · EduTycoon · Agenda IA</summary>
 
-[Portafolio completo](proyectos/Javier-Gamez/README.md)
+<p align="center">
+  <a href="proyectos/Javier-Gamez/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio"></a>
+</p>
 
 ### EduTycoon
 
 Pruebas en un celular físico y declaración de uso de IA para el cambio de dificultad del rival.
 
-[Ficha del proyecto](proyectos/Javier-Gamez/edu-tycoon/README.md) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10)
+<p align="center">
+  <a href="proyectos/Javier-Gamez/edu-tycoon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/10"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2310&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #10"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — EduTycoon"></a><br>
-  <a href="https://youtu.be/24CzgLC0EOA">▶ Ver video demostrativo</a>
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/maxresdefault.jpg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
+  <a href="https://youtu.be/24CzgLC0EOA"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg" width="148" loading="lazy" alt="Selector de dificultad"></a><br><sub>Selector de dificultad</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg" width="148" loading="lazy" alt="Panel del rival"></a><br><sub>Panel del rival</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg" width="148" loading="lazy" alt="Guardado de partida"></a><br><sub>Guardado de partida</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg" width="720" alt="Selector de dificultad"></a><br>
+  <sub>Selector de dificultad</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg" width="720" alt="Panel del rival"></a><br>
+  <sub>Panel del rival</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg" width="720" alt="Guardado de partida"></a><br>
+  <sub>Guardado de partida</sub>
+</p>
 
 ### Agenda IA
 
 Herramientas del asistente para editar y eliminar notas, y consultar recordatorios pendientes.
 
-[Ficha del proyecto](proyectos/Javier-Gamez/agenda-ia/README.md) · [PR #7](https://github.com/jesusGoliat/Agenda_AI/pull/7) · [PR #8](https://github.com/jesusGoliat/Agenda_AI/pull/8)
+<p align="center">
+  <a href="proyectos/Javier-Gamez/agenda-ia/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="https://github.com/jesusGoliat/Agenda_AI/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #7"></a>
+  <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #8"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Agenda IA"></a><br>
-  <a href="https://youtu.be/D8VQOgi1uKE">▶ Ver video demostrativo</a>
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/maxresdefault.jpg" width="480" alt="Miniatura del video de Agenda IA"></a><br>
+  <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg" width="148" loading="lazy" alt="Plan de tres acciones"></a><br><sub>Plan de tres acciones</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg" width="148" loading="lazy" alt="Resultado de la ejecución"></a><br><sub>Resultado de la ejecución</sub></td>
-    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="148" loading="lazy" alt="Recordatorios pendientes"></a><br><sub>Recordatorios pendientes</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg" width="300" alt="Plan de tres acciones"></a><br>
+  <sub>Plan de tres acciones</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg" width="300" alt="Resultado de la ejecución"></a><br>
+  <sub>Resultado de la ejecución</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="300" alt="Recordatorios pendientes"></a><br>
+  <sub>Recordatorios pendientes</sub>
+</p>
 
 </details>
 
 <details>
 <summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
 
-[Portafolio completo](proyectos/JulioCesarCaballero/README.md)
+<p align="center"><img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-banner.svg" width="760" alt="Banner original de EduTycoon"></p>
+
+<p align="center">
+  <a href="proyectos/JulioCesarCaballero/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio"></a>
+</p>
 
 ### EduTycoon
 
 Juego isométrico de gestión universitaria para Android. Julio aportó el ciclo día y noche, eventos de decisión, reglas de compra, autoguardado y la integración con CI.
 
-[Ficha del proyecto](proyectos/JulioCesarCaballero/README.md#detalle-técnico) · [PR #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20%2B%20libGDX&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin + libGDX">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Android%201.4&amp;color=237D52&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android 1.4">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=37%20pruebas&amp;color=21813D&amp;style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="37 pruebas">
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="proyectos/JulioCesarCaballero/README.md#detalle-técnico"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — EduTycoon"></a><br>
-  <a href="https://youtu.be/moZpKvzN_bs">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2313&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #13"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/maxresdefault.jpg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
+  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg" width="148" loading="lazy" alt="Luces del campus de noche"></a><br><sub>Luces del campus de noche</sub></td>
-    <td align="center" valign="top"><a href="proyectos/JulioCesarCaballero/docs/img/de-01-decision-event.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/de-01-decision-event.jpg" width="148" loading="lazy" alt="Evento de decisión"></a><br><sub>Evento de decisión</sub></td>
-    <td align="center" valign="top"><a href="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="148" loading="lazy" alt="Compra bloqueada por saldo"></a><br><sub>Compra bloqueada por saldo</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg" width="720" alt="Luces del campus de noche"></a><br>
+  <sub>Luces del campus de noche</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/JulioCesarCaballero/docs/img/de-01-decision-event.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/de-01-decision-event.jpg" width="720" alt="Evento de decisión"></a><br>
+  <sub>Evento de decisión</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="720" alt="Compra bloqueada por saldo"></a><br>
+  <sub>Compra bloqueada por saldo</sub>
+</p>
 
 </details>
 
 <details>
 <summary><b>LEXI: Práctica Dual</b> · NyaSanchez · Angelricardotgc · GoldPanter21 · Lexi · POW</summary>
 
-Portafolios del equipo · [NyaSanchez](proyectos/NyaSanchez/README.md) · [Angelricardotgc](proyectos/Angelricardotgc/README.md) · [GoldPanter21](proyectos/GoldPanter21/README.md)
+<p align="center">
+  <a href="proyectos/NyaSanchez/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=NyaSanchez&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="NyaSanchez"></a>
+  <a href="proyectos/Angelricardotgc/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Angelricardotgc&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Angelricardotgc"></a>
+  <a href="proyectos/GoldPanter21/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=GoldPanter21&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GoldPanter21"></a>
+</p>
 
 ### Lexi
 
 Juego Android de vocabulario inglés y español, hecho con Jetpack Compose y Room.
 
-[Ficha de NyaSanchez](proyectos/NyaSanchez/lexi-android/README.md) · [Ficha de Angelricardotgc](proyectos/Angelricardotgc/lexi-android/README.md) · [Ficha de GoldPanter21](proyectos/GoldPanter21/lexi/README.md)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Jetpack%20Compose&amp;color=653FBC&amp;style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Room&amp;color=237D52&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Room">
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="proyectos/NyaSanchez/lexi-android/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20NyaSanchez&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de NyaSanchez"></a>
+  <a href="proyectos/Angelricardotgc/lexi-android/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20Angelricardotgc&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de Angelricardotgc"></a>
+  <a href="proyectos/GoldPanter21/lexi/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20GoldPanter21&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de GoldPanter21"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/zM1knQq__Vo"><img src="https://i.ytimg.com/vi/zM1knQq__Vo/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver demo de Lexi — Lexi"></a><br>
-  <a href="https://youtu.be/zM1knQq__Vo">▶ Ver demo de Lexi</a>
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/zM1knQq__Vo"><img src="https://i.ytimg.com/vi/zM1knQq__Vo/maxresdefault.jpg" width="480" alt="Miniatura del video de Lexi"></a><br>
+  <a href="https://youtu.be/zM1knQq__Vo"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20demo%20de%20Lexi&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver demo de Lexi"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg" width="148" loading="lazy" alt="Tutorial inicial"></a><br><sub>Tutorial inicial</sub></td>
-    <td align="center" valign="top"><a href="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg"><img src="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg" width="148" loading="lazy" alt="Selector de nivel"></a><br><sub>Selector de nivel</sub></td>
-    <td align="center" valign="top"><a href="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg" width="148" loading="lazy" alt="Resultado y ejemplo bilingüe"></a><br><sub>Resultado y ejemplo bilingüe</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg" width="300" alt="Tutorial inicial"></a><br>
+  <sub>Tutorial inicial</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg"><img src="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg" width="300" alt="Selector de nivel"></a><br>
+  <sub>Selector de nivel</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg" width="300" alt="Resultado y ejemplo bilingüe"></a><br>
+  <sub>Resultado y ejemplo bilingüe</sub>
+</p>
 
 _Capturas de GoldPanter21 y NyaSanchez._
 
@@ -265,200 +421,317 @@ _Capturas de GoldPanter21 y NyaSanchez._
 
 Aportaciones del equipo a la galería, las voces y los subtítulos del videojuego.
 
-[Ficha de NyaSanchez](proyectos/NyaSanchez/PolitecnicoOpenWorld/README.md) · [Ficha de Angelricardotgc](proyectos/Angelricardotgc/politecnico-open-world/README.md) · [Ficha de GoldPanter21](proyectos/GoldPanter21/politecnico-open-world/README.md)
+<p align="center">
+  <a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20NyaSanchez&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de NyaSanchez"></a>
+  <a href="proyectos/Angelricardotgc/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20Angelricardotgc&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de Angelricardotgc"></a>
+  <a href="proyectos/GoldPanter21/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20GoldPanter21&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de GoldPanter21"></a>
+</p>
 
-**Video demostrativo**
+**Video**
 
-<p>
-  <a href="https://youtu.be/FmPemoPHijw"><img src="https://i.ytimg.com/vi/FmPemoPHijw/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver demo de POW — Politécnico Open World (POW)"></a><br>
-  <a href="https://youtu.be/FmPemoPHijw">▶ Ver demo de POW</a>
+<p align="center">
+  <a href="https://youtu.be/FmPemoPHijw"><img src="https://i.ytimg.com/vi/FmPemoPHijw/maxresdefault.jpg" width="480" alt="Miniatura del video de Politécnico Open World (POW)"></a><br>
+  <a href="https://youtu.be/FmPemoPHijw"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20demo%20de%20POW&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver demo de POW"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png" width="148" loading="lazy" alt="Menú de Coleccionables"></a><br><sub>Menú de Coleccionables</sub></td>
-    <td align="center" valign="top"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png" width="148" loading="lazy" alt="Catálogo de peleadores"></a><br><sub>Catálogo de peleadores</sub></td>
-    <td align="center" valign="top"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png" width="148" loading="lazy" alt="Visor de imágenes"></a><br><sub>Visor de imágenes</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png" width="300" alt="Menú de Coleccionables"></a><br>
+  <sub>Menú de Coleccionables</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png" width="300" alt="Catálogo de peleadores"></a><br>
+  <sub>Catálogo de peleadores</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png" width="300" alt="Visor de imágenes"></a><br>
+  <sub>Visor de imágenes</sub>
+</p>
 
 _Capturas de NyaSanchez de la compilación de prueba v1.0.0.21._
 
 </details>
 
 <details>
-<summary><b>ManuelAAM</b> · EduTycoon</summary>
+<summary><b>ManuelAAM</b> · EduTycoon · HUD · Vice City · Rework 60 FPS</summary>
 
-[Portafolio completo](proyectos/ManuelAAM/README.md)
+<p align="center"><a href="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/01_vice_city_buckme_burbujas.jpg"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/01_vice_city_buckme_burbujas.jpg" width="760" alt="Juego con el tema Vice City de EduTycoon"></a></p>
+
+<p align="center">
+  <a href="proyectos/ManuelAAM/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=7B208F&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio"></a>
+</p>
 
 ### EduTycoon
 
 Juego de gestión universitaria para Android. Manuel creó el HUD interactivo, el tema secreto de Vice City y mejoras de cámara y renderizado del campus.
 
-[HUD interactivo](proyectos/ManuelAAM/edutycoon-interactive-hud/README.md) · [Tema Vice City](proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/README.md) · [Optimización del campus](proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/README.md) · [PR #25](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25) · [PR #27](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27) · [PR #29](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29)
-
-**Videos demostrativos**
-
-<p>
-  <a href="https://youtu.be/izY2RKLvMDo"><img src="https://i.ytimg.com/vi/izY2RKLvMDo/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver tema Vice City — EduTycoon"></a><br>
-  <a href="https://youtu.be/izY2RKLvMDo">▶ Ver tema Vice City</a>
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%202.2.10&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin 2.2.10">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=libGDX%201.14.0&amp;color=B13E3D&amp;style=flat-square" alt="libGDX 1.14.0">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=CI%2065%2F65&amp;color=21813D&amp;style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="CI 65/65">
 </p>
 
-<p>
-  <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://i.ytimg.com/vi/EXZPWsRJTgE/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver HUD y optimización — EduTycoon"></a><br>
-  <a href="https://youtu.be/EXZPWsRJTgE">▶ Ver HUD y optimización</a>
+<p align="center">
+  <a href="proyectos/ManuelAAM/edutycoon-interactive-hud/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=HUD%20interactivo&amp;color=7B208F&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="HUD interactivo"></a>
+  <a href="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Tema%20Vice%20City&amp;color=B42376&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Tema Vice City"></a>
+  <a href="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Optimizaci%C3%B3n%20del%20campus&amp;color=14766D&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Optimización del campus"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2325&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #25"></a>
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2327&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #27"></a>
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2329&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #29"></a>
+</p>
+
+**Videos**
+
+<p align="center">
+  <a href="https://youtu.be/izY2RKLvMDo"><img src="https://i.ytimg.com/vi/izY2RKLvMDo/maxresdefault.jpg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
+  <a href="https://youtu.be/izY2RKLvMDo"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20Easter%20Egg%20Vice%20City&amp;color=7B208F&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver Easter Egg Vice City"></a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://i.ytimg.com/vi/EXZPWsRJTgE/maxresdefault.jpg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
+  <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20Rework%2060%20FPS%20y%20HUD&amp;color=2EA44F&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver Rework 60 FPS y HUD"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg"><img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg" width="148" loading="lazy" alt="Monedas animadas y HUD"></a><br><sub>Monedas animadas y HUD</sub></td>
-    <td align="center" valign="top"><a href="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/02_vice_city_recoleccion_buckme.jpg"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/02_vice_city_recoleccion_buckme.jpg" width="148" loading="lazy" alt="Recolección de BuckMe"></a><br><sub>Recolección de BuckMe</sub></td>
-    <td align="center" valign="top"><a href="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/02_despues_terreno_sims3.jpg"><img src="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/02_despues_terreno_sims3.jpg" width="148" loading="lazy" alt="Campus con terreno actualizado"></a><br><sub>Campus con terreno actualizado</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg"><img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg" width="720" alt="HUD interactivo y monedas animadas"></a><br>
+  <sub>HUD interactivo y monedas animadas</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/02_vice_city_recoleccion_buckme.jpg"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/02_vice_city_recoleccion_buckme.jpg" width="720" alt="Tema Vice City y recolección de BuckMe"></a><br>
+  <sub>Tema Vice City y recolección de BuckMe</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/02_despues_terreno_sims3.jpg"><img src="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/02_despues_terreno_sims3.jpg" width="720" alt="Rediseño del terreno y cámara del campus"></a><br>
+  <sub>Rediseño del terreno y cámara del campus</sub>
+</p>
 
 </details>
 
 <details>
 <summary><b>jesusGoliat</b> · EduTycoon · Agenda IA</summary>
 
-[Portafolio completo](proyectos/jesusGoliat/README.md)
+<p align="center">
+  <a href="proyectos/jesusGoliat/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio"></a>
+</p>
 
 ### EduTycoon
 
 Juego de gestión universitaria. Jesús desarrolló la regla de compra, el instituto rival controlado por IA, sus niveles de dificultad y el panel de inteligencia.
 
-[Ficha del proyecto](proyectos/jesusGoliat/edutycoon/README.md) · [PR #8](https://github.com/gabrielhuav/EDU_Tycoon/pull/8) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20%2B%20libGDX&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin + libGDX">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Android&amp;color=237D52&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android">
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="proyectos/jesusGoliat/edutycoon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/jesusGoliat/EDU_Tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/m8nJje0Y58o"><img src="https://i.ytimg.com/vi/m8nJje0Y58o/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — EduTycoon"></a><br>
-  <a href="https://youtu.be/m8nJje0Y58o">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #8"></a>
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/10"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2310&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #10"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/m8nJje0Y58o"><img src="https://i.ytimg.com/vi/m8nJje0Y58o/maxresdefault.jpg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
+  <a href="https://youtu.be/m8nJje0Y58o"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-victoria.png"><img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-victoria.png" width="148" loading="lazy" alt="Pantalla de victoria"></a><br><sub>Pantalla de victoria</sub></td>
-    <td align="center" valign="top"><a href="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-panel-rival.png"><img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-panel-rival.png" width="148" loading="lazy" alt="Panel de inteligencia del rival"></a><br><sub>Panel de inteligencia del rival</sub></td>
-    <td align="center" valign="top"><a href="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-estadisticas.png"><img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-estadisticas.png" width="148" loading="lazy" alt="Cuota de estudiantes"></a><br><sub>Cuota de estudiantes</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-victoria.png"><img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-victoria.png" width="720" alt="Pantalla de victoria"></a><br>
+  <sub>Pantalla de victoria</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-panel-rival.png"><img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-panel-rival.png" width="720" alt="Panel de inteligencia del rival"></a><br>
+  <sub>Panel de inteligencia del rival</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-estadisticas.png"><img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-estadisticas.png" width="720" alt="Cuota de estudiantes"></a><br>
+  <sub>Cuota de estudiantes</sub>
+</p>
 
 ### Agenda IA
 
 Asistente Android que transforma instrucciones de voz o texto en eventos, notas y recordatorios. Jesús desarrolló el agente, las acciones del teléfono y los controles de costo.
 
-[Ficha del proyecto](proyectos/jesusGoliat/agenda-ia/README.md)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20%2B%20Room&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin + Room">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=OpenAI&amp;color=006860&amp;style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI">
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="proyectos/jesusGoliat/agenda-ia/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/jesusGoliat/Agenda_AI"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Agenda IA"></a><br>
-  <a href="https://youtu.be/wlpjtbnskVs">▶ Ver video demostrativo</a>
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/maxresdefault.jpg" width="480" alt="Miniatura del video de Agenda IA"></a><br>
+  <a href="https://youtu.be/wlpjtbnskVs"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-plan.png"><img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-plan.png" width="148" loading="lazy" alt="Plan con confirmación única"></a><br><sub>Plan con confirmación única</sub></td>
-    <td align="center" valign="top"><a href="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-recordatorio.png"><img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-recordatorio.png" width="148" loading="lazy" alt="Recordatorio"></a><br><sub>Recordatorio</sub></td>
-    <td align="center" valign="top"><a href="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-historial.png"><img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-historial.png" width="148" loading="lazy" alt="Historial de acciones"></a><br><sub>Historial de acciones</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-plan.png"><img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-plan.png" width="300" alt="Plan con confirmación única"></a><br>
+  <sub>Plan con confirmación única</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-recordatorio.png"><img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-recordatorio.png" width="300" alt="Recordatorio"></a><br>
+  <sub>Recordatorio</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-historial.png"><img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-historial.png" width="300" alt="Historial de acciones"></a><br>
+  <sub>Historial de acciones</sub>
+</p>
 
 </details>
 
 <details>
 <summary><b>BrandonVel47</b> · Politécnico Open World (POW) · EduTycoon · ESCOM Tycoon</summary>
 
-[Portafolio completo](proyectos/BrandonVel47/README.md)
+<p align="center">
+  <a href="proyectos/BrandonVel47/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio"></a>
+</p>
 
 ### Politécnico Open World (POW)
 
 Remates Extraordinarios y modo de práctica del Examen Extraordinario.
 
-[Ficha del proyecto](proyectos/BrandonVel47/politecnico-open-world/README.md) · [PR #151](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/151) · [Repositorio de QA](https://github.com/BrandonVel47/Examen1-POW-QA)
-
-**Videos demostrativos**
-
-<p>
-  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_2.mp4"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver prueba del selector — Politécnico Open World (POW)"></a><br>
-  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_2.mp4">▶ Ver prueba del selector</a>
+<p align="center">
+  <a href="proyectos/BrandonVel47/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/BrandonVel47/Examen1-POW-QA"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio%20de%20QA&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio de QA"></a>
 </p>
 
-<p>
-  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_3.mp4"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="256" loading="lazy" alt="Miniatura del video · Ver prueba de combate — Politécnico Open World (POW)"></a><br>
-  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_3.mp4">▶ Ver prueba de combate</a>
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/151"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23151&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #151"></a>
+</p>
+
+**Videos**
+
+<p align="center">
+  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_2.mp4"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg" width="480" alt="Miniatura del video de Politécnico Open World (POW)"></a><br>
+  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_2.mp4"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20prueba%20del%20selector&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver prueba del selector"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_3.mp4"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="480" alt="Miniatura del video de Politécnico Open World (POW)"></a><br>
+  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_3.mp4"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20prueba%20de%20combate&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver prueba de combate"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg" width="148" loading="lazy" alt="Selector de peleadores"></a><br><sub>Selector de peleadores</sub></td>
-    <td align="center" valign="top"><a href="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-boton-menu.jpeg"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-boton-menu.jpeg" width="148" loading="lazy" alt="Botón de regreso al menú"></a><br><sub>Botón de regreso al menú</sub></td>
-    <td align="center" valign="top"><a href="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="148" loading="lazy" alt="Combate de práctica"></a><br><sub>Combate de práctica</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg" width="720" alt="Selector de peleadores"></a><br>
+  <sub>Selector de peleadores</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-boton-menu.jpeg"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-boton-menu.jpeg" width="720" alt="Botón de regreso al menú"></a><br>
+  <sub>Botón de regreso al menú</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="720" alt="Combate de práctica"></a><br>
+  <sub>Combate de práctica</sub>
+</p>
 
 ### EduTycoon
 
 Edificios fantasma, construcción animada y cuadrillas.
 
-[Ficha del proyecto](proyectos/BrandonVel47/edu-tycoon/README.md) · [PR #23](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23)
-
-**Videos demostrativos**
-
-<p>
-  <a href="https://github.com/user-attachments/assets/1fdafe35-536c-4e33-958d-492a23a6891e"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver construcción fantasma — EduTycoon"></a><br>
-  <a href="https://github.com/user-attachments/assets/1fdafe35-536c-4e33-958d-492a23a6891e">▶ Ver construcción fantasma</a>
+<p align="center">
+  <a href="proyectos/BrandonVel47/edu-tycoon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
 </p>
 
-<p>
-  <a href="https://youtu.be/ciAIxBPqX8M"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver video de la aportación — EduTycoon"></a><br>
-  <a href="https://youtu.be/ciAIxBPqX8M">▶ Ver video de la aportación</a>
+<p align="center">
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2323&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #23"></a>
+</p>
+
+**Videos**
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/1fdafe35-536c-4e33-958d-492a23a6891e"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
+  <a href="https://github.com/user-attachments/assets/1fdafe35-536c-4e33-958d-492a23a6891e"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20construcci%C3%B3n%20fantasma&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver construcción fantasma"></a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/ciAIxBPqX8M"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
+  <a href="https://youtu.be/ciAIxBPqX8M"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20de%20la%20aportaci%C3%B3n&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video de la aportación"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="148" loading="lazy" alt="Construcción animada y cuadrillas"></a><br><sub>Construcción animada y cuadrillas</sub></td>
-    <td align="center" valign="top"><a href="proyectos/BrandonVel47/edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg" width="148" loading="lazy" alt="Mejoras y edificios fantasma"></a><br><sub>Mejoras y edificios fantasma</sub></td>
-    <td align="center" valign="top"><a href="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a"><img src="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a" width="148" loading="lazy" alt="Captura complementaria de la entrega"></a><br><sub>Captura complementaria de la entrega</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="720" alt="Construcción animada y cuadrillas"></a><br>
+  <sub>Construcción animada y cuadrillas</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/BrandonVel47/edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg" width="720" alt="Mejoras y edificios fantasma"></a><br>
+  <sub>Mejoras y edificios fantasma</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a"><img src="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a" width="720" alt="Captura complementaria de la entrega"></a><br>
+  <sub>Captura complementaria de la entrega</sub>
+</p>
 
 ### ESCOM Tycoon
 
 Día en curso y resumen del día para las prácticas 5 y 6.
 
-[Ficha del proyecto](proyectos/BrandonVel47/escom-tycoon-p5-p6/README.md) · [PR #18](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18)
+<p align="center">
+  <a href="proyectos/BrandonVel47/escom-tycoon-p5-p6/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+</p>
 
-**Video demostrativo**
+<p align="center">
+  <a href="https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2318&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #18"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/mmUcXaHatBA"><img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — ESCOM Tycoon"></a><br>
-  <a href="https://youtu.be/mmUcXaHatBA">▶ Ver video demostrativo</a>
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/mmUcXaHatBA"><img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="480" alt="Miniatura del video de ESCOM Tycoon"></a><br>
+  <a href="https://youtu.be/mmUcXaHatBA"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540"><img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="148" loading="lazy" alt="Resultado de la P5"></a><br><sub>Resultado de la P5</sub></td>
-    <td align="center" valign="top"><a href="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da"><img src="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da" width="148" loading="lazy" alt="Menú de pausa de la P5"></a><br><sub>Menú de pausa de la P5</sub></td>
-    <td align="center" valign="top"><a href="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37"><img src="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37" width="148" loading="lazy" alt="Resultado de la P6"></a><br><sub>Resultado de la P6</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540"><img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="720" alt="Resultado de la P5"></a><br>
+  <sub>Resultado de la P5</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da"><img src="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da" width="720" alt="Menú de pausa de la P5"></a><br>
+  <sub>Menú de pausa de la P5</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37"><img src="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37" width="720" alt="Resultado de la P6"></a><br>
+  <sub>Resultado de la P6</sub>
+</p>
 
 </details>
 

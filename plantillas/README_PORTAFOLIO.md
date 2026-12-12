@@ -1,12 +1,12 @@
 # Plantilla del README principal del portafolio
 
-Copia el bloque en `proyectos/tu-usuario/README.md` y completa las dos fichas con tus datos. Mantén este orden en cada proyecto para que el lector encuentre la descripción, la ficha, el video y las tres capturas.
+Copia el bloque en `proyectos/tu-usuario/README.md`. Conserva el orden de lectura en las dos fichas. Puedes usar un banner propio, colores distintos o botones adicionales para tus repositorios y aportaciones.
 
-- Usa una miniatura representativa enlazada al video. Haz clic en ella desde GitHub para confirmar que abre la demostración.
-- Usa rutas relativas para los archivos del repositorio. Cada miniatura de la galería debe abrir su captura completa.
-- Reemplaza los ejemplos de texto alternativo y los pies de captura por descripciones de tu aplicación.
+- Enlaza la miniatura y el botón al mismo video. Comprueba que el enlace abra la demostración.
+- Muestra cada captura por separado y enlázala a su imagen completa. En el ejemplo, `width="720"` es para capturas horizontales y `width="300"` funciona como punto de partida para las verticales.
+- Usa las tres capturas para mostrar pantallas o resultados distintos. Sustituye los textos alternativos y los pies de imagen por descripciones de tu aplicación.
 
-Puedes ver el formato aplicado en el [portafolio de Javier-Gamez](../proyectos/Javier-Gamez/README.md).
+Consulta un [portafolio con dos proyectos](../proyectos/Javier-Gamez/README.md) y un [ejemplo con botones para varias aportaciones](../proyectos/ManuelAAM/README.md).
 
 ```md
 # TU_USUARIO · Portafolio DAMN 2027-1
@@ -15,49 +15,67 @@ IPN · ESCOM · 7CV4
 
 ## Nombre del primer proyecto
 
-Explica en dos o tres líneas qué hace la aplicación y cuál fue tu aportación.
+Describe en dos o tres líneas qué hace la app y cuál fue tu aportación.
 
-[Ficha del proyecto](proyecto-1/README.md)
+<p align="center">
+  <a href="proyecto-1/README.md"><img src="https://img.shields.io/badge/Ficha_del_proyecto-215E9E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+</p>
 
-**Video demostrativo**
+**Video**
 
-<p>
-  <a href="URL_DEL_VIDEO_1"><img src="proyecto-1/docs/img/miniatura-video.jpg" width="256" loading="lazy" alt="Miniatura del video del proyecto 1"></a><br>
-  <a href="URL_DEL_VIDEO_1">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="URL_DEL_VIDEO_1"><img src="proyecto-1/docs/img/miniatura-video.jpg" width="480" alt="Miniatura del video del proyecto"></a><br>
+  <a href="URL_DEL_VIDEO_1"><img src="https://img.shields.io/badge/Ver_video-B42339?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Ver video"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyecto-1/docs/img/captura-1.png"><img src="proyecto-1/docs/img/captura-1.png" width="148" loading="lazy" alt="Pantalla inicial"></a><br><sub>Pantalla inicial</sub></td>
-    <td align="center" valign="top"><a href="proyecto-1/docs/img/captura-2.png"><img src="proyecto-1/docs/img/captura-2.png" width="148" loading="lazy" alt="Función principal en uso"></a><br><sub>Función principal</sub></td>
-    <td align="center" valign="top"><a href="proyecto-1/docs/img/captura-3.png"><img src="proyecto-1/docs/img/captura-3.png" width="148" loading="lazy" alt="Resultado de la función"></a><br><sub>Resultado</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyecto-1/docs/img/captura-1.png"><img src="proyecto-1/docs/img/captura-1.png" width="720" alt="Pantalla inicial"></a><br>
+  <sub>Pantalla inicial</sub>
+</p>
+
+<p align="center">
+  <a href="proyecto-1/docs/img/captura-2.png"><img src="proyecto-1/docs/img/captura-2.png" width="720" alt="Función principal en uso"></a><br>
+  <sub>Función principal en uso</sub>
+</p>
+
+<p align="center">
+  <a href="proyecto-1/docs/img/captura-3.png"><img src="proyecto-1/docs/img/captura-3.png" width="720" alt="Resultado de la función"></a><br>
+  <sub>Resultado de la función</sub>
+</p>
 
 ## Nombre del segundo proyecto
 
-Explica en dos o tres líneas qué hace la aplicación y cuál fue tu aportación.
+Describe en dos o tres líneas qué hace la app y cuál fue tu aportación.
 
-[Ficha del proyecto](proyecto-2/README.md)
+<p align="center">
+  <a href="proyecto-2/README.md"><img src="https://img.shields.io/badge/Ficha_del_proyecto-215E9E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+</p>
 
-**Video demostrativo**
+**Video**
 
-<p>
-  <a href="URL_DEL_VIDEO_2"><img src="proyecto-2/docs/img/miniatura-video.jpg" width="256" loading="lazy" alt="Miniatura del video del proyecto 2"></a><br>
-  <a href="URL_DEL_VIDEO_2">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="URL_DEL_VIDEO_2"><img src="proyecto-2/docs/img/miniatura-video.jpg" width="480" alt="Miniatura del video del proyecto"></a><br>
+  <a href="URL_DEL_VIDEO_2"><img src="https://img.shields.io/badge/Ver_video-B42339?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Ver video"></a>
 </p>
 
 **Capturas**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="proyecto-2/docs/img/captura-1.png"><img src="proyecto-2/docs/img/captura-1.png" width="148" loading="lazy" alt="Pantalla inicial"></a><br><sub>Pantalla inicial</sub></td>
-    <td align="center" valign="top"><a href="proyecto-2/docs/img/captura-2.png"><img src="proyecto-2/docs/img/captura-2.png" width="148" loading="lazy" alt="Función principal en uso"></a><br><sub>Función principal</sub></td>
-    <td align="center" valign="top"><a href="proyecto-2/docs/img/captura-3.png"><img src="proyecto-2/docs/img/captura-3.png" width="148" loading="lazy" alt="Resultado de la función"></a><br><sub>Resultado</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="proyecto-2/docs/img/captura-1.png"><img src="proyecto-2/docs/img/captura-1.png" width="720" alt="Pantalla inicial"></a><br>
+  <sub>Pantalla inicial</sub>
+</p>
+
+<p align="center">
+  <a href="proyecto-2/docs/img/captura-2.png"><img src="proyecto-2/docs/img/captura-2.png" width="720" alt="Función principal en uso"></a><br>
+  <sub>Función principal en uso</sub>
+</p>
+
+<p align="center">
+  <a href="proyecto-2/docs/img/captura-3.png"><img src="proyecto-2/docs/img/captura-3.png" width="720" alt="Resultado de la función"></a><br>
+  <sub>Resultado de la función</sub>
+</p>
 ```
 
-Completa el README detallado de cada aplicación con la [plantilla de ficha de proyecto](README_PROYECTO.md).
+Para los detalles técnicos de cada aplicación, usa la [plantilla de ficha de proyecto](README_PROYECTO.md).

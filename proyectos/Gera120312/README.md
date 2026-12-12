@@ -1,6 +1,11 @@
 # Gera120312 · Portafolio DAMN 2027-1
 
-IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/Gera120312)
+<p align="center"><img src="docs/img/banner.svg" width="760" alt="Banner original del portafolio de Gera120312"></p>
+
+<p align="center">
+  <a href="https://github.com/Gera120312"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub"></a>
+  <a href="../../README.es.md#catálogo-del-semestre"><img src="https://img.shields.io/static/v1?label=&amp;message=Cat%C3%A1logo%20DAMN&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Catálogo DAMN"></a>
+</p>
 
 ## Freedom Knight
 
@@ -8,24 +13,44 @@ IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/G
 
 **EN.** Three Story Mode chapters, bosses, loot, and inventory for the Godot 2D action game.
 
-[Ficha del proyecto](freedom-knight/README.md) · [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12) · [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Godot%204&amp;color=236B9A&amp;style=flat-square&amp;logo=godotengine&amp;logoColor=white" alt="Godot 4">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Android&amp;color=237D52&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android">
+</p>
 
-**Video demostrativo / Demo video**
+<p align="center">
+  <a href="freedom-knight/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/gabrielhuav/Freedom-Knight"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Freedom Knight"></a><br>
-  <a href="https://youtu.be/pWk3d_x1iHk">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/12"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2312&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #12"></a>
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/2"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%232&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2"></a>
+</p>
+
+**Video / Demo**
+
+<p align="center">
+  <a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/maxresdefault.jpg" width="480" alt="Miniatura del video de Freedom Knight"></a><br>
+  <a href="https://youtu.be/pWk3d_x1iHk"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas / Screenshots**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="freedom-knight/docs/img/catalogo_aldric.jpg"><img src="freedom-knight/docs/img/catalogo_aldric.jpg" width="148" loading="lazy" alt="Inicio de la historia con Aldric"></a><br><sub>Inicio de la historia con Aldric</sub></td>
-    <td align="center" valign="top"><a href="freedom-knight/docs/img/catalogo_dragon.jpg"><img src="freedom-knight/docs/img/catalogo_dragon.jpg" width="148" loading="lazy" alt="Combate con Ascuarión"></a><br><sub>Combate con Ascuarión</sub></td>
-    <td align="center" valign="top"><a href="freedom-knight/docs/img/catalogo_inventario.jpg"><img src="freedom-knight/docs/img/catalogo_inventario.jpg" width="148" loading="lazy" alt="Inventario y equipo"></a><br><sub>Inventario y equipo</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="freedom-knight/docs/img/historia_04_dialogo_aldric.jpg"><img src="freedom-knight/docs/img/historia_04_dialogo_aldric.jpg" width="720" alt="Inicio de la historia con Aldric"></a><br>
+  <sub>Inicio de la historia con Aldric</sub>
+</p>
+
+<p align="center">
+  <a href="freedom-knight/docs/img/historia_11_dragon_ascuarion.jpg"><img src="freedom-knight/docs/img/historia_11_dragon_ascuarion.jpg" width="720" alt="Combate con Ascuarión"></a><br>
+  <sub>Combate con Ascuarión</sub>
+</p>
+
+<p align="center">
+  <a href="freedom-knight/docs/img/inventario_01.jpg"><img src="freedom-knight/docs/img/inventario_01.jpg" width="720" alt="Inventario y equipo"></a><br>
+  <sub>Inventario y equipo</sub>
+</p>
 
 ## Politécnico Open World (POW)
 
@@ -33,24 +58,42 @@ IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/G
 
 **EN.** Corrected the Story Mode attack hint in Spanish and English.
 
-[Ficha del proyecto](politecnico-open-world/README.md) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20Multiplatform&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin Multiplatform">
+</p>
 
-**Video demostrativo / Demo video**
+<p align="center">
+  <a href="politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio"></a>
+</p>
 
-<p>
-  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm"><img src="politecnico-open-world/docs/img/03_despues_espanol.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Politécnico Open World (POW)"></a><br>
-  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm">▶ Ver video demostrativo</a>
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23161&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #161"></a>
+</p>
+
+**Video / Demo**
+
+<p align="center">
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm"><img src="politecnico-open-world/docs/img/03_despues_espanol.jpg" width="480" alt="Miniatura del video de Politécnico Open World (POW)"></a><br>
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=226D91&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas / Screenshots**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="politecnico-open-world/docs/img/antes_hud_marcado.jpg"><img src="politecnico-open-world/docs/img/antes_hud_marcado.jpg" width="148" loading="lazy" alt="Indicación anterior"></a><br><sub>Indicación anterior</sub></td>
-    <td align="center" valign="top"><a href="politecnico-open-world/docs/img/03_despues_espanol.jpg"><img src="politecnico-open-world/docs/img/03_despues_espanol.jpg" width="148" loading="lazy" alt="Corrección en español"></a><br><sub>Corrección en español</sub></td>
-    <td align="center" valign="top"><a href="politecnico-open-world/docs/img/04_despues_ingles.jpg"><img src="politecnico-open-world/docs/img/04_despues_ingles.jpg" width="148" loading="lazy" alt="Corrección en inglés"></a><br><sub>Corrección en inglés</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="politecnico-open-world/docs/img/01_antes_hud.jpg"><img src="politecnico-open-world/docs/img/01_antes_hud.jpg" width="720" alt="Indicación anterior"></a><br>
+  <sub>Indicación anterior</sub>
+</p>
+
+<p align="center">
+  <a href="politecnico-open-world/docs/img/03_despues_espanol.jpg"><img src="politecnico-open-world/docs/img/03_despues_espanol.jpg" width="720" alt="Corrección en español"></a><br>
+  <sub>Corrección en español</sub>
+</p>
+
+<p align="center">
+  <a href="politecnico-open-world/docs/img/04_despues_ingles.jpg"><img src="politecnico-open-world/docs/img/04_despues_ingles.jpg" width="720" alt="Corrección en inglés"></a><br>
+  <sub>Corrección en inglés</sub>
+</p>
 
 ## Torre Pixel
 
@@ -58,21 +101,36 @@ IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/G
 
 **EN.** A Flutter and Flame vertical platformer controlled by tilting the phone.
 
-[Ficha del proyecto](torre-pixel/README.md)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Flutter&amp;color=2562A7&amp;style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Flame&amp;color=A64129&amp;style=flat-square" alt="Flame">
+</p>
 
-**Video demostrativo / Demo video**
+<p align="center">
+  <a href="torre-pixel/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio"></a>
+</p>
 
-<p>
-  <a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Torre Pixel"></a><br>
-  <a href="https://youtu.be/3xWv-lUZhpg">▶ Ver video demostrativo</a>
+**Video / Demo**
+
+<p align="center">
+  <a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/maxresdefault.jpg" width="480" alt="Miniatura del video de Torre Pixel"></a><br>
+  <a href="https://youtu.be/3xWv-lUZhpg"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
 </p>
 
 **Capturas / Screenshots**
 
-<table>
-  <tr>
-    <td align="center" valign="top"><a href="torre-pixel/docs/img/02_tienda.jpg"><img src="torre-pixel/docs/img/02_tienda.jpg" width="148" loading="lazy" alt="Tienda de aspectos"></a><br><sub>Tienda de aspectos</sub></td>
-    <td align="center" valign="top"><a href="torre-pixel/docs/img/07_murcielago_resorte.jpg"><img src="torre-pixel/docs/img/07_murcielago_resorte.jpg" width="148" loading="lazy" alt="Murciélago y resorte"></a><br><sub>Murciélago y resorte</sub></td>
-    <td align="center" valign="top"><a href="torre-pixel/docs/img/10_nuevo_record.jpg"><img src="torre-pixel/docs/img/10_nuevo_record.jpg" width="148" loading="lazy" alt="Nuevo récord"></a><br><sub>Nuevo récord</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="torre-pixel/docs/img/02_tienda.jpg"><img src="torre-pixel/docs/img/02_tienda.jpg" width="300" alt="Tienda de aspectos"></a><br>
+  <sub>Tienda de aspectos</sub>
+</p>
+
+<p align="center">
+  <a href="torre-pixel/docs/img/07_murcielago_resorte.jpg"><img src="torre-pixel/docs/img/07_murcielago_resorte.jpg" width="300" alt="Murciélago y resorte"></a><br>
+  <sub>Murciélago y resorte</sub>
+</p>
+
+<p align="center">
+  <a href="torre-pixel/docs/img/10_nuevo_record.jpg"><img src="torre-pixel/docs/img/10_nuevo_record.jpg" width="300" alt="Nuevo récord"></a><br>
+  <sub>Nuevo récord</sub>
+</p>

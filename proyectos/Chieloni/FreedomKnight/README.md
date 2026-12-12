@@ -36,17 +36,28 @@ To run, clone the linked repository, check out the submission commit below, open
 
 Demostración del prototipo proporcionada por la autora. / Prototype demonstration provided by the contributor.
 
-<p>
-  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver video · portada con boceto — Freedom Knight"></a><br>
-  <a href="https://youtu.be/Wf9zA7XW_Wg">▶ Ver video · portada con boceto</a>
+<p align="center">
+  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="480" alt="Miniatura del video de Freedom Knight"></a><br>
+  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20%C2%B7%20portada%20con%20boceto&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video · portada con boceto"></a>
 </p>
 
 ### Bocetos de la primera etapa / Stage one mockups
 
 La secuencia muestra la introducción narrativa, el diseño de la pantalla de juego y el resultado previsto de la primera etapa. / The sequence shows the narrative introduction, the play-screen design, and the proposed end of the first stage. [Diseños de Chieloni / Chieloni’s design references](https://github.com/Chieloni/FreedomKnight/blob/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/README.md)
 
-<a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg" width="240" loading="lazy" alt="Boceto de la introducción narrativa de la primera etapa"></a>
-<a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="240" loading="lazy" alt="Boceto de la escena de juego de la primera etapa"></a>
-<a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg" width="240" loading="lazy" alt="Boceto del cierre de la primera etapa"></a>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg" width="720" alt="Introducción de la historia"></a><br>
+  <sub>Introducción de la historia</sub>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="720" alt="Diseño de la pantalla de juego"></a><br>
+  <sub>Diseño de la pantalla de juego</sub>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg" width="720" alt="Cierre propuesto de la etapa"></a><br>
+  <sub>Cierre propuesto de la etapa</sub>
+</p>
 
 No se afirma que el nuevo modo historia esté integrado en el APK. IAS, CI y declaración completa de uso de IA pendientes si los exige el curso. / No claim is made that the prototype is integrated into the APK. IAS, CI and full AI-use records remain to be supplemented if required.
