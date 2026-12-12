@@ -2,7 +2,7 @@
 
 Fragmentos de GDScript escritos por [TheMike54](https://github.com/TheMike54) para comprobar el editor de controles táctiles del juego. El código se reproduce bajo la [licencia MIT original](LICENSE).
 
-El [PR de origen #76](https://github.com/TheMike54/el-paso-final/pull/76) conserva el contexto de la corrección. El [guion original](https://github.com/TheMike54/el-paso-final/blob/f0b5de3028118aa7d5d6b0440fe2b52dee447b0f/herramientas/pruebas/prueba_controles_configurables.gd) contiene las escenas y dependencias necesarias para ejecutar las pruebas.
+El [PR de origen #76](https://github.com/TheMike54/el-paso-final/pull/76) conserva el contexto de la corrección. El [guion original](https://github.com/TheMike54/el-paso-final/blob/f0b5de3028118aa7d5d6b0440fe2b52dee447b0f/herramientas/pruebas/prueba_controles_configurables.gd) se ejecuta con las escenas y dependencias del repositorio de origen.
 
 ## Tamaño y funcionamiento del deslizador
 
