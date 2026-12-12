@@ -1,6 +1,6 @@
 # El Paso Final
 
-[![English](../../../.github/assets/english.svg)](README.md)
+<a href="README.md"><img src="../../../.github/assets/english.svg" alt="English" loading="lazy"></a>
 
 Metroidvania 2D original para Android desarrollado en **Godot 4.7.2** para **Desarrollo de Aplicaciones Móviles Nativas (DAMN · 7CV4 · ESCOM-IPN)**.
 

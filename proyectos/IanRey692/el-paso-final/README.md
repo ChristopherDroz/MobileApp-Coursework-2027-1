@@ -1,6 +1,6 @@
 # El Paso Final
 
-[![Español](../../../.github/assets/espanol.svg)](README.es.md)
+<a href="README.es.md"><img src="../../../.github/assets/espanol.svg" alt="Español" loading="lazy"></a>
 
 Original 2D metroidvania for Android developed in **Godot 4.7.2** for **Native Mobile Application Development (DAMN · 7CV4 · ESCOM-IPN)**.
 
