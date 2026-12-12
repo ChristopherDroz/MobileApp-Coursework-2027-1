@@ -90,7 +90,7 @@ Usé Claude (Anthropic) como asistente para entender el código existente, redac
 
 ## Video de mi aportación / Contribution video
 
-[![Lexi – Mi aportación](https://i.ytimg.com/vi/zM1knQq__Vo/hqdefault.jpg)](https://youtu.be/zM1knQq__Vo)
+<a href="https://youtu.be/zM1knQq__Vo"><img src="https://i.ytimg.com/vi/zM1knQq__Vo/hqdefault.jpg" alt="Lexi – Mi aportación" loading="lazy"></a>
 
 **Qué se ve:** la app en Google Play; la práctica con 100 palabras que continúa donde me quedé al cerrar y reabrir la app (PR #2); el selector de nivel con subniveles CEFR y la regla del 70 % (PR #13); la pantalla de Repaso (PR #18); y mis PR y revisiones de QA en GitHub.
 
@@ -109,5 +109,5 @@ Capturas tomadas en un dispositivo físico, las mismas que publiqué en mis PR.
 
 | | |
 |:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/dff274fd-b05a-480d-8254-93d04d3e44a0" width="300"><br>**PR #13 · Selector de nivel:** modo definición en español, respuesta en inglés; progreso por subnivel CEFR | <img src="https://github.com/user-attachments/assets/d5894f7f-eaa5-4524-b9b3-f19317829b93" width="300"><br>**PR #13 · Selector de nivel:** modo definición en inglés, respuesta en español, con su propio progreso |
-| <img src="https://github.com/user-attachments/assets/cb911269-a90f-4406-aa48-6b6e0597bb0a" width="300"><br>**PR #18 · Repaso:** lista con una palabra fallada pendiente de reintentar | <img src="https://github.com/user-attachments/assets/e5bc2919-bef7-4adf-98a4-8cafdfdc65e6" width="300"><br>**PR #18 · Repaso:** resultado del reintento / estado vacío cuando ya no quedan palabras |
+| <img src="https://github.com/user-attachments/assets/dff274fd-b05a-480d-8254-93d04d3e44a0" width="300" loading="lazy"><br>**PR #13 · Selector de nivel:** modo definición en español, respuesta en inglés; progreso por subnivel CEFR | <img src="https://github.com/user-attachments/assets/d5894f7f-eaa5-4524-b9b3-f19317829b93" width="300" loading="lazy"><br>**PR #13 · Selector de nivel:** modo definición en inglés, respuesta en español, con su propio progreso |
+| <img src="https://github.com/user-attachments/assets/cb911269-a90f-4406-aa48-6b6e0597bb0a" width="300" loading="lazy"><br>**PR #18 · Repaso:** lista con una palabra fallada pendiente de reintentar | <img src="https://github.com/user-attachments/assets/e5bc2919-bef7-4adf-98a4-8cafdfdc65e6" width="300" loading="lazy"><br>**PR #18 · Repaso:** resultado del reintento / estado vacío cuando ya no quedan palabras |

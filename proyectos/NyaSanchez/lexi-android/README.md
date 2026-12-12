@@ -199,11 +199,11 @@ The recordings do not display the installed app's version, versionCode, commit o
 
 Las siguientes capturas corresponden a evidencia de la Entrega 2 (0.2.0), no a una grabación nueva de 0.2.1.
 
-<img src="docs/img/lexi-entrada-tablero-v2.png" width="300" alt="Lexi: letras APP escritas en la fila activa y teclado visible">
+<img src="docs/img/lexi-entrada-tablero-v2.png" width="300" alt="Lexi: letras APP escritas en la fila activa y teclado visible" loading="lazy">
 
 **L-01. Entrada en el tablero.** Fotograma completo del segundo 7 de [QA-02, partida en 0.2.0](https://github.com/NyaSanchez/lexi-android/blob/62a895a32a8d1fd2c8c4da78b7161b645dbbc4a7/docs/evidencia/entrega-2/Evidencias%20QA/qa-02-partida-v2.mp4). Permite observar la escritura directa de letras en las casillas; este fotograma no demuestra por sí solo una partida terminada.
 
-<img src="docs/img/lexi-niveles-v2.jpeg" width="300" alt="Lexi: modo English definition, nivel Básico y niveles posteriores bloqueados">
+<img src="docs/img/lexi-niveles-v2.jpeg" width="300" alt="Lexi: modo English definition, nivel Básico y niveles posteriores bloqueados" loading="lazy">
 
 **L-02. Contexto de la aplicación integrada.** Captura completa de QA-07, archivo original `qa-08-niveles-v2.jpeg`: muestra selección de modo y estado de niveles. El sistema de niveles corresponde al trabajo de Angel Tellez; incluyo esta captura como evidencia de su integración y de mi participación en QA.
 

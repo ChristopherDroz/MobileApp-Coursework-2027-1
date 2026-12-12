@@ -1,8 +1,8 @@
 # 🎵 Ritmo Descontrolado — Original Rhythm Game
 
-[![Repository](https://img.shields.io/badge/Repository-E91E63?style=for-the-badge&logo=github)](https://github.com/Chieloni/RitmoDescontrolado)
-[![Gameplay](https://img.shields.io/badge/Gameplay_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/FkVBnXNqU3s)
-![Godot](https://img.shields.io/badge/Godot_4-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+<a href="https://github.com/Chieloni/RitmoDescontrolado"><img src="https://img.shields.io/badge/Repository-E91E63?style=for-the-badge&amp;logo=github" alt="Repository" loading="lazy"></a>
+<a href="https://youtu.be/FkVBnXNqU3s"><img src="https://img.shields.io/badge/Gameplay_Demo-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Gameplay" loading="lazy"></a>
+<img src="https://img.shields.io/badge/Godot_4-478CBF?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white" alt="Godot" loading="lazy">
 
 [← Portfolio / Portafolio](../README.md)
 
@@ -32,8 +32,8 @@ The linked gameplay video is the available demonstration. The public repository 
 Demostración proporcionada por la autora. / Demonstration provided by the contributor.
 
 <p align="center">
-  <a href="https://youtu.be/FkVBnXNqU3s"><img src="../../../.github/assets/demo-video.png" width="480" alt="Miniatura del video de Ritmo Descontrolado"></a><br>
-  <a href="https://youtu.be/FkVBnXNqU3s"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
+  <a href="https://youtu.be/FkVBnXNqU3s"><img src="../../../.github/assets/demo-video.png" width="480" alt="Miniatura del video de Ritmo Descontrolado" loading="lazy"></a><br>
+  <a href="https://youtu.be/FkVBnXNqU3s"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo" loading="lazy"></a>
 </p>
 
 **Documentation gaps / Pendientes:** source code, reproducible build, authorized full screenshots, detailed credits and license references, and IAS/CI/AI-use records where required by the course.

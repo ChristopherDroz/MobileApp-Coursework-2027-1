@@ -5,11 +5,11 @@
 **Entrega 3 · Rama `feature/vice-city-easter-egg-theme` · PR #27**
 
 <p>
-  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27"><img src="https://img.shields.io/badge/Pull_Request-%2327-7B208F?style=for-the-badge&logo=github" alt="PR #27"></a>
-  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/26"><img src="https://img.shields.io/badge/Issue-%2326-C9349B?style=for-the-badge&logo=github" alt="Issue #26"></a>
-  <img src="https://img.shields.io/badge/Theme-Vice_City_Easter_Egg-9B30FF?style=for-the-badge" alt="Vice City Theme">
-  <img src="https://img.shields.io/badge/Currency-BuckMe-F36A78?style=for-the-badge" alt="BuckMe">
-  <img src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.2.10">
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27"><img src="https://img.shields.io/badge/Pull_Request-%2327-7B208F?style=for-the-badge&logo=github" alt="PR #27" loading="lazy"></a>
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/26"><img src="https://img.shields.io/badge/Issue-%2326-C9349B?style=for-the-badge&logo=github" alt="Issue #26" loading="lazy"></a>
+  <img src="https://img.shields.io/badge/Theme-Vice_City_Easter_Egg-9B30FF?style=for-the-badge" alt="Vice City Theme" loading="lazy">
+  <img src="https://img.shields.io/badge/Currency-BuckMe-F36A78?style=for-the-badge" alt="BuckMe" loading="lazy">
+  <img src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.2.10" loading="lazy">
 </p>
 
 <p>
@@ -37,14 +37,14 @@
 ### 🎨 Paleta Vice City / Vice City Palette
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ocean_Black-%230D0221-0D0221?style=flat-square" alt="#0D0221">
-  <img src="https://img.shields.io/badge/Deep_Violet-%233B146B-3B146B?style=flat-square" alt="#3B146B">
-  <img src="https://img.shields.io/badge/Neon_Purple-%237B208F-7B208F?style=flat-square" alt="#7B208F">
-  <img src="https://img.shields.io/badge/Magenta-%23C9349B-C9349B?style=flat-square" alt="#C9349B">
-  <img src="https://img.shields.io/badge/Coral_Pink-%23F36A78-F36A78?style=flat-square" alt="#F36A78">
-  <img src="https://img.shields.io/badge/Miami_Peach-%23FF9B55-FF9B55?style=flat-square" alt="#FF9B55">
-  <img src="https://img.shields.io/badge/Warm_Yellow-%23FFB458-FFB458?style=flat-square" alt="#FFB458">
-  <img src="https://img.shields.io/badge/Vice_Blue-%2300D2FF-00D2FF?style=flat-square" alt="#00D2FF">
+  <img src="https://img.shields.io/badge/Ocean_Black-%230D0221-0D0221?style=flat-square" alt="#0D0221" loading="lazy">
+  <img src="https://img.shields.io/badge/Deep_Violet-%233B146B-3B146B?style=flat-square" alt="#3B146B" loading="lazy">
+  <img src="https://img.shields.io/badge/Neon_Purple-%237B208F-7B208F?style=flat-square" alt="#7B208F" loading="lazy">
+  <img src="https://img.shields.io/badge/Magenta-%23C9349B-C9349B?style=flat-square" alt="#C9349B" loading="lazy">
+  <img src="https://img.shields.io/badge/Coral_Pink-%23F36A78-F36A78?style=flat-square" alt="#F36A78" loading="lazy">
+  <img src="https://img.shields.io/badge/Miami_Peach-%23FF9B55-FF9B55?style=flat-square" alt="#FF9B55" loading="lazy">
+  <img src="https://img.shields.io/badge/Warm_Yellow-%23FFB458-FFB458?style=flat-square" alt="#FFB458" loading="lazy">
+  <img src="https://img.shields.io/badge/Vice_Blue-%2300D2FF-00D2FF?style=flat-square" alt="#00D2FF" loading="lazy">
 </p>
 
 <details>
@@ -82,8 +82,8 @@
     <th align="center">💜 Recolección de BuckMe Voladoras</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/img/01_vice_city_buckme_burbujas.jpg" width="400" alt="Vice City BuckMe bubbles" /></td>
-    <td align="center"><img src="docs/img/02_vice_city_recoleccion_buckme.jpg" width="400" alt="Vice City BuckMe collection" /></td>
+    <td align="center"><img src="docs/img/01_vice_city_buckme_burbujas.jpg" width="400" alt="Vice City BuckMe bubbles" loading="lazy" /></td>
+    <td align="center"><img src="docs/img/02_vice_city_recoleccion_buckme.jpg" width="400" alt="Vice City BuckMe collection" loading="lazy" /></td>
   </tr>
 </table>
 
@@ -93,10 +93,10 @@
 
 <div align="center">
   <a href="https://youtu.be/izY2RKLvMDo">
-    <img src="https://i.ytimg.com/vi/izY2RKLvMDo/hqdefault.jpg" width="380" alt="Demo YouTube: Easter Egg Vice City">
+    <img src="https://i.ytimg.com/vi/izY2RKLvMDo/hqdefault.jpg" width="380" alt="Demo YouTube: Easter Egg Vice City" loading="lazy">
   </a>
   <br>
   <a href="https://youtu.be/izY2RKLvMDo">
-    <img src="https://img.shields.io/badge/▶_Ver_Demo_Vice_City_en_YouTube-7B208F?style=for-the-badge&logo=youtube&logoColor=white" alt="Ver en YouTube">
+    <img src="https://img.shields.io/badge/▶_Ver_Demo_Vice_City_en_YouTube-7B208F?style=for-the-badge&logo=youtube&logoColor=white" alt="Ver en YouTube" loading="lazy">
   </a>
 </div>

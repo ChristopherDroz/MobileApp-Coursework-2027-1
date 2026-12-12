@@ -77,7 +77,7 @@ En el PR #173 usé Gemini como asistente para redactar la documentación técnic
 
 ## Video de mi aportación / Contribution video
 
-[![Politécnico Open World – Mi aportación](https://i.ytimg.com/vi/FmPemoPHijw/hqdefault.jpg)](https://youtu.be/FmPemoPHijw)
+<a href="https://youtu.be/FmPemoPHijw"><img src="https://i.ytimg.com/vi/FmPemoPHijw/hqdefault.jpg" alt="Politécnico Open World – Mi aportación" loading="lazy"></a>
 
 **Qué se ve y se escucha:** el audio de victoria propio de La Llorona en lugar del clip de su ataque especial (PR #173); las tres voces del Charro Negro al recibir daño, al usar el especial y al ganar (PR #188); y mis revisiones de QA en GitHub.
 

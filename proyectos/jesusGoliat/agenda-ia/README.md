@@ -52,8 +52,8 @@ Agenda IA convierte una frase o una instrucción de voz en acciones reales del t
 
 ## Evidencias / Evidence
 
-| <img src="docs/img/agenda-plan.png" width="300"><br>Agent plan with the three proposed actions and a single confirmation | <img src="docs/img/agenda-historial.png" width="300"><br>Local history of completed and cancelled agent runs |
+| <img src="docs/img/agenda-plan.png" width="300" loading="lazy"><br>Agent plan with the three proposed actions and a single confirmation | <img src="docs/img/agenda-historial.png" width="300" loading="lazy"><br>Local history of completed and cancelled agent runs |
 |---|---|
-| <img src="docs/img/agenda-recordatorio.png" width="300"><br>Reminder plan created from a voice/text instruction | |
+| <img src="docs/img/agenda-recordatorio.png" width="300" loading="lazy"><br>Reminder plan created from a voice/text instruction | |
 
 **Video demo:** [AI_Agenda](https://www.youtube.com/watch?v=wlpjtbnskVs)

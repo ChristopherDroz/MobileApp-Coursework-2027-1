@@ -5,11 +5,11 @@
 **Entrega 3 · Rama `next-gen-campus-rework` · PR #29**
 
 <p>
-  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29"><img src="https://img.shields.io/badge/Pull_Request-%2329-2ea44f?style=for-the-badge&logo=github" alt="PR #29"></a>
-  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/28"><img src="https://img.shields.io/badge/Issue-%2328-1f6feb?style=for-the-badge&logo=github" alt="Issue #28"></a>
-  <img src="https://img.shields.io/badge/Performance-60_FPS_Locked-2ea44f?style=for-the-badge" alt="60 FPS">
-  <img src="https://img.shields.io/badge/Visual_Style-The_Sims_3_Mobile-388E3C?style=for-the-badge" alt="Sims 3 Style">
-  <img src="https://img.shields.io/badge/Tests-65%2F65_Passing-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="65/65 Tests">
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29"><img src="https://img.shields.io/badge/Pull_Request-%2329-2ea44f?style=for-the-badge&logo=github" alt="PR #29" loading="lazy"></a>
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/28"><img src="https://img.shields.io/badge/Issue-%2328-1f6feb?style=for-the-badge&logo=github" alt="Issue #28" loading="lazy"></a>
+  <img src="https://img.shields.io/badge/Performance-60_FPS_Locked-2ea44f?style=for-the-badge" alt="60 FPS" loading="lazy">
+  <img src="https://img.shields.io/badge/Visual_Style-The_Sims_3_Mobile-388E3C?style=for-the-badge" alt="Sims 3 Style" loading="lazy">
+  <img src="https://img.shields.io/badge/Tests-65%2F65_Passing-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="65/65 Tests" loading="lazy">
 </p>
 
 <p>
@@ -68,8 +68,8 @@
     <th align="center">✅ Después (Terreno <i>Sims 3</i> Continuo, Árboles y 60 FPS)</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/img/01_antes_fondo_negro.jpg" width="400" alt="Before black void" /></td>
-    <td align="center"><img src="docs/img/02_despues_terreno_sims3.jpg" width="400" alt="After Sims 3 rework" /></td>
+    <td align="center"><img src="docs/img/01_antes_fondo_negro.jpg" width="400" alt="Before black void" loading="lazy" /></td>
+    <td align="center"><img src="docs/img/02_despues_terreno_sims3.jpg" width="400" alt="After Sims 3 rework" loading="lazy" /></td>
   </tr>
 </table>
 
@@ -79,10 +79,10 @@
 
 <div align="center">
   <a href="https://youtu.be/EXZPWsRJTgE">
-    <img src="https://i.ytimg.com/vi/EXZPWsRJTgE/hqdefault.jpg" width="380" alt="Demo YouTube: Rework 60 FPS y Menú Interactivo">
+    <img src="https://i.ytimg.com/vi/EXZPWsRJTgE/hqdefault.jpg" width="380" alt="Demo YouTube: Rework 60 FPS y Menú Interactivo" loading="lazy">
   </a>
   <br>
   <a href="https://youtu.be/EXZPWsRJTgE">
-    <img src="https://img.shields.io/badge/▶_Ver_Demo_60_FPS_en_YouTube-2ea44f?style=for-the-badge&logo=youtube&logoColor=white" alt="Ver en YouTube">
+    <img src="https://img.shields.io/badge/▶_Ver_Demo_60_FPS_en_YouTube-2ea44f?style=for-the-badge&logo=youtube&logoColor=white" alt="Ver en YouTube" loading="lazy">
   </a>
 </div>

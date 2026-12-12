@@ -1,4 +1,4 @@
-[![Español · guía](https://raw.githubusercontent.com/gabrielhuav/MobileApp-Coursework-2027-1/main/.github/assets/espanol.svg)](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/blob/main/.github/PULL_REQUEST_GUIDE.es.md)
+<a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/blob/main/.github/PULL_REQUEST_GUIDE.es.md"><img src="https://raw.githubusercontent.com/gabrielhuav/MobileApp-Coursework-2027-1/main/.github/assets/espanol.svg" alt="Español · guía" loading="lazy"></a>
 
 <!-- Write the pull request title and description in English. The Spanish guide explains the fields. -->
 

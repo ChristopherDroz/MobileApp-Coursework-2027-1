@@ -115,5 +115,5 @@ Videos de la ejecución en un OPPO con Android 15, tomados de los PR / Gameplay 
 
 | | |
 |:---:|:---:|
-| <img src="docs/img/01_robot_especial.jpeg" width="400"><br>Robot Estudiantx con «Sistema activado, objetivo localizado» | <img src="docs/img/02_robot_dano.jpeg" width="400"><br>Robot Estudiantx: daño con «Procesando Dolor» |
-| <img src="docs/img/03_tzitzimime_dano.jpeg" width="400"><br>La Tzitzimime: daño con «¡Malcriados!» | <img src="docs/img/04_tzitzimime_victoria.jpeg" width="400"><br>La Tzitzimime: victoria con «¡Que Caiga el Quinto Sol!» |
+| <img src="docs/img/01_robot_especial.jpeg" width="400" loading="lazy"><br>Robot Estudiantx con «Sistema activado, objetivo localizado» | <img src="docs/img/02_robot_dano.jpeg" width="400" loading="lazy"><br>Robot Estudiantx: daño con «Procesando Dolor» |
+| <img src="docs/img/03_tzitzimime_dano.jpeg" width="400" loading="lazy"><br>La Tzitzimime: daño con «¡Malcriados!» | <img src="docs/img/04_tzitzimime_victoria.jpeg" width="400" loading="lazy"><br>La Tzitzimime: victoria con «¡Que Caiga el Quinto Sol!» |

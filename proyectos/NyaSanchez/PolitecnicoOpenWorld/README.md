@@ -205,15 +205,15 @@ The clip does not show versionCode, a commit or the installation source. It pred
 
 Incluyo capturas completas del **5 de noviembre de 2026**. Proceden de los archivos originales asociados al PR; muestran una versión anterior a su integración final.
 
-<img src="docs/img/pow-menu-2026-11-05.png" width="300" alt="Menú de POW con Coleccionables y versión visible 1.0.0.21">
+<img src="docs/img/pow-menu-2026-11-05.png" width="300" alt="Menú de POW con Coleccionables y versión visible 1.0.0.21" loading="lazy">
 
 **P-01. Integración en el menú.** La entrada Coleccionables aparece en el menú; no aparece una entrada independiente Multimedia. La versión visible es 1.0.0.21. Original: `Screenshot_20261105_185102.png`.
 
-<img src="docs/img/pow-peleadores-2026-11-05.png" width="300" alt="Coleccionables: pestañas Peleadores y Mapas, buscador y 22 resultados">
+<img src="docs/img/pow-peleadores-2026-11-05.png" width="300" alt="Coleccionables: pestañas Peleadores y Mapas, buscador y 22 resultados" loading="lazy">
 
 **P-02. Catálogo y búsqueda.** Se observan las dos secciones, el buscador y tarjetas de peleadores. El contador muestra 22 resultados de esta compilación previa, no los 23 documentados tras la integración final. Original: `Screenshot_20261105_184901.png`.
 
-<img src="docs/img/pow-visor-2026-11-05.png" width="300" alt="Visor de Yoalli Ehécatl con hoja de sprites y controles Reducir, Ajustar, Ampliar y Cerrar">
+<img src="docs/img/pow-visor-2026-11-05.png" width="300" alt="Visor de Yoalli Ehécatl con hoja de sprites y controles Reducir, Ajustar, Ampliar y Cerrar" loading="lazy">
 
 **P-03. Visor de imágenes.** Se observa la hoja de sprites y los controles del visor. La captura no demuestra por sí sola el límite máximo del zoom ni su comportamiento táctil. Original: `Screenshot_20261105_184954.png`.
 

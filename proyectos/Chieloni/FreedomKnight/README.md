@@ -1,8 +1,8 @@
 # ⚔️ Freedom Knight — Story Mode
 
-[![Repository](https://img.shields.io/badge/Repository-713BB5?style=for-the-badge&logo=github)](https://github.com/Chieloni/FreedomKnight)
-[![Video](https://img.shields.io/badge/Functionality_Test-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/Wf9zA7XW_Wg)
-[![PR](https://img.shields.io/badge/PR_11-Merged-8250DF?style=for-the-badge)](https://github.com/gabrielhuav/Freedom-Knight/pull/11)
+<a href="https://github.com/Chieloni/FreedomKnight"><img src="https://img.shields.io/badge/Repository-713BB5?style=for-the-badge&amp;logo=github" alt="Repository" loading="lazy"></a>
+<a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://img.shields.io/badge/Functionality_Test-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Video" loading="lazy"></a>
+<a href="https://github.com/gabrielhuav/Freedom-Knight/pull/11"><img src="https://img.shields.io/badge/PR_11-Merged-8250DF?style=for-the-badge" alt="PR" loading="lazy"></a>
 
 [← Portfolio / Portafolio](../README.md)
 
@@ -37,8 +37,8 @@ To run, clone the linked repository, check out the submission commit below, open
 Demostración del prototipo proporcionada por la autora. / Prototype demonstration provided by the contributor.
 
 <p align="center">
-  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="480" alt="Miniatura del video de Freedom Knight"></a><br>
-  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20%C2%B7%20portada%20con%20boceto&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video · portada con boceto"></a>
+  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="480" alt="Miniatura del video de Freedom Knight" loading="lazy"></a><br>
+  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20%C2%B7%20portada%20con%20boceto&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video · portada con boceto" loading="lazy"></a>
 </p>
 
 ### Bocetos de la primera etapa / Stage one mockups
@@ -46,17 +46,17 @@ Demostración del prototipo proporcionada por la autora. / Prototype demonstrati
 La secuencia muestra la introducción narrativa, el diseño de la pantalla de juego y el resultado previsto de la primera etapa. / The sequence shows the narrative introduction, the play-screen design, and the proposed end of the first stage. [Diseños de Chieloni / Chieloni’s design references](https://github.com/Chieloni/FreedomKnight/blob/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/README.md)
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg" width="720" alt="Introducción de la historia"></a><br>
+  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg" width="720" alt="Introducción de la historia" loading="lazy"></a><br>
   <sub>Introducción de la historia</sub>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="720" alt="Diseño de la pantalla de juego"></a><br>
+  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="720" alt="Diseño de la pantalla de juego" loading="lazy"></a><br>
   <sub>Diseño de la pantalla de juego</sub>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg" width="720" alt="Cierre propuesto de la etapa"></a><br>
+  <a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg" width="720" alt="Cierre propuesto de la etapa" loading="lazy"></a><br>
   <sub>Cierre propuesto de la etapa</sub>
 </p>
 

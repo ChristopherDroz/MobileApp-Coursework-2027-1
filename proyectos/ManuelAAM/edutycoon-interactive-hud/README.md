@@ -5,11 +5,11 @@
 **Entrega 3 · Rama `feature/interactive-building-income` · PR #25**
 
 <p>
-  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25"><img src="https://img.shields.io/badge/Pull_Request-%2325-2ea44f?style=for-the-badge&logo=github" alt="PR #25"></a>
-  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/24"><img src="https://img.shields.io/badge/Issue-%2324-1f6feb?style=for-the-badge&logo=github" alt="Issue #24"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.2.10">
-  <img src="https://img.shields.io/badge/libGDX-1.14.0-E74A45?style=for-the-badge" alt="libGDX 1.14.0">
-  <img src="https://img.shields.io/badge/CI_Tests-65%2F65_Passing-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI Passing">
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25"><img src="https://img.shields.io/badge/Pull_Request-%2325-2ea44f?style=for-the-badge&logo=github" alt="PR #25" loading="lazy"></a>
+  <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/24"><img src="https://img.shields.io/badge/Issue-%2324-1f6feb?style=for-the-badge&logo=github" alt="Issue #24" loading="lazy"></a>
+  <img src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.2.10" loading="lazy">
+  <img src="https://img.shields.io/badge/libGDX-1.14.0-E74A45?style=for-the-badge" alt="libGDX 1.14.0" loading="lazy">
+  <img src="https://img.shields.io/badge/CI_Tests-65%2F65_Passing-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI Passing" loading="lazy">
 </p>
 
 <p>
@@ -68,7 +68,7 @@
 ## 📸 Evidencias / Evidence
 
 <div align="center">
-  <img src="docs/img/01_monedas_volando_hud.jpg" width="720" alt="Flying coins into bouncing HUD" /><br>
+  <img src="docs/img/01_monedas_volando_hud.jpg" width="720" alt="Flying coins into bouncing HUD" loading="lazy" /><br>
   <sub><b>Recolección animada:</b> Al tocar la burbuja de Café Nvl 2, aparecen monedas girando en curva Bézier hacia la píldora de dinero superior izquierda, haciéndola rebotar mientras suma progresivamente.</sub>
 </div>
 
@@ -81,9 +81,9 @@
     <th align="center">⭐ Modal de Reputación (0–30 / 31–60 / 61–100)</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/img/02_modal_dinero.jpg" width="250" alt="Money modal" /></td>
-    <td align="center"><img src="docs/img/03_modal_alumnos.jpg" width="250" alt="Students modal" /></td>
-    <td align="center"><img src="docs/img/04_modal_reputacion.jpg" width="250" alt="Reputation modal" /></td>
+    <td align="center"><img src="docs/img/02_modal_dinero.jpg" width="250" alt="Money modal" loading="lazy" /></td>
+    <td align="center"><img src="docs/img/03_modal_alumnos.jpg" width="250" alt="Students modal" loading="lazy" /></td>
+    <td align="center"><img src="docs/img/04_modal_reputacion.jpg" width="250" alt="Reputation modal" loading="lazy" /></td>
   </tr>
 </table>
 
@@ -93,10 +93,10 @@
 
 <div align="center">
   <a href="https://youtu.be/EXZPWsRJTgE">
-    <img src="https://i.ytimg.com/vi/EXZPWsRJTgE/hqdefault.jpg" width="380" alt="Demo YouTube: Menú interactivo y monedas voladoras">
+    <img src="https://i.ytimg.com/vi/EXZPWsRJTgE/hqdefault.jpg" width="380" alt="Demo YouTube: Menú interactivo y monedas voladoras" loading="lazy">
   </a>
   <br>
   <a href="https://youtu.be/EXZPWsRJTgE">
-    <img src="https://img.shields.io/badge/▶_Ver_Demo_en_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Ver en YouTube">
+    <img src="https://img.shields.io/badge/▶_Ver_Demo_en_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Ver en YouTube" loading="lazy">
   </a>
 </div>

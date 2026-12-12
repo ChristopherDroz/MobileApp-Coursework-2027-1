@@ -90,16 +90,16 @@ Capturas del recorrido en video (11/12/2026), recortadas del video para que se v
 
 **Selector de dificultad.** Se puede elegir «Sin rival», «Fácil», «Normal» o «Difícil» antes de empezar.
 
-![Selector de dificultad con Normal elegido](docs/img/01_selector_dificultad.jpg)
+<img src="docs/img/01_selector_dificultad.jpg" alt="Selector de dificultad con Normal elegido" loading="lazy">
 
 **Inteligencia del rival.** Muestra la dificultad, el estado, la próxima decisión y su motivo, el dinero, la cuota y las últimas acciones.
 
-![Panel Inteligencia del rival](docs/img/02_inteligencia_rival.jpg)
+<img src="docs/img/02_inteligencia_rival.jpg" alt="Panel Inteligencia del rival" loading="lazy">
 
 **Estadísticas.** Dinero, edificios, alumnos, ingresos por ciclo y comparación de mercado con el rival.
 
-![Ventana de estadísticas](docs/img/03_estadisticas.jpg)
+<img src="docs/img/03_estadisticas.jpg" alt="Ventana de estadísticas" loading="lazy">
 
 **Guardar partida.** Selección de ranura; en el QA se comprobó que la dificultad se conserva al cargar.
 
-![Selección de ranura para guardar](docs/img/04_guardar_partida.jpg)
+<img src="docs/img/04_guardar_partida.jpg" alt="Selección de ranura para guardar" loading="lazy">

@@ -88,5 +88,5 @@ Video de la ejecución: [`Screen_recording_20260930_182438.webm`](https://github
 
 | | |
 |:---:|:---:|
-| <img src="docs/img/01_antes_hud.jpg" width="400"><br>**Antes:** el HUD decía "mantén Y" para atacar | <img src="docs/img/02_antes_menu_combate.jpg" width="400"><br>**Antes:** Y abre el menú *Modo de combate*, no ataca |
-| <img src="docs/img/03_despues_espanol.jpg" width="400"><br>**Después, español:** "pulsa B para atacar" | <img src="docs/img/04_despues_ingles.jpg" width="400"><br>**Después, inglés:** "press B to attack" |
+| <img src="docs/img/01_antes_hud.jpg" width="400" loading="lazy"><br>**Antes:** el HUD decía "mantén Y" para atacar | <img src="docs/img/02_antes_menu_combate.jpg" width="400" loading="lazy"><br>**Antes:** Y abre el menú *Modo de combate*, no ataca |
+| <img src="docs/img/03_despues_espanol.jpg" width="400" loading="lazy"><br>**Después, español:** "pulsa B para atacar" | <img src="docs/img/04_despues_ingles.jpg" width="400" loading="lazy"><br>**Después, inglés:** "press B to attack" |

@@ -4,7 +4,7 @@
 **Tecnología:** Flutter 3.47.2 (Dart 3.13.2) + Flame
 **Origen:** [Gera120312/AplicacionesMoviles_ESCOM/TorrePixel](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel), commit [`c255568`](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/commit/c255568)
 
-<a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/hqdefault.jpg" width="420" alt="Video narrado: Juego de Torre Pixel"></a>
+<a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/hqdefault.jpg" width="420" alt="Video narrado: Juego de Torre Pixel" loading="lazy"></a>
 
 **▶ [Video narrado de evidencia](https://youtu.be/3xWv-lUZhpg)** (2:34). Los enlaces a cada parte del video están en la sección [Evidencias](#evidencias--evidence).
 
@@ -116,7 +116,7 @@ Capturas tomadas en el celular Android real con la versión release.
 
 | | | |
 |:---:|:---:|:---:|
-| <img src="docs/img/01_menu.jpg" width="220"><br>**Menú principal:** récord, monedas acumuladas e instrucciones | <img src="docs/img/02_tienda.jpg" width="220"><br>**Tienda:** el aspecto en uso aparece en verde y los que no alcanzan, oscurecidos | <img src="docs/img/03_tienda_dorado.jpg" width="220"><br>**Tienda (resto):** Rana, Rey y Dorado |
-| <img src="docs/img/04_inicio_partida.jpg" width="220"><br>**Inicio de partida:** HUD con puntos, altura y monedas | <img src="docs/img/05_plataforma_madera.jpg" width="220"><br>**Plataforma de madera** a 115 m | <img src="docs/img/06_atardecer.jpg" width="220"><br>**Atardecer:** a 166 m el cielo se oscurece |
-| <img src="docs/img/07_murcielago_resorte.jpg" width="220"><br>**Murciélago y resorte** a partir de 150 m | <img src="docs/img/08_fin_de_juego.jpg" width="220"><br>**Fin de juego:** puntos, altura y monedas | <img src="docs/img/09_aspecto_explorador.jpg" width="220"><br>**Aspecto Explorador** en partida |
-| <img src="docs/img/10_nuevo_record.jpg" width="220"><br>**Nuevo récord:** 385 puntos a 344 m | | |
+| <img src="docs/img/01_menu.jpg" width="220" loading="lazy"><br>**Menú principal:** récord, monedas acumuladas e instrucciones | <img src="docs/img/02_tienda.jpg" width="220" loading="lazy"><br>**Tienda:** el aspecto en uso aparece en verde y los que no alcanzan, oscurecidos | <img src="docs/img/03_tienda_dorado.jpg" width="220" loading="lazy"><br>**Tienda (resto):** Rana, Rey y Dorado |
+| <img src="docs/img/04_inicio_partida.jpg" width="220" loading="lazy"><br>**Inicio de partida:** HUD con puntos, altura y monedas | <img src="docs/img/05_plataforma_madera.jpg" width="220" loading="lazy"><br>**Plataforma de madera** a 115 m | <img src="docs/img/06_atardecer.jpg" width="220" loading="lazy"><br>**Atardecer:** a 166 m el cielo se oscurece |
+| <img src="docs/img/07_murcielago_resorte.jpg" width="220" loading="lazy"><br>**Murciélago y resorte** a partir de 150 m | <img src="docs/img/08_fin_de_juego.jpg" width="220" loading="lazy"><br>**Fin de juego:** puntos, altura y monedas | <img src="docs/img/09_aspecto_explorador.jpg" width="220" loading="lazy"><br>**Aspecto Explorador** en partida |
+| <img src="docs/img/10_nuevo_record.jpg" width="220" loading="lazy"><br>**Nuevo récord:** 385 puntos a 344 m | | |

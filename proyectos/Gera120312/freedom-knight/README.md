@@ -4,7 +4,7 @@
 **Mi fork:** [Gera120312/Freedom-Knight](https://github.com/Gera120312/Freedom-Knight)
 **Aportación:** individual (Gerardo Rendón Bibiano, [@Gera120312](https://github.com/Gera120312))
 
-<a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/hqdefault.jpg" width="420" alt="Video narrado: Aportaciones al juego de Freedom Knight"></a>
+<a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/hqdefault.jpg" width="420" alt="Video narrado: Aportaciones al juego de Freedom Knight" loading="lazy"></a>
 
 **▶ [Video narrado de evidencia](https://youtu.be/pWk3d_x1iHk)** (12:13), grabado con la versión descargada de Google Play. Los enlaces a cada capítulo del video están en la sección [Evidencias](#evidencias--evidence).
 
@@ -99,17 +99,17 @@ Usé asistentes de IA para generar y revisar código, preparar la documentación
 
 | | |
 |:---:|:---:|
-| <img src="docs/img/historia_01_menu_modo_historia.jpg" width="400"><br>Menú del Modo Historia con progreso guardado | <img src="docs/img/historia_02_capitulo1_titulo.jpg" width="400"><br>Título del Capítulo 1 |
-| <img src="docs/img/historia_03_duendes_combate.jpg" width="400"><br>Combate contra la horda de duendes | <img src="docs/img/historia_04_dialogo_aldric.jpg" width="400"><br>Diálogo con el aliado Aldric |
-| <img src="docs/img/historia_05_tienda_tomas.jpg" width="400"><br>Tienda de Tomás: compra de pociones con oro | <img src="docs/img/historia_06_jefe_grukk.jpg" width="400"><br>Jefe Grukk con su barra de vida |
-| <img src="docs/img/historia_07_tienda_grukk.jpg" width="400"><br>Tienda de Grukk en el Capítulo 3 | <img src="docs/img/historia_08_guardian_sombras.jpg" width="400"><br>Guardián de las Sombras en el Modo Historia |
-| <img src="docs/img/historia_09_mapa_fuego_lava.jpg" width="400"><br>Capítulo 3: mapa de fuego con lava animada | <img src="docs/img/historia_10_lava_pozas.jpg" width="400"><br>Pozas de lava con bordes suaves (shader) |
-| <img src="docs/img/historia_11_dragon_ascuarion.jpg" width="400"><br>Jefe final: el dragón Ascuarión | <img src="docs/img/historia_12_capitulo_completado.jpg" width="400"><br>Capítulo completado |
+| <img src="docs/img/historia_01_menu_modo_historia.jpg" width="400" loading="lazy"><br>Menú del Modo Historia con progreso guardado | <img src="docs/img/historia_02_capitulo1_titulo.jpg" width="400" loading="lazy"><br>Título del Capítulo 1 |
+| <img src="docs/img/historia_03_duendes_combate.jpg" width="400" loading="lazy"><br>Combate contra la horda de duendes | <img src="docs/img/historia_04_dialogo_aldric.jpg" width="400" loading="lazy"><br>Diálogo con el aliado Aldric |
+| <img src="docs/img/historia_05_tienda_tomas.jpg" width="400" loading="lazy"><br>Tienda de Tomás: compra de pociones con oro | <img src="docs/img/historia_06_jefe_grukk.jpg" width="400" loading="lazy"><br>Jefe Grukk con su barra de vida |
+| <img src="docs/img/historia_07_tienda_grukk.jpg" width="400" loading="lazy"><br>Tienda de Grukk en el Capítulo 3 | <img src="docs/img/historia_08_guardian_sombras.jpg" width="400" loading="lazy"><br>Guardián de las Sombras en el Modo Historia |
+| <img src="docs/img/historia_09_mapa_fuego_lava.jpg" width="400" loading="lazy"><br>Capítulo 3: mapa de fuego con lava animada | <img src="docs/img/historia_10_lava_pozas.jpg" width="400" loading="lazy"><br>Pozas de lava con bordes suaves (shader) |
+| <img src="docs/img/historia_11_dragon_ascuarion.jpg" width="400" loading="lazy"><br>Jefe final: el dragón Ascuarión | <img src="docs/img/historia_12_capitulo_completado.jpg" width="400" loading="lazy"><br>Capítulo completado |
 
 ### Guardián de las Sombras e inventario (PR #6)
 
 | | |
 |:---:|:---:|
-| <img src="docs/img/inventario_01.jpg" width="400"><br>Guardián de las Sombras a la izquierda, con barra de vida y botón de mochila | <img src="docs/img/inventario_02.jpg" width="400"><br>Guardián de las Sombras a la derecha en Arcade |
-| <img src="docs/img/inventario_03.jpg" width="400"><br>Equipo tirado por los enemigos, listo para recoger | <img src="docs/img/inventario_04.jpg" width="400"><br>Inventario 7/12 con Espada de las Sombras (+4 ataque) y Armadura de Acero (+3 defensa) equipadas |
-| <img src="docs/img/inventario_05.jpg" width="400"><br>Vista cercana del Guardián y su escala frente al jugador | |
+| <img src="docs/img/inventario_01.jpg" width="400" loading="lazy"><br>Guardián de las Sombras a la izquierda, con barra de vida y botón de mochila | <img src="docs/img/inventario_02.jpg" width="400" loading="lazy"><br>Guardián de las Sombras a la derecha en Arcade |
+| <img src="docs/img/inventario_03.jpg" width="400" loading="lazy"><br>Equipo tirado por los enemigos, listo para recoger | <img src="docs/img/inventario_04.jpg" width="400" loading="lazy"><br>Inventario 7/12 con Espada de las Sombras (+4 ataque) y Armadura de Acero (+3 defensa) equipadas |
+| <img src="docs/img/inventario_05.jpg" width="400" loading="lazy"><br>Vista cercana del Guardián y su escala frente al jugador | |

@@ -1,6 +1,6 @@
 # Guía en español para abrir el pull request
 
-[![English](assets/english.svg)](pull_request_template.md)
+<a href="pull_request_template.md"><img src="assets/english.svg" alt="English" loading="lazy"></a>
 
 **El título y la descripción del PR se entregan en inglés.** Esta página explica los campos en español. No es un segundo formato de entrega.
 

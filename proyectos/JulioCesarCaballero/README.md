@@ -1,58 +1,57 @@
 # JulioCesarCaballero · Portafolio DAMN 2027-1
 
-<p align="center"><img src="docs/img/edutycoon-banner.svg" width="760" alt="Banner original de EduTycoon"></p>
+<p align="center"><img src="docs/img/edutycoon-banner.svg" width="760" alt="Banner original de EduTycoon" loading="lazy"></p>
 
 <p align="center">
-  <a href="https://github.com/JulioCesarCaballero"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub"></a>
-  <a href="../../README.es.md#catálogo-del-semestre"><img src="https://img.shields.io/static/v1?label=&amp;message=Cat%C3%A1logo%20DAMN&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Catálogo DAMN"></a>
+  <a href="https://github.com/JulioCesarCaballero"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="../../README.es.md#catálogo-del-semestre"><img src="https://img.shields.io/static/v1?label=&amp;message=Cat%C3%A1logo%20DAMN&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Catálogo DAMN" loading="lazy"></a>
 </p>
 
 ## EduTycoon
-
 **ES.** Juego isométrico de gestión universitaria para Android. Julio aportó el ciclo día y noche, eventos de decisión, reglas de compra, autoguardado y la integración con CI.
 
 **EN.** An isometric campus management game for Android. Julio contributed the day and night cycle, decision events, purchase rules, autosave, and CI integration.
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20%2B%20libGDX&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin + libGDX">
-  <img src="https://img.shields.io/static/v1?label=&amp;message=Android%201.4&amp;color=237D52&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android 1.4">
-  <img src="https://img.shields.io/static/v1?label=&amp;message=37%20pruebas&amp;color=21813D&amp;style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="37 pruebas">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20%2B%20libGDX&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin + libGDX" loading="lazy">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Android%201.4&amp;color=237D52&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android 1.4" loading="lazy">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=37%20pruebas&amp;color=21813D&amp;style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="37 pruebas" loading="lazy">
 </p>
 
 <p align="center">
-  <a href="README.md#detalle-técnico"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto"></a>
+  <a href="README.md#detalle-técnico"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=245A97&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2313&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #13"></a>
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2313&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #13" loading="lazy"></a>
 </p>
 
 **Video / Demo**
 
 <p align="center">
-  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/maxresdefault.jpg" width="480" alt="Miniatura del video de EduTycoon"></a><br>
-  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo"></a>
+  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/maxresdefault.jpg" width="480" alt="Miniatura del video de EduTycoon" loading="lazy"></a><br>
+  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo" loading="lazy"></a>
 </p>
 
 **Capturas / Screenshots**
 
 <p align="center">
-  <a href="docs/img/dn-03-night-lights.jpg"><img src="docs/img/dn-03-night-lights.jpg" width="720" alt="Luces del campus de noche"></a><br>
+  <a href="docs/img/dn-03-night-lights.jpg"><img src="docs/img/dn-03-night-lights.jpg" width="720" alt="Luces del campus de noche" loading="lazy"></a><br>
   <sub>Luces del campus de noche</sub>
 </p>
 
 <p align="center">
-  <a href="docs/img/de-01-decision-event.jpg"><img src="docs/img/de-01-decision-event.jpg" width="720" alt="Evento de decisión"></a><br>
+  <a href="docs/img/de-01-decision-event.jpg"><img src="docs/img/de-01-decision-event.jpg" width="720" alt="Evento de decisión" loading="lazy"></a><br>
   <sub>Evento de decisión</sub>
 </p>
 
 <p align="center">
-  <a href="docs/img/pc-01-building-window.jpg"><img src="docs/img/pc-01-building-window.jpg" width="720" alt="Compra bloqueada por saldo"></a><br>
+  <a href="docs/img/pc-01-building-window.jpg"><img src="docs/img/pc-01-building-window.jpg" width="720" alt="Compra bloqueada por saldo" loading="lazy"></a><br>
   <sub>Compra bloqueada por saldo</sub>
 </p>
 
 ## Detalle técnico
-
 <details>
 <summary>Ver aportaciones y pruebas / See contributions and tests</summary>
 
@@ -68,16 +67,14 @@
 | 🤝 Team role | Integrator for a 4-person team: reviewed and merged teammates' PRs |
 
 ## What the demo shows
-
 The video shows the day and night cycle, decision events, the purchase rule, autosave, and CI.
 
 ---
 
 ## Highlights
-
 ### 1. Day/night cycle: a real-time simulation that drives the game economy · [PR #31](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/31)
 
-<p align="center"><img src="docs/img/dn-01-day.jpg" width="260" alt="Day with the in-game clock"> <img src="docs/img/dn-03-night-lights.jpg" width="260" alt="Night with campus lights"> <img src="docs/img/dn-04-dawn-summary.jpg" width="260" alt="Dawn summary"></p>
+<p align="center"><img src="docs/img/dn-01-day.jpg" width="260" alt="Day with the in-game clock" loading="lazy"> <img src="docs/img/dn-03-night-lights.jpg" width="260" alt="Night with campus lights" loading="lazy"> <img src="docs/img/dn-04-dawn-summary.jpg" width="260" alt="Dawn summary" loading="lazy"></p>
 
 I made time a core game mechanic. Each game day runs from 06:00 to 06:00 on an in-game clock.
 
@@ -88,7 +85,7 @@ I made time a core game mechanic. Each game day runs from 06:00 to 06:00 on an i
 
 ### 2. Decision-event engine: player choices with economic trade-offs · [PR #15](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/15)
 
-<p align="center"><img src="docs/img/de-01-decision-event.jpg" width="420" alt="Decision window"></p>
+<p align="center"><img src="docs/img/de-01-decision-event.jpg" width="420" alt="Decision window" loading="lazy"></p>
 
 A rules engine fires up to 3 dilemmas per game day and plugs into the game loop through an observer interface.
 
@@ -99,7 +96,7 @@ A rules engine fires up to 3 dilemmas per game day and plugs into the game loop 
 
 ### 3. Purchase rule: domain rules enforced in one place · [PR #7](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/7)
 
-<p align="center"><img src="docs/img/pc-01-building-window.jpg" width="480" alt="Not enough money: missing amount and disabled button"></p>
+<p align="center"><img src="docs/img/pc-01-building-window.jpg" width="480" alt="Not enough money: missing amount and disabled button" loading="lazy"></p>
 
 I modeled every purchase as a typed result (`Permitida`, `SaldoInsuficiente`, `NivelMaximo`), so the player can never spend more than they have.
 
@@ -109,7 +106,7 @@ I modeled every purchase as a typed result (`Permitida`, `SaldoInsuficiente`, `N
 
 ### 4. Reliable autosave · [PR #18](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/18)
 
-<p align="center"><img src="docs/img/as-01-before-exit.jpg" width="260" alt="Before leaving"> <img src="docs/img/as-02-after-reload.jpg" width="260" alt="After reloading"></p>
+<p align="center"><img src="docs/img/as-01-before-exit.jpg" width="260" alt="Before leaving" loading="lazy"> <img src="docs/img/as-02-after-reload.jpg" width="260" alt="After reloading" loading="lazy"></p>
 
 The game saves to the player's slot at the end of every cycle, when the app goes to background, and when the player exits a match. A guard prevents two saves from running at once. It is tested against a fake persistence layer (**5 tests**).
 
@@ -128,14 +125,12 @@ I set up a GitHub Actions pipeline that runs the unit tests and builds the debug
 - **Documentation.** I drew the [project architecture diagrams](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/4) for the team.
 
 ## ⚙️ Engineering evidence
-
 | Game cycle architecture | CI on a pull request |
 |---|---|
-| <img src="docs/img/edutycoon-game-cycle-architecture.png" width="380" alt="Game cycle architecture"> | <img src="docs/img/edutycoon-ci-checks.png" width="380" alt="CI checks passing"> |
+| <img src="docs/img/edutycoon-game-cycle-architecture.png" width="380" alt="Game cycle architecture" loading="lazy"> | <img src="docs/img/edutycoon-ci-checks.png" width="380" alt="CI checks passing" loading="lazy"> |
 | My day/night, decision and autosave engines plug into this cycle. | The tests and the build pass before merge. |
 
 ## How my systems fit in the game loop
-
 ```mermaid
 flowchart LR
     C(("Game cycle<br/>every 30 s")) --> DN["Day/night cycle"]
@@ -151,11 +146,9 @@ flowchart LR
 **Stack:** Kotlin · libGDX · Android · Room/SQLite · JUnit · GitHub Actions · Google Play Console
 
 ## Resumen en español
-
 En **EduTycoon**, un juego tycoon para Android publicado en prueba cerrada de Google Play, diseñé y entregué el **ciclo día/noche** con economía nocturna y resumen diario, el **motor de eventos de decisión**, la **regla de compra**, el **autoguardado** y el **pipeline de CI**. Escribí **37 pruebas unitarias** para estos sistemas. También fui el **integrador del equipo**: revisé y fusioné los PR de mis compañeros y entregué el PR integrado de la Entrega 3 al repositorio del curso.
 
 ## Credits
-
 Team: Manuel Aragón Martínez ([@ManuelAAM](https://github.com/ManuelAAM)), Brandon Velázquez Beltrán ([@BrandonVel47](https://github.com/BrandonVel47)) and María Guadalupe Hernández Alvirde. The original game is by Emmanuel Juárez Palma ([MIT](https://github.com/EmmanuelJuarez14/EDU_Tycoon)). Course integration and releases by M. en C. Gabriel Hurtado Avilés. Source: [gabrielhuav/EDU_Tycoon@a7a0a52](https://github.com/gabrielhuav/EDU_Tycoon/tree/a7a0a52e7223430bf05384aa848ce15720ce9a2a).
 
 </details>

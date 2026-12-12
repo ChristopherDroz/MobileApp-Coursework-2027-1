@@ -96,11 +96,11 @@ My work: design and logic of the Extraordinary finishers, the Resit Exam practic
 
 Screenshots in `docs/img/`:
 
-![CP-02: EXAMEN EXTRAORDINARIO button in the modes menu](docs/img/cp02-boton-menu.jpeg)
-![CP-02: selector with the 3 fighters that have an Extraordinary](docs/img/cp02-selector.jpeg)
-![CP-06: 19 unit tests passed](docs/img/cp06-tests-19-passed.png)
-![CP-07: STEPS panel before the fix (OCULTAR cut off)](docs/img/cp07-pasos-antes.jpeg)
-![CP-07: STEPS panel after the fix (OCULTAR complete)](docs/img/cp07-pasos-despues.jpeg)
+<img src="docs/img/cp02-boton-menu.jpeg" alt="CP-02: EXAMEN EXTRAORDINARIO button in the modes menu" loading="lazy">
+<img src="docs/img/cp02-selector.jpeg" alt="CP-02: selector with the 3 fighters that have an Extraordinary" loading="lazy">
+<img src="docs/img/cp06-tests-19-passed.png" alt="CP-06: 19 unit tests passed" loading="lazy">
+<img src="docs/img/cp07-pasos-antes.jpeg" alt="CP-07: STEPS panel before the fix (OCULTAR cut off)" loading="lazy">
+<img src="docs/img/cp07-pasos-despues.jpeg" alt="CP-07: STEPS panel after the fix (OCULTAR complete)" loading="lazy">
 
 Videos (too large for this repo, linked):
 - Video 1 (CP-01, CP-04): Charro Negro's PACTO COBRADO in a normal fight, and the end of round 1.

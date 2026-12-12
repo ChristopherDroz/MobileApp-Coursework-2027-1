@@ -99,24 +99,24 @@ Capturas del recorrido del 11/12/2026, recortadas para quitar la barra de estado
 
 **Plan con tres acciones.** El agente propone crear un evento, poner una alarma y guardar una nota, y pide una sola confirmación.
 
-![Plan de tres acciones con el botón Confirmar todo](docs/img/01_plan_tres_acciones.jpg)
+<img src="docs/img/01_plan_tres_acciones.jpg" alt="Plan de tres acciones con el botón Confirmar todo" loading="lazy">
 
 **Resultado.** Tras confirmar, el agente informa de lo que hizo.
 
-![Resultado de las tres acciones](docs/img/02_resultado_confirmado.jpg)
+<img src="docs/img/02_resultado_confirmado.jpg" alt="Resultado de las tres acciones" loading="lazy">
 
 **Editar una nota (mejora 2).** El agente busca la nota por ID y propone el cambio de contenido antes de modificarla.
 
-![Plan para editar una nota](docs/img/03_editar_nota_plan.jpg)
+<img src="docs/img/03_editar_nota_plan.jpg" alt="Plan para editar una nota" loading="lazy">
 
 **Recordatorios pendientes (mejora 3).** Hoja en Inicio con el recordatorio programado y un botón Cancelar.
 
-![Hoja de recordatorios pendientes en Inicio](docs/img/04_recordatorios_pendientes.jpg)
+<img src="docs/img/04_recordatorios_pendientes.jpg" alt="Hoja de recordatorios pendientes en Inicio" loading="lazy">
 
 **Cancelar un recordatorio (mejora 3).** El agente lista los pendientes y propone cancelar uno, con confirmación.
 
-![Plan para cancelar un recordatorio](docs/img/05_cancelar_recordatorio_plan.jpg)
+<img src="docs/img/05_cancelar_recordatorio_plan.jpg" alt="Plan para cancelar un recordatorio" loading="lazy">
 
 **Historial.** Cada instrucción y sus pasos quedan registrados.
 
-![Historial del agente](docs/img/06_historial.jpg)
+<img src="docs/img/06_historial.jpg" alt="Historial del agente" loading="lazy">
