@@ -1,25 +1,39 @@
-# Angel Ricardo Téllez Girón Castro · Mobile Projects 2027-1
+# Angel Ricardo Téllez Girón Castro · Portafolio DAMN 2027-1
 
-**Native Mobile Application Development (DAMN) 2027-1 · IPN ESCOM** · [@Angelricardotgc](https://github.com/Angelricardotgc)
+IPN · ESCOM · 7CV4 · [Perfil de GitHub](https://github.com/Angelricardotgc)
 
-## Español
+## Lexi: Práctica Dual
 
-Durante el semestre trabajé en dos proyectos Android: **Lexi**, una app para practicar vocabulario español-inglés publicada en Google Play, y **Politécnico Open World (POW)**, un juego de equipo al que aporté una mejora de audio y apoyo de QA.
+Juego nativo de Android para practicar vocabulario español–inglés con Kotlin y Jetpack Compose. Amplié el vocabulario a 100 palabras con reanudación de la práctica, implementé el selector de nivel con subniveles CEFR y regla de desbloqueo del 70 %, y añadí la pantalla de Repaso y documentación para testers.
 
-| Proyecto | Qué hice | Ficha |
-|---|---|---|
-| **Lexi** · Kotlin + Jetpack Compose | Cuatro PR fusionados: ampliación del vocabulario a 100 palabras con reanudación de la práctica, selector de nivel con subniveles CEFR y regla de desbloqueo del 70 %, pantalla de Repaso y un cambio de documentación | [lexi-android/](lexi-android/README.md) |
-| **Politécnico Open World** · Android / KMP | Sonido de victoria de La Llorona (PR #173), voces del Charro Negro (PR #188) y revisiones QA de PR solicitadas por el profesor Avilés | [politecnico-open-world/](politecnico-open-world/README.md) |
+Native Android vocabulary game in Spanish and English. My contributions include the 100-word practice with resume, the CEFR level selector and its 70% unlock rule, Review, and tester documentation.
 
-**Videos:** [Lexi](https://youtu.be/zM1knQq__Vo) · [Politécnico Open World](https://youtu.be/FmPemoPHijw)
+[Ficha técnica y aportaciones](lexi-android/README.md) · [Video de mi aportación a Lexi](https://youtu.be/zM1knQq__Vo)
 
-## English
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="../NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg"><img src="../NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg" width="180" loading="lazy" alt="Selector de modo y niveles de Lexi"></a><br><sub>Selector de nivel</sub></td>
+    <td align="center" valign="top"><a href="../NyaSanchez/lexi-android/docs/img/lexi-entrada-tablero-v2.png"><img src="../NyaSanchez/lexi-android/docs/img/lexi-entrada-tablero-v2.png" width="180" loading="lazy" alt="Tablero de Lexi con letras en la fila activa"></a><br><sub>Entrada en el tablero</sub></td>
+    <td align="center" valign="top"><a href="../GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg"><img src="../GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg" width="180" loading="lazy" alt="Resultado guardado y ejemplo bilingüe en Lexi"></a><br><sub>Resultado y ejemplo bilingüe</sub></td>
+  </tr>
+</table>
 
-This semester I worked on two Android projects: **Lexi**, a Spanish-English vocabulary practice app published on Google Play, and **Politécnico Open World (POW)**, a team game where I contributed audio work and QA support.
+Capturas del equipo. El selector corresponde a mi aportación y está documentado en la ficha de NyaSanchez, que también conserva el tablero. El resultado guardado procede de la entrega de GoldPanter21. Mi ficha enlaza además las capturas originales de los PR del selector y de Repaso.
 
-| Project | What I did | Page |
-|---|---|---|
-| **Lexi** · Kotlin + Jetpack Compose | Four PRs: vocabulary expanded to 100 words with resume-where-you-left-off practice, level selector with CEFR sublevels and a 70 % unlock rule, a Review page, and a documentation fix | [lexi-android/](lexi-android/README.md) |
-| **Politécnico Open World** · Android / KMP | Llorona victory sound (PR #173), Charro Negro voices (PR #188) and QA reviews of PRs requested by Prof. Avilés | [politecnico-open-world/](politecnico-open-world/README.md) |
+## Politécnico Open World (POW)
 
-**Videos:** [Lexi](https://youtu.be/zM1knQq__Vo) · [Politécnico Open World](https://youtu.be/FmPemoPHijw)
+Juego de equipo al que aporté el sonido de victoria de La Llorona, voces para el Charro Negro y revisiones de QA.
+
+Team game. I contributed La Llorona's victory audio, Charro Negro voice lines, and QA reviews.
+
+[Ficha técnica y aportaciones](politecnico-open-world/README.md) · [Video de mi aportación a POW](https://youtu.be/FmPemoPHijw)
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="../NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png"><img src="../NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png" width="180" loading="lazy" alt="Menú de POW con la opción Coleccionables"></a><br><sub>Menú con Coleccionables</sub></td>
+    <td align="center" valign="top"><a href="../NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png"><img src="../NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png" width="180" loading="lazy" alt="Catálogo de peleadores y búsqueda en POW"></a><br><sub>Catálogo y búsqueda</sub></td>
+    <td align="center" valign="top"><a href="../NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png"><img src="../NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png" width="180" loading="lazy" alt="Hoja de sprites en el visor de POW"></a><br><sub>Visor de sprites</sub></td>
+  </tr>
+</table>
+
+Vista del proyecto compartida por NyaSanchez en la compilación previa 1.0.0.21. El video de esta ficha reúne mi evidencia de audio y QA.

@@ -20,14 +20,15 @@ Ritmo Descontrolado is an original 2D rhythm game created from scratch for mobil
 
 The linked gameplay video is the available demonstration. The public repository currently contains documentation but no Godot source or APK, so a reproducible build cannot yet be obtained from it. Once the source is available, import `project.godot` in Godot 4 and press F5. Android export requires export templates and Android configuration. The test device, exact engine version and physical Android verification are not documented here. Third-party music is credited in the game.
 
-## Source and evidence / Repositorio y evidencias
+## Source / Repositorio
 
 - [Project repository](https://github.com/Chieloni/RitmoDescontrolado)
 - [Submission reference: 53885f9](https://github.com/Chieloni/RitmoDescontrolado/commit/53885f9fd75909d110bdcf684d5bb2158b34e282) — documentation snapshot, not a source-code build.
-- [Gameplay and functionality demonstration](https://youtu.be/FkVBnXNqU3s)
 
-[![Gameplay video](https://i.ytimg.com/vi/FkVBnXNqU3s/hqdefault.jpg)](https://youtu.be/FkVBnXNqU3s)
+## Evidencias / Evidence
 
-Video proporcionado por la autora / Contributor-provided gameplay video.
+### Video de jugabilidad / Gameplay video
+
+Demostración proporcionada por la autora. / Demonstration provided by the contributor. [Ver video / Watch video](https://youtu.be/FkVBnXNqU3s)
 
 **Documentation gaps / Pendientes:** source code, reproducible build, authorized full screenshots, detailed credits and license references, and IAS/CI/AI-use records where required by the course.

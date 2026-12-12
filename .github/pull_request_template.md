@@ -18,5 +18,6 @@ Describe your work and link relevant commits, pull requests or reviews. Credit t
 
 - [ ] My pull request title and description are written in English.
 - [ ] My submission is under my GitHub username.
-- [ ] The projects include their README files and authorized evidence.
+- [ ] My portfolio README presents both projects with a description, a project page, a demo video, and three full screenshots per project.
+- [ ] Both project pages include authorized evidence and credit their contributors.
 - [ ] I did not include credentials, signing material, or personal data.

@@ -1,16 +1,31 @@
-# Activity 6 — Final project submission by fork
+# Activity 6. Final project submission and closed testing
 
 [![Español](.github/assets/espanol.svg)](ACTIVIDAD_06.md)
 
 **DAMN · 2027-1 · Group 7CV4**
 
-Collect the projects you developed this semester in **your own fork** of the [base repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1). The goal is for a reviewer to find, build and test your work and identify your contributions.
+Collect two projects from this semester in your own fork of the course repository and participate in both Google Play closed tests listed below.
 
-1. **Fork the repository.** Use your own GitHub account and work in a branch such as `entrega/your-username`.
-2. **Add your projects.** Use `proyectos/your-username/project-name/` and include source code, authorized assets and build instructions. If the project already has a repository, link it and identify the commit you are submitting.
-3. **Document what works and your contribution.** Start from the [project README template](plantillas/README_PROYECTO.md). Include a summary in both English and Spanish, your technology stack, the platforms you actually tested, run instructions, screenshots, limitations and verifiable contributions. Credit your team. Link your contributions to Salones and POW without duplicating those repositories. Keep the `README for IAS` and review, CI and AI-use evidence where applicable under the course plan.
-4. **Open a PR and submit its URL.** Open a pull request from your fork to the base repository. **Write its title and description in English.** Explain what you submitted, how it can be tested and where to find the evidence. Submit the PR URL in Classroom, not an archive or a Word/PDF report. Reviews and PRs already completed during the semester count; this activity does not restart that count.
+## Submit your portfolio by fork
 
-Do not include credentials, signing material, local configuration or personal data. Submit only code and assets you are authorized to share.
+1. **Create your fork.** Open the [base repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1), choose **Fork**, and work in a branch such as `entrega/your-username`.
+2. **Write your main portfolio README.** Create `proyectos/your-username/README.md`. For each of your two projects, include a short description, a link to its project page, a demo video, and three full screenshots with captions that explain what they show. Use the [portfolio template](plantillas/README_PORTAFOLIO.md). You can use Markdown or GitHub-compatible HTML to organize the page.
+3. **Include a project page for each project.** Use a separate subfolder per project under `proyectos/your-username/` and follow the [project README template](plantillas/README_PROYECTO.md). In English and Spanish, document its purpose, stack, platforms tested, build and run instructions, limitations, and your contribution. Credit your team and link the original repository and commit when applicable. For Salones and POW, link to your contributions without duplicating the repositories. Keep the `README for IAS` and review, CI, and AI-use evidence where applicable.
+4. **Open a PR and submit its URL.** Open a pull request from the branch in your fork to `main` in the base repository. Write the title and description in English. Explain what you submitted, how to test it, and where to find the evidence. Submit the PR URL in this Classroom assignment. PRs and reviews already completed during the semester still count.
 
-**Due date: to be confirmed.** This submission is separate from the App Store activity and Practice 10.
+Include only code and assets you are authorized to share. Exclude credentials, signing material, local configuration, and personal data.
+
+## Google Play closed tests
+
+For each app, open the invitation and join the test first. Use the same Google account to open the store listing, install the app, and try its main features.
+
+### Defensa ESCOM
+
+- [Invitation to join the closed test](https://play.google.com/apps/testing/ovh.gabrielhuav.defensaescom)
+- [Google Play listing for installation](https://play.google.com/store/apps/details?id=ovh.gabrielhuav.defensaescom)
+
+### Salones IPN
+
+The invitation and installation links will be added to this assignment.
+
+The due date is to be confirmed. Activity 6 is a separate submission from Activity 5 (App Store) and Practice 10.

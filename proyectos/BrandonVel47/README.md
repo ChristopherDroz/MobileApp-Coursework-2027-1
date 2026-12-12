@@ -2,7 +2,7 @@
 
 [Español](#español) · [English](#english)
 
-[@BrandonVel47](https://github.com/BrandonVel47) · IPN · ESCOM · 7CV4 · Boleta 2023630925
+[@BrandonVel47](https://github.com/BrandonVel47) · IPN · ESCOM · 7CV4
 
 ## Español
 

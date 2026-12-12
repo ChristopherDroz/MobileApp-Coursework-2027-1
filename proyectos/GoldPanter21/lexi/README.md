@@ -95,5 +95,5 @@ Evidencia ya publicada en el repositorio del equipo / Evidence already in the te
 
 | | |
 |:---:|:---:|
-| <img src="docs/img/01_tutorial.jpeg" width="300"><br>Tutorial con racha 0 | <img src="docs/img/02_meta_cumplida.jpeg" width="300"><br>Inicio con la meta del día cumplida y la racha |
+| <img src="docs/img/01_tutorial.jpeg" width="300"><br>Tutorial con racha 0 | <img src="docs/img/02_meta_cumplida.jpeg" width="300"><br>Resultado guardado y ejemplo bilingüe |
 | <img src="docs/img/03_colaboradores.jpeg" width="300"><br>Pantalla de colaboradores | <img src="docs/img/04_play_prueba_cerrada.jpg" width="300"><br>Play Console: versiones de la prueba cerrada |

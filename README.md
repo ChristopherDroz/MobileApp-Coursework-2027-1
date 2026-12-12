@@ -12,159 +12,100 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 [Activity 5 · Mac prompt for documenting the App Store release (Spanish)](README/ACTIVIDAD_05_MAC_APP_STORE.md).
 
-[Activity 6 — Final project submission by fork](ACTIVITY_06.md) is for group **7CV4**. It is separate from Activity 5 (App Store) and Practice 10.
+[Activity 6. Final project submission and closed testing](ACTIVITY_06.md) is for group **7CV4**. It is separate from Activity 5 (App Store) and Practice 10.
 
 ## Submit your projects
 
 1. **Fork** this repository with your GitHub account and create a branch such as `entrega/your-username`.
-2. Add your semester projects under `proyectos/your-username/project-name/`. Use the [project README template](plantillas/README_PROYECTO.md). Cite the original repository and commit if applicable, and preserve credits and license terms for team projects.
+2. Present two projects in `proyectos/your-username/README.md` using the [portfolio template](plantillas/README_PORTAFOLIO.md). Add a short description, a demo video, and three screenshots for each one. Use the [project page template](plantillas/README_PROYECTO.md) for the separate project READMEs. Cite the source repository and commit when applicable, and preserve team credits.
 3. Open a pull request from your fork to `main` in this repository. **Write the title and description in English.** Include what you submitted, how to run or test it, and where to find the evidence. The [Spanish guide](.github/PULL_REQUEST_GUIDE.es.md) explains the fields without changing the submission language.
-4. Submit the **pull request URL** in Classroom. Do not attach an archive or a Word/PDF report.
+4. Submit the **pull request URL** in Classroom and follow the [closed-test instructions](ACTIVITY_06.md#google-play-closed-tests).
 
 ## Semester portfolio
 
-**6 portfolios · 17 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+Expand a submission to see its projects. The project pages and evidence are in [proyectos](proyectos/).
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
-<br>
 
-| Project | What is submitted | Page |
-|---|---|---|
-| Freedom Knight | Story Mode prototype in Godot 4 · [PR #11](https://github.com/gabrielhuav/Freedom-Knight/pull/11) | [Open](proyectos/Chieloni/FreedomKnight/README.md) |
-| Ritmo Descontrolado | Original 2D rhythm game in Godot 4; source code not yet published | [Open](proyectos/Chieloni/RitmoDescontrolado/README.md) |
+[Full portfolio](proyectos/Chieloni/README.md)
 
-<a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://i.ytimg.com/vi/Wf9zA7XW_Wg/mqdefault.jpg" width="200" loading="lazy" alt="Freedom Knight video"></a>
-<a href="https://youtu.be/FkVBnXNqU3s"><img src="https://i.ytimg.com/vi/FkVBnXNqU3s/mqdefault.jpg" width="200" loading="lazy" alt="Ritmo Descontrolado video"></a>
+| Project | Description | Page and video |
+| --- | --- | --- |
+| Freedom Knight | Godot 4 prototype of the first Story Mode chapter, with combat, objectives, and progression. [PR #11](https://github.com/gabrielhuav/Freedom-Knight/pull/11) | [Project page](proyectos/Chieloni/FreedomKnight/README.md) · [Video](https://youtu.be/Wf9zA7XW_Wg) |
+| Ritmo Descontrolado | A Godot 4 rhythm game with four bosses, rhythm battles, and touch controls. | [Project page](proyectos/Chieloni/RitmoDescontrolado/README.md) · [Video](https://youtu.be/FkVBnXNqU3s) |
 
 </details>
 
 <details>
-<summary><b>Gera120312</b> · ⚔️ Freedom Knight · 🏫 POW · 🗼 Torre Pixel</summary>
-<br>
+<summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
 
-<p align="center"><img src="proyectos/Gera120312/docs/img/banner.svg" width="100%" alt="Gera120312 · DAMN 2027-1 portfolio"></p>
-<p align="center"><img src="https://img.shields.io/badge/Projects-3-7B4BC4?style=for-the-badge" alt="Projects: 3"> <img src="https://img.shields.io/badge/Merged%20contributions-3-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Merged contributions: 3"> <img src="https://img.shields.io/badge/Narrated%20videos-2-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Narrated videos: 2"> <img src="https://img.shields.io/badge/Tested%20on-physical%20Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Tested on: physical Android"></p>
-<p align="center"><b>Individual work</b> · two team games and one game of my own, all tested on an OPPO CPH2791 phone (Android 16).</p>
-<br>
+[Full portfolio](proyectos/Gera120312/README.md)
 
-<h3 align="center">⚔️ Freedom Knight</h3>
-<p align="center"><sub>Godot team action game for Android · <a href="https://github.com/gabrielhuav/Freedom-Knight">Repository</a> · <a href="proyectos/Gera120312/freedom-knight/README.md">Project page</a></sub></p>
-<p align="center"><img src="https://img.shields.io/badge/Godot-4.6.3-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot: 4.6.3"> <img src="https://img.shields.io/badge/GDScript-shader-355570?style=for-the-badge" alt="GDScript: shader"> <img src="https://img.shields.io/badge/Android-Google%20Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white" alt="Android: Google Play"></p>
+### Freedom Knight
 
-<table align="center">
-<tr>
-<td width="320" align="center" valign="middle">
-<a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="300" loading="lazy" alt="Freedom Knight narrated video"></a>
-<br>
-<sub>▶️ <a href="https://youtu.be/pWk3d_x1iHk"><b>Watch the narrated video (12:13)</b></a></sub>
-</td>
-<td valign="middle">
-<sub>2D action game · Godot 4.6.3 · GDScript · version published on Google Play</sub>
-<br><br>
-I built the game's <b>Story Mode</b> and a <b>progression system</b>: a mid-game boss, enemy loot and an inventory with equipment. Both features are now in <code>main</code>.
-<br><br>
-<b>29 commits · +5,045 lines · 61 files · 2 features merged</b>
-</td>
-</tr>
+Three Story Mode chapters, bosses, loot, and inventory in the 2D Android action game. [Project page](proyectos/Gera120312/freedom-knight/README.md) · [Demo video](https://youtu.be/pWk3d_x1iHk) · [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12) · [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)
+
+<table>
+  <tr>
+    <td align="center"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg" width="220" loading="lazy" alt="Story opening with Aldric"></a><br><sub>Story opening with Aldric</sub></td>
+    <td align="center"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg" width="220" loading="lazy" alt="Fight with Ascuarión"></a><br><sub>Fight with Ascuarión</sub></td>
+    <td align="center"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="220" loading="lazy" alt="Inventory and equipment"></a><br><sub>Inventory and equipment</sub></td>
+  </tr>
 </table>
-<br>
 
-<h4 align="center">📖 Story Mode</h4>
-<p align="center"><a href="https://github.com/gabrielhuav/Freedom-Knight/pull/10"><img src="https://img.shields.io/badge/Pull%20request-%2310-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #10"></a> → <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/12"><img src="https://img.shields.io/badge/Merged%20in-%2312-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Merged in: #12"></a></p>
+### Politécnico Open World (POW)
 
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg" width="280" loading="lazy" alt="Chapter 1: the ally Aldric guides the knight"><br><sub>Chapter 1: the ally Aldric guides the knight</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_lava.jpg" width="280" loading="lazy" alt="Chapter 3: fire map with shader lava"><br><sub>Chapter 3: fire map with shader lava</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg" width="280" loading="lazy" alt="Final boss: the dragon Ascuarión"><br><sub>Final boss: the dragon Ascuarión</sub></td></tr></table>
+Corrected the Story Mode HUD attack hint in Spanish and English. [Project page](proyectos/Gera120312/politecnico-open-world/README.md) · [Demo video](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)
 
-<table align="center">
-<tr>
-<td width="50%" valign="top"><b>✨ What I added</b><br><br>Three chapters with an intro cinematic, dialogue and objectives: <i>La aldea en ruinas</i>, <i>Las Tierras Oscuras</i> and <i>Las Tierras de Fuego</i>. The ally Aldric guides the player, animated goblins arrive in waves and each chapter ends with a boss: Grukk, the Shadow Guardian and the dragon Ascuarión, who calls reinforcements at half health. Every enemy drops <b>gold</b> to spend on potions in two shops. The fire map draws its lava with a <b>custom shader</b> (soft edges, glow and embers) instead of square tiles. I also fixed the intro <i>Skip</i> button.</td>
-<td width="50%" valign="top"><b>🎯 Why it matters</b><br><br>Before, Freedom Knight had no story, only Arcade, Boss Rush and multiplayer rounds. Story Mode gives the player goals, a reason to keep playing and saved progress per chapter. Gold and potions add a decision before every fight, and the shader turns a blocky map into one of the game's most striking scenes.</td>
-</tr>
+<table>
+  <tr>
+    <td align="center"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg" width="220" loading="lazy" alt="Previous hint"></a><br><sub>Previous hint</sub></td>
+    <td align="center"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="220" loading="lazy" alt="Corrected Spanish hint"></a><br><sub>Corrected Spanish hint</sub></td>
+    <td align="center"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg" width="220" loading="lazy" alt="Corrected English hint"></a><br><sub>Corrected English hint</sub></td>
+  </tr>
 </table>
-<br>
 
-<h4 align="center">👻 Shadow Guardian and inventory</h4>
-<p align="center"><a href="https://github.com/gabrielhuav/Freedom-Knight/pull/6"><img src="https://img.shields.io/badge/Pull%20request-%236-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #6"></a> → <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/2"><img src="https://img.shields.io/badge/Merged%20in-%232-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Merged in: #2"></a></p>
+### Torre Pixel
 
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_guardian.jpg" width="280" loading="lazy" alt="Shadow Guardian, a two-phase boss"><br><sub>Shadow Guardian, a two-phase boss</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_botin.jpg" width="280" loading="lazy" alt="Equipment dropped by enemies"><br><sub>Equipment dropped by enemies</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="280" loading="lazy" alt="12-slot backpack with equipped items"><br><sub>12-slot backpack with equipped items</sub></td></tr></table>
+A Flutter and Flame vertical platformer controlled by tilting the phone. [Project page](proyectos/Gera120312/torre-pixel/README.md) · [Demo video](https://youtu.be/3xWv-lUZhpg)
 
-<table align="center">
-<tr>
-<td width="50%" valign="top"><b>✨ What I added</b><br><br>A <b>two-phase boss</b> with its own animated sprite sheet and a telegraphed shadow wave, added to Arcade and Boss Rush. Enemies now drop <b>equipment</b> that the knight picks up into a <b>12-slot backpack</b> (key <b>I</b> or the on-screen button). Four items, two swords and two armors, add attack or defense when equipped, and the inventory is saved with the game. Loot is disabled in multiplayer until it can be synchronized.</td>
-<td width="50%" valign="top"><b>🎯 Why it matters</b><br><br>Defeating enemies used to give nothing but points. Loot rewards every fight, equipment makes the knight stronger over time, and the Guardian gives Arcade a real mid-game challenge. The work was merged through PR #2, which keeps my 25 commits.</td>
-</tr>
-</table>
-<br>
-
----
-
-<h3 align="center">🏫 Politécnico Open World</h3>
-<p align="center"><sub>Kotlin Multiplatform team game · <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld">Repository</a> · <a href="proyectos/Gera120312/politecnico-open-world/README.md">Project page</a></sub></p>
-<p align="center"><img src="https://img.shields.io/badge/Kotlin-Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin: Multiplatform"> <img src="https://img.shields.io/badge/Android-API%2037-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android: API 37"> <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161"><img src="https://img.shields.io/badge/Pull%20request-%23161-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #161"></a></p>
-
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg" width="420" loading="lazy" alt="Before: the HUD said “hold Y” to attack"><br><sub>Before: the HUD said “hold Y” to attack</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/portada.jpg" width="420" loading="lazy" alt="After: “press B to attack”"><br><sub>After: “press B to attack”</sub></td></tr></table>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top"><b>✨ What I added</b><br><br>My commit <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/commit/812a945"><code>812a945</code></a> corrects the attack hint in the Spanish and English string resources. I tracked it end to end: fork issue, branch, QA matrix with 6 cases, local build, tests, KMP naming checks and detekt, and an approving review by @EsaulTellez. The maintainer then extended the PR with context-aware hints, instrumented tests and a CI fix before merging it.</td>
-<td width="50%" valign="top"><b>🎯 Why it matters</b><br><br>In story mode the HUD told players to <b>hold Y</b> to attack, but Y opens the menu and <b>B</b> attacks, so new players could not fight. The hint now matches the real control in both languages.</td>
-</tr>
-</table>
-<br>
-
----
-
-<h3 align="center">🗼 Torre Pixel</h3>
-<p align="center"><sub>Individual Flutter + Flame game for Android · <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel">Repository</a> · <a href="proyectos/Gera120312/torre-pixel/README.md">Project page</a></sub></p>
-<p align="center"><img src="https://img.shields.io/badge/Flutter-3.47-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter: 3.47"> <img src="https://img.shields.io/badge/Flame-1.38-FF6F00?style=for-the-badge" alt="Flame: 1.38"> <img src="https://img.shields.io/badge/Sensor-accelerometer-8E44AD?style=for-the-badge" alt="Sensor: accelerometer"> <img src="https://img.shields.io/badge/Android-16-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android: 16"></p>
-
-<table align="center">
-<tr>
-<td width="320" align="center" valign="middle">
-<a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="300" loading="lazy" alt="Torre Pixel narrated video"></a>
-<br>
-<sub>▶️ <a href="https://youtu.be/3xWv-lUZhpg"><b>Watch the narrated video (2:34)</b></a></sub>
-</td>
-<td valign="middle">
-<sub>Vertical platformer · Flutter 3.47 · Flame · sensors_plus · shared_preferences</sub>
-<br><br>
-A pixel-art climber controlled by <b>tilting the phone</b>. The character jumps on its own and the player steers it up a tower that reaches space. Design, code, art and testing are mine.
-<br><br>
-<b>1,921 lines of Dart · 7 skins · 4 platform types · sprites drawn in code</b>
-</td>
-</tr>
-</table>
-<br>
-
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="200" loading="lazy" alt="Skin shop"><br><sub>Skin shop</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="200" loading="lazy" alt="Bat and spring at 150 m"><br><sub>Bat and spring at 150 m</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="200" loading="lazy" alt="New high score"><br><sub>New high score</sub></td></tr></table>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top"><b>✨ What I added</b><br><br>Accelerometer control with a <b>low-pass filter</b> and a <b>dead zone</b>, screen wrap-around and automatic jumps. Four platforms (grass, moving metal, breakable wood and springs), bats from 150 m, rising difficulty and a sky that turns from day to sunset to space. A coin shop sells 7 skins; coins, skins and the high score persist with <code>shared_preferences</code>. Haptics and an automatic pause when the app goes to the background.</td>
-<td width="50%" valign="top"><b>🎯 Why it matters</b><br><br>It applies the sensor topics of Unit IV to a complete game: the filter and dead zone make tilting feel smooth instead of jittery. Every sprite is drawn in code from pixel matrices, so the game needs no sprite images and its full source code is included here.</td>
-</tr>
+<table>
+  <tr>
+    <td align="center"><a href="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="220" loading="lazy" alt="Skin shop"></a><br><sub>Skin shop</sub></td>
+    <td align="center"><a href="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="220" loading="lazy" alt="Bat and spring platform"></a><br><sub>Bat and spring platform</sub></td>
+    <td align="center"><a href="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="220" loading="lazy" alt="New high score"></a><br><sub>New high score</sub></td>
+  </tr>
 </table>
 
 </details>
 
 <details>
 <summary><b>Javier-Gamez</b> · EduTycoon · Agenda IA</summary>
-<br>
+
+[Full portfolio](proyectos/Javier-Gamez/README.md)
+
+### EduTycoon
+
+Physical-device QA and AI-use disclosure for the rival difficulty change. [Project page](proyectos/Javier-Gamez/edu-tycoon/README.md) · [Demo video](https://youtu.be/24CzgLC0EOA) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10)
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/mqdefault.jpg" width="320" loading="lazy" alt="EduTycoon"></a>
-      <br><b>EduTycoon</b>
-      <br><sub>QA on a physical phone (CP-R12 to CP-R14) and AI-use declaration for the rival difficulty PR · Kotlin and libGDX</sub>
-      <br><a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/10">PR #10</a> · <a href="proyectos/Javier-Gamez/edu-tycoon/README.md">Open page</a> · <a href="https://youtu.be/24CzgLC0EOA">▶ Watch video</a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/mqdefault.jpg" width="320" loading="lazy" alt="Agenda IA"></a>
-      <br><b>Agenda IA</b>
-      <br><sub>Agent tools to edit and delete notes, and pending reminders · Kotlin and Compose</sub>
-      <br><a href="https://github.com/jesusGoliat/Agenda_AI/pull/7">PR #7</a> · <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8">PR #8</a> · <a href="proyectos/Javier-Gamez/agenda-ia/README.md">Open page</a> · <a href="https://youtu.be/D8VQOgi1uKE">▶ Watch video</a>
-    </td>
+    <td align="center"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg" width="220" loading="lazy" alt="Difficulty selector"></a><br><sub>Difficulty selector</sub></td>
+    <td align="center"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg" width="220" loading="lazy" alt="Rival intelligence panel"></a><br><sub>Rival intelligence panel</sub></td>
+    <td align="center"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg" width="220" loading="lazy" alt="Saving a game"></a><br><sub>Saving a game</sub></td>
+  </tr>
+</table>
+
+### Agenda IA
+
+Assistant tools for editing or deleting notes and viewing pending reminders. [Project page](proyectos/Javier-Gamez/agenda-ia/README.md) · [Demo video](https://youtu.be/D8VQOgi1uKE) · [PR #7](https://github.com/jesusGoliat/Agenda_AI/pull/7) · [PR #8](https://github.com/jesusGoliat/Agenda_AI/pull/8)
+
+<table>
+  <tr>
+    <td align="center"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg" width="220" loading="lazy" alt="Three-action plan"></a><br><sub>Three-action plan</sub></td>
+    <td align="center"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg" width="220" loading="lazy" alt="Execution result"></a><br><sub>Execution result</sub></td>
+    <td align="center"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="220" loading="lazy" alt="Pending reminders"></a><br><sub>Pending reminders</sub></td>
   </tr>
 </table>
 
@@ -259,20 +200,40 @@ I designed and shipped the systems that give the game <b>time, choices, economic
 
 <details>
 <summary><b>LEXI: Práctica Dual</b> · NyaSanchez · Angelricardotgc · GoldPanter21 · Lexi · POW</summary>
-<br>
 
-Team portfolio for **Lexi**, a native Android Spanish–English vocabulary game (Kotlin + Jetpack Compose, Room) in a Google Play closed test, plus each member's contributions to **Politécnico Open World**.
+### Lexi
 
-| Member | Project | What is submitted | Page |
-|---|---|---|---|
-| **NyaSanchez** | Lexi | Initial development: repository, Android project, navigation, first 30 bilingual entries, game engine, practice and result screens, Room persistence · direct board input [PR #10](https://github.com/NyaSanchez/lexi-android/pull/10) · Delivery 2 record [PR #15](https://github.com/NyaSanchez/lexi-android/pull/15) · vocabulary and accessibility audit [PR #19](https://github.com/NyaSanchez/lexi-android/pull/19) | [Open](proyectos/NyaSanchez/lexi-android/README.md) |
-| | Politécnico Open World | Multimedia gallery (Android) [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171) · unified Collectibles gallery with search and zoom viewer (KMP) [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184) · 26 PR reviews | [Open](proyectos/NyaSanchez/PolitecnicoOpenWorld/README.md) |
-| **Angelricardotgc** | Lexi | Vocabulary expanded to 100 words with practice resume [PR #2](https://github.com/NyaSanchez/lexi-android/pull/2) · CEFR level selector with 70 % unlock rule [PR #13](https://github.com/NyaSanchez/lexi-android/pull/13) · Review screen [PR #18](https://github.com/NyaSanchez/lexi-android/pull/18) · tester manual [PR #9](https://github.com/NyaSanchez/lexi-android/pull/9) | [Open](proyectos/Angelricardotgc/lexi-android/README.md) |
-| | Politécnico Open World | Llorona victory sound [PR #173](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/173) · Charro Negro voices [PR #188](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/188) · QA reviews | [Open](proyectos/Angelricardotgc/politecnico-open-world/README.md) |
-| **GoldPanter21** | Lexi | Daily goal and streak · onboarding tutorial [PR #14](https://github.com/NyaSanchez/lexi-android/pull/14) · selector-handle fix in [PR #10](https://github.com/NyaSanchez/lexi-android/pull/10) · contributors screen · privacy policy · Google Play closed-test releases 0.1.0 and 0.2.0 · QA reviews | [Open](proyectos/GoldPanter21/lexi/README.md) |
-| | Politécnico Open World | Robot Estudiantx voices and subtitles [PR #169](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/169) · La Tzitzimime voices and subtitles [PR #183](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/183) | [Open](proyectos/GoldPanter21/politecnico-open-world/README.md) |
+An English–Spanish vocabulary game for Android, built with Jetpack Compose and Room. [Demo video](https://youtu.be/zM1knQq__Vo)
 
-Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelricardotgc)](https://youtu.be/FmPemoPHijw) · Lexi and POW demos in each member's `docs/` folder.
+<table>
+  <tr>
+    <td align="center"><a href="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg" width="150" loading="lazy" alt="Onboarding tutorial"></a><br><sub>Onboarding tutorial</sub></td>
+    <td align="center"><a href="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg"><img src="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg" width="150" loading="lazy" alt="Practice level selector"></a><br><sub>Practice level selector</sub></td>
+    <td align="center"><a href="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg" width="150" loading="lazy" alt="Saved result and bilingual example"></a><br><sub>Saved result and bilingual example</sub></td>
+  </tr>
+</table>
+
+_Screenshots from GoldPanter21 and NyaSanchez._
+
+### Politécnico Open World (POW)
+
+Team contributions to the game's gallery, voice lines, and subtitles. [Demo video](https://youtu.be/FmPemoPHijw)
+
+<table>
+  <tr>
+    <td align="center"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png" width="220" loading="lazy" alt="Test-build menu"></a><br><sub>Test-build menu</sub></td>
+    <td align="center"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png" width="220" loading="lazy" alt="Fighter list"></a><br><sub>Fighter list</sub></td>
+    <td align="center"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png" width="220" loading="lazy" alt="Image viewer"></a><br><sub>Image viewer</sub></td>
+  </tr>
+</table>
+
+_Screenshots from NyaSanchez's v1.0.0.21 test build._
+
+| Member | Contribution | Project pages |
+| --- | --- | --- |
+| [NyaSanchez](proyectos/NyaSanchez/README.md) | Lexi's practice engine and board input. POW's multimedia gallery and collectibles viewer. | [Lexi](proyectos/NyaSanchez/lexi-android/README.md) · [POW](proyectos/NyaSanchez/PolitecnicoOpenWorld/README.md) |
+| [Angelricardotgc](proyectos/Angelricardotgc/README.md) | Lexi vocabulary, levels, and review screen. POW voice lines and sound effects. | [Lexi](proyectos/Angelricardotgc/lexi-android/README.md) · [POW](proyectos/Angelricardotgc/politecnico-open-world/README.md) |
+| [GoldPanter21](proyectos/GoldPanter21/README.md) | Lexi onboarding, daily goal, and closed-test releases. POW voice lines and subtitles. | [Lexi](proyectos/GoldPanter21/lexi/README.md) · [POW](proyectos/GoldPanter21/politecnico-open-world/README.md) |
 
 </details>
 
@@ -285,7 +246,6 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
   <h3>🎮 EduTycoon — IPN Tycoon (Delivery 3 · Next-Gen Update)</h3>
   <p>
     <b>Author:</b> Aragón Martínez Manuel Alejandro &nbsp;|&nbsp;
-    <b>Student ID (Boleta):</b> <code>2023630411</code> &nbsp;|&nbsp;
     <b>Group:</b> <code>7CV4</code><br>
     <b>Institution:</b> IPN · ESCOM &nbsp;|&nbsp;
     <b>Course:</b> Native Mobile Application Development (2027-1) &nbsp;|&nbsp;
@@ -413,26 +373,16 @@ One instruction or voice command becomes real actions on the phone. My work:
 </details>
 
 <details>
-<summary><b>BrandonVel47</b>: Politécnico Open World, EduTycoon and ESCOM Tycoon</summary>
-<br>
+<summary><b>BrandonVel47</b> · Politécnico Open World · EduTycoon · ESCOM Tycoon</summary>
 
-| Member | Project | What is submitted | Page |
-|---|---|---|---|
-| BrandonVel47 | Politécnico Open World | Extraordinary finishers and practice mode · [PR #151](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/151) | [Open](proyectos/BrandonVel47/politecnico-open-world/README.md) |
-| BrandonVel47 | EduTycoon | Ghost buildings, animated construction and crews · [PR #23](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23) | [Open](proyectos/BrandonVel47/edu-tycoon/README.md) |
-| BrandonVel47 | ESCOM Tycoon | Day in progress and day summary (P5 and P6) · [PR #18](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18) | [Open](proyectos/BrandonVel47/escom-tycoon-p5-p6/README.md) |
+[Full portfolio](proyectos/BrandonVel47/README.md)
 
-Captures:
- ## Politecnico Open World:
-<img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg" width="360"> <img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-boton-menu.jpeg" width="360"> <img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="360">
+| Project | Description | Page and video |
+| --- | --- | --- |
+| Politécnico Open World | Extraordinary finishers and Resit Exam practice mode. | [Project page](proyectos/BrandonVel47/politecnico-open-world/README.md) · [QA videos](https://github.com/BrandonVel47/Examen1-POW-QA) |
+| EduTycoon | Ghost buildings, animated construction, and crews. | [Project page](proyectos/BrandonVel47/edu-tycoon/README.md) · [Video](https://www.youtube.com/watch?v=ciAIxBPqX8M) |
+| ESCOM Tycoon | Day in progress and day summary for Practices 5 and 6. | [Project page](proyectos/BrandonVel47/escom-tycoon-p5-p6/README.md) · [Video](https://www.youtube.com/watch?v=mmUcXaHatBA) |
 
- ## EduTycoon:
-<img src="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="360"> <img src="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a" width="360"> <img src="https://github.com/user-attachments/assets/fa9274d2-f655-4971-8171-180112012cac" width="360"> 
-
- ## ESCOM Tycoon:
-<img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="360"> <img src="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da" width="360"> <img src="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37" width="360">
-
-Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoon](https://www.youtube.com/watch?v=mmUcXaHatBA) · [POW QA](https://github.com/BrandonVel47/Examen1-POW-QA)
 </details>
 
 ## Course repositories and student portfolios

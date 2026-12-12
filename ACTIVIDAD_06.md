@@ -1,16 +1,31 @@
-# Actividad 6. Entrega final de proyectos por fork
+# Actividad 6. Entrega final de proyectos y pruebas cerradas
 
 [![English](.github/assets/english.svg)](ACTIVITY_06.md)
 
 **DAMN · 2027-1 · Grupo 7CV4**
 
-Reúne los proyectos que desarrollaste durante el semestre en un **fork propio** del [repositorio base](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1). El objetivo es que otra persona pueda localizar, compilar y probar tu trabajo, y distinguir qué aportaste tú.
+Reúne dos proyectos del semestre en un fork del repositorio del curso y participa en las dos pruebas cerradas de Google Play de esta actividad.
 
-1. **Crea tu fork.** En GitHub, abre el repositorio base y elige **Fork**. Trabaja en una rama de tu fork, por ejemplo `entrega/tu-usuario`.
-2. **Sube tus proyectos.** Crea una carpeta por proyecto en `proyectos/tu-usuario/nombre-del-proyecto/`. Incluye el código fuente que corresponda, los recursos autorizados y las instrucciones de compilación. Si ya existe un repositorio de origen, enlázalo e indica el commit que corresponde a la entrega.
-3. **Documenta qué funciona y qué hiciste.** Usa el [modelo de README](plantillas/README_PROYECTO.md). Incluye resumen en español e inglés, tecnología y plataformas que probaste, instrucciones de ejecución, capturas completas, limitaciones y tus aportaciones verificables. En proyectos de equipo, conserva los créditos y distingue tu contribución. Enlaza también tus aportaciones a Salones y POW sin duplicar sus repositorios. Conserva la documentación `README for IAS` y la evidencia de revisión, CI e IA cuando apliquen según el plan del curso.
-4. **Abre el PR y entrega su enlace.** Desde tu fork, abre un pull request al repositorio base con título y descripción en inglés. Indica qué entregas, cómo se prueba y dónde está la evidencia. En Classroom pega la **liga del pull request**. No adjuntes un ZIP ni un informe Word o PDF. Se conserva la evidencia de PR y revisiones acumulada en el semestre; esta actividad no reinicia ese conteo.
+## Entrega por fork
 
-No incluyas credenciales, claves de firma, archivos locales de configuración ni datos personales en el repositorio público. Sube solo código y recursos que estés autorizado a compartir.
+1. **Crea tu fork.** Abre el [repositorio base](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1), elige **Fork** y trabaja en una rama como `entrega/tu-usuario`.
+2. **Prepara el README principal de tu portafolio.** Crea `proyectos/tu-usuario/README.md`. Presenta tus dos proyectos, cada uno con una breve descripción, el enlace a su ficha, un video demostrativo y tres capturas completas con pies que expliquen qué se ve. Usa la [plantilla de portafolio](plantillas/README_PORTAFOLIO.md). Puedes usar Markdown o HTML compatible con GitHub para organizar la información.
+3. **Incluye la ficha de cada proyecto.** Usa una subcarpeta por proyecto en `proyectos/tu-usuario/` y sigue la [plantilla de ficha](plantillas/README_PROYECTO.md). Documenta en español e inglés el propósito, las tecnologías, qué plataformas probaste, cómo compilar y ejecutar, las limitaciones y tu aportación. Reconoce a tu equipo y enlaza el repositorio y commit originales cuando corresponda. Para Salones y POW, enlaza tus aportaciones sin duplicar sus repositorios. Conserva el `README for IAS` y la evidencia de revisión, CI e IA cuando apliquen.
+4. **Abre el PR y entrega su enlace.** Desde la rama de tu fork, abre un pull request hacia `main` del repositorio base. Escribe el título y la descripción en inglés. Indica qué entregas, cómo se prueba y dónde está la evidencia. Pega únicamente la liga del PR en esta tarea de Classroom. Los PR y las revisiones que ya acumulaste durante el semestre siguen contando.
 
-**Fecha de entrega: por confirmar.** Esta actividad se entrega por separado de App Store y de la Práctica 10.
+Sube únicamente código y recursos que tengas autorización de compartir. Excluye credenciales, llaves de firma, configuraciones locales y datos personales.
+
+## Pruebas cerradas en Google Play
+
+Para cada aplicación, abre primero la invitación y únete a la prueba. Usa la misma cuenta de Google para abrir la ficha, instalar la aplicación y probar sus funciones principales.
+
+### Defensa ESCOM
+
+- [Invitación para unirse a la prueba cerrada](https://play.google.com/apps/testing/ovh.gabrielhuav.defensaescom)
+- [Ficha en Google Play para instalar](https://play.google.com/store/apps/details?id=ovh.gabrielhuav.defensaescom)
+
+### Salones IPN
+
+Los enlaces de invitación e instalación se agregarán a esta consigna.
+
+La fecha de entrega está por confirmar. La Actividad 6 se entrega por separado de la Actividad 5 de App Store y de la Práctica 10.

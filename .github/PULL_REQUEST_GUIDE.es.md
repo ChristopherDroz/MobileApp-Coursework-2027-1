@@ -9,7 +9,7 @@
 | `What is included?` | Nombres de los proyectos, sus rutas y qué cambió. |
 | `How can the reviewer verify it?` | Pasos para compilar y ejecutar, plataformas probadas, enlaces a evidencias y, cuando aplique, issue, repositorio de origen y commit. |
 | `My contribution` | Tu trabajo concreto, enlaces a commits, PR o revisiones y créditos al equipo. |
-| `Before requesting review` | Verifica el idioma, la carpeta con tu usuario, la documentación y que no haya credenciales ni datos personales. |
+| `Before requesting review` | Verifica el idioma, tu carpeta y el README del portafolio con las dos fichas, descripciones, videos y tres capturas por proyecto. Excluye credenciales y datos personales. |
 
 Título de ejemplo en inglés: `Add 2027-1 mobile project portfolio`.
 
