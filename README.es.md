@@ -714,6 +714,575 @@ Día en curso y resumen del día para las prácticas 5 y 6.
 
 </details>
 
+<details>
+<summary><b>Julio-Olascoaga</b> · Defensa ESCOM · EduTycoon</summary>
+
+<p align="center">
+  <a href="https://github.com/Julio-Olascoaga"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/Julio-Olascoaga/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Defensa ESCOM
+
+Evolución del juego de defensa, con tutorial, combate por carriles y encuentros de jefe.
+
+<p align="center">
+  <a href="proyectos/Julio-Olascoaga/defensa-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.1-home.png"><img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.1-home.png" width="720" alt="Pantalla de inicio" loading="lazy"></a><br>
+  <sub>Pantalla de inicio</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png"><img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png" width="720" alt="Combate por carriles" loading="lazy"></a><br>
+  <sub>Combate por carriles</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png"><img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png" width="720" alt="Segunda fase del jefe" loading="lazy"></a><br>
+  <sub>Segunda fase del jefe</sub>
+</p>
+
+### EduTycoon
+
+Aportaciones al simulador de gestión universitaria, con evidencias de ejecución y validación de saldo.
+
+<p align="center">
+  <a href="proyectos/Julio-Olascoaga/edu-tycoon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/11"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2311&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #11" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/c22e2dc0-0a20-489c-9561-c6d17210cd0b"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="480" alt="Ver video de la entrega 2" loading="lazy"></a><br>
+  <a href="https://github.com/user-attachments/assets/c22e2dc0-0a20-489c-9561-c6d17210cd0b"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20de%20la%20entrega%202&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver video de la entrega 2" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="720" alt="Ejecución de la entrega 1" loading="lazy"></a><br>
+  <sub>Ejecución de la entrega 1</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png" width="720" alt="Validación de saldo" loading="lazy"></a><br>
+  <sub>Validación de saldo</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png"><img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png" width="720" alt="Evento de fondos en cero" loading="lazy"></a><br>
+  <sub>Evento de fondos en cero</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%237&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #7" loading="lazy"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>DiegxMG</b> · Gatos vs. Fantasmas · Freedom Knight · Politécnico Open World (POW)</summary>
+
+<p align="center">
+  <a href="https://github.com/DiegxMG"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/DiegxMG/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Gatos vs. Fantasmas
+
+Juego de defensa por carriles en Godot con partidas de día y de noche.
+
+<p align="center">
+  <a href="proyectos/DiegxMG/gatos-vs-fantasmas/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/DiegxMG/gatos-vs-fantasmas/docs/img/12-10-26.png"><img src="proyectos/DiegxMG/gatos-vs-fantasmas/docs/img/12-10-26.png" width="244" alt="Inicio y controles" loading="lazy"></a>
+  <a href="proyectos/DiegxMG/gatos-vs-fantasmas/docs/img/26-12-10.png"><img src="proyectos/DiegxMG/gatos-vs-fantasmas/docs/img/26-12-10.png" width="244" alt="Partida de día" loading="lazy"></a>
+  <a href="proyectos/DiegxMG/gatos-vs-fantasmas/docs/img/10-12-26.png"><img src="proyectos/DiegxMG/gatos-vs-fantasmas/docs/img/10-12-26.png" width="244" alt="Partida nocturna" loading="lazy"></a>
+  <br>
+  <sub>Inicio y controles · Partida de día · Partida nocturna</sub>
+</p>
+
+### Freedom Knight
+
+Aportaciones a las mecánicas del juego, con evidencia de la poción de velocidad.
+
+<p align="center">
+  <a href="proyectos/DiegxMG/freedom-knight/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Freedom-Knight"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/2"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%232&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/3"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%233&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #3" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="proyectos/DiegxMG/freedom-knight/docs/pocionVelocidad.mp4"><img src=".github/assets/demo-video.png" width="480" alt="Ver video" loading="lazy"></a><br>
+  <a href="proyectos/DiegxMG/freedom-knight/docs/pocionVelocidad.mp4"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver video" loading="lazy"></a>
+</p>
+
+### Politécnico Open World (POW)
+
+Aportación al inventario del juego de equipo, documentada con una comparación de su funcionamiento.
+
+<p align="center">
+  <a href="proyectos/DiegxMG/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/175"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23175&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #175" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="proyectos/DiegxMG/politecnico-open-world/docs/invDespues.mp4"><img src=".github/assets/demo-video.png" width="480" alt="Ver video" loading="lazy"></a><br>
+  <a href="proyectos/DiegxMG/politecnico-open-world/docs/invDespues.mp4"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver video" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%238&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #8" loading="lazy"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>FiniteMusic</b> · Projection Mapping</summary>
+
+<p align="center">
+  <a href="https://github.com/FiniteMusic"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/FiniteMusic/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Projection Mapping
+
+Herramienta para gestionar proyectos de proyección, cargar medios y ajustar la calibración 2D.
+
+<p align="center">
+  <a href="proyectos/FiniteMusic/projection-mapping/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/FiniteMusic/Projection_mapping"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=QZeKMBgnmdM"><img src="https://i.ytimg.com/vi/QZeKMBgnmdM/hqdefault.jpg" width="480" alt="Ver video" loading="lazy"></a><br>
+  <a href="https://www.youtube.com/watch?v=QZeKMBgnmdM"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/FiniteMusic/projection-mapping/docs/img/02-projects.png"><img src="proyectos/FiniteMusic/projection-mapping/docs/img/02-projects.png" width="244" alt="Vista de proyectos" loading="lazy"></a>
+  <a href="proyectos/FiniteMusic/projection-mapping/docs/img/03-media-library.png"><img src="proyectos/FiniteMusic/projection-mapping/docs/img/03-media-library.png" width="244" alt="Biblioteca de medios" loading="lazy"></a>
+  <a href="proyectos/FiniteMusic/projection-mapping/docs/img/05-calibration-2d.png"><img src="proyectos/FiniteMusic/projection-mapping/docs/img/05-calibration-2d.png" width="244" alt="Calibración 2D" loading="lazy"></a>
+  <br>
+  <sub>Vista de proyectos · Biblioteca de medios · Calibración 2D</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/11"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2311&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #11" loading="lazy"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>xime-ngrn</b> · Five Nights at ESCOM</summary>
+
+<p align="center">
+  <a href="https://github.com/xime-ngrn"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/xime-ngrn/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Five Nights at ESCOM
+
+Aportación a la Noche 2, con evidencia del Intruso en cámaras y su desenlace.
+
+<p align="center">
+  <a href="proyectos/xime-ngrn/five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/4"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%234&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #4" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/xime-ngrn/five-nights-at-escom/docs/02-noche2-inicio.gif"><img src="proyectos/xime-ngrn/five-nights-at-escom/docs/02-noche2-inicio.gif" width="560" alt="Inicio de la Noche 2" loading="lazy"></a><br>
+  <sub>Inicio de la Noche 2</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/xime-ngrn/five-nights-at-escom/docs/03-intruso-en-camaras.gif"><img src="proyectos/xime-ngrn/five-nights-at-escom/docs/03-intruso-en-camaras.gif" width="560" alt="Intruso en cámaras" loading="lazy"></a><br>
+  <sub>Intruso en cámaras</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/xime-ngrn/five-nights-at-escom/docs/05-intruso-game-over.png"><img src="proyectos/xime-ngrn/five-nights-at-escom/docs/05-intruso-game-over.png" width="720" alt="Pantalla de fin de partida" loading="lazy"></a><br>
+  <sub>Pantalla de fin de partida</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/13"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2313&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #13" loading="lazy"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>Equipo El Paso Final</b> · El Paso Final · Five Nights at ESCOM</summary>
+
+<p align="center">
+  <a href="https://github.com/IanRey692"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20IanRey692&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de IanRey692" loading="lazy"></a>
+  <a href="proyectos/IanRey692/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20de%20IanRey692&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio de IanRey692" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/VictorMoreno-Code"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20VictorMoreno-Code&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de VictorMoreno-Code" loading="lazy"></a>
+  <a href="proyectos/VictorMoreno-Code/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20de%20VictorMoreno-Code&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio de VictorMoreno-Code" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TheMike54"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20TheMike54&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de TheMike54" loading="lazy"></a>
+</p>
+
+### El Paso Final
+
+Videojuego de equipo con juego en Las Raíces, amuletos y una versión de prueba en Google Play.
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/el-paso-final/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="proyectos/IanRey692/el-paso-final/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20IanRey692&amp;color=6C498D&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de IanRey692" loading="lazy"></a>
+  <a href="https://github.com/TheMike54/el-paso-final"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/el-paso-final/docs/img/01_menu_principal.jpg"><img src="proyectos/VictorMoreno-Code/el-paso-final/docs/img/01_menu_principal.jpg" width="720" alt="Menú principal" loading="lazy"></a><br>
+  <sub>Menú principal</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/el-paso-final/docs/img/02_las_raices_gameplay.jpg"><img src="proyectos/VictorMoreno-Code/el-paso-final/docs/img/02_las_raices_gameplay.jpg" width="720" alt="Partida en Las Raíces" loading="lazy"></a><br>
+  <sub>Partida en Las Raíces</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/el-paso-final/docs/img/04_amuletos_7_iconos.png"><img src="proyectos/VictorMoreno-Code/el-paso-final/docs/img/04_amuletos_7_iconos.png" width="720" alt="Diseños de amuletos" loading="lazy"></a><br>
+  <sub>Diseños de amuletos</sub>
+</p>
+
+### Five Nights at ESCOM
+
+Aportaciones del equipo al monitor, a la Operadora y a las llamadas durante la noche.
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="proyectos/IanRey692/five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20IanRey692&amp;color=6C498D&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de IanRey692" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/01_operadora_cam13.jpg"><img src="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/01_operadora_cam13.jpg" width="720" alt="Operadora en cámara 13" loading="lazy"></a><br>
+  <sub>Operadora en cámara 13</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/03_operadora_puerta.jpg"><img src="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/03_operadora_puerta.jpg" width="720" alt="Operadora en la puerta" loading="lazy"></a><br>
+  <sub>Operadora en la puerta</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg"><img src="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg" width="720" alt="Llamada perdida en el teléfono" loading="lazy"></a><br>
+  <sub>Llamada perdida en el teléfono</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/14"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2314&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #14" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/21"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2321&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #21" loading="lazy"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>AbelHunt3r</b> · Five Nights at ESCOM · Politécnico Open World (POW)</summary>
+
+<p align="center">
+  <a href="https://github.com/AbelHunt3r"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/AbelHunt3r/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Five Nights at ESCOM
+
+Aportaciones al Intruso y a la recolección de pilas mediante el monitor de cámaras.
+
+<p align="center">
+  <a href="proyectos/AbelHunt3r/five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/4"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%234&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #4" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/13"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2313&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #13" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/AbelHunt3r/five-nights-at-escom/docs/img/01_intruso_camara.png"><img src="proyectos/AbelHunt3r/five-nights-at-escom/docs/img/01_intruso_camara.png" width="720" alt="Intruso en el monitor" loading="lazy"></a><br>
+  <sub>Intruso en el monitor</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/AbelHunt3r/five-nights-at-escom/docs/img/02_pila_bateria_camara.png"><img src="proyectos/AbelHunt3r/five-nights-at-escom/docs/img/02_pila_bateria_camara.png" width="720" alt="Pila detectada en cámara" loading="lazy"></a><br>
+  <sub>Pila detectada en cámara</sub>
+</p>
+
+### Politécnico Open World (POW)
+
+Corrección de la búsqueda de coleccionables para que funcione con y sin acentos.
+
+<p align="center">
+  <a href="proyectos/AbelHunt3r/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/165"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23165&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #165" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/AbelHunt3r/politecnico-open-world/docs/img/01_busqueda_pantitlan.png"><img src="proyectos/AbelHunt3r/politecnico-open-world/docs/img/01_busqueda_pantitlan.png" width="720" alt="Búsqueda de Pantitlán" loading="lazy"></a><br>
+  <sub>Búsqueda de Pantitlán</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/AbelHunt3r/politecnico-open-world/docs/img/02_busqueda_ninos.png"><img src="proyectos/AbelHunt3r/politecnico-open-world/docs/img/02_busqueda_ninos.png" width="720" alt="Búsqueda de Niños" loading="lazy"></a><br>
+  <sub>Búsqueda de Niños</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/15"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2315&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #15" loading="lazy"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>EsaulTellez</b> · Dojo Jan-Ken-Pon · Freedom Knight</summary>
+
+<p align="center">
+  <a href="https://github.com/EsaulTellez"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/EsaulTellez/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Dojo Jan-Ken-Pon
+
+Juego de reacción y combate con selección de peleadores y enfrentamientos por rondas.
+
+<p align="center">
+  <a href="proyectos/EsaulTellez/dojo-jan-ken-pon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/EsaulTellez/juego-moviles"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtube.com/shorts/aIKvy5dolZA"><img src="https://i.ytimg.com/vi/aIKvy5dolZA/hqdefault.jpg" width="480" alt="Ver video" loading="lazy"></a><br>
+  <a href="https://youtube.com/shorts/aIKvy5dolZA"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/EsaulTellez/dojo-jan-ken-pon/docs/img/inicio.webp"><img src="proyectos/EsaulTellez/dojo-jan-ken-pon/docs/img/inicio.webp" width="244" alt="Inicio del juego" loading="lazy"></a>
+  <a href="proyectos/EsaulTellez/dojo-jan-ken-pon/docs/img/peleadores.webp"><img src="proyectos/EsaulTellez/dojo-jan-ken-pon/docs/img/peleadores.webp" width="244" alt="Selección de peleadores" loading="lazy"></a>
+  <a href="proyectos/EsaulTellez/dojo-jan-ken-pon/docs/img/frente-a-frente.webp"><img src="proyectos/EsaulTellez/dojo-jan-ken-pon/docs/img/frente-a-frente.webp" width="244" alt="Enfrentamiento" loading="lazy"></a>
+  <br>
+  <sub>Inicio del juego · Selección de peleadores · Enfrentamiento</sub>
+</p>
+
+### Freedom Knight
+
+Aportación al modo Arcade y sus dificultades, con evidencia de selección y reaparición.
+
+<p align="center">
+  <a href="proyectos/EsaulTellez/freedom-knight/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Freedom-Knight"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/9"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%239&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #9" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/xX0PI1EOpMM"><img src="https://i.ytimg.com/vi/xX0PI1EOpMM/hqdefault.jpg" width="480" alt="Ver video" loading="lazy"></a><br>
+  <a href="https://youtu.be/xX0PI1EOpMM"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/EsaulTellez/freedom-knight/docs/img/selector.jpg"><img src="proyectos/EsaulTellez/freedom-knight/docs/img/selector.jpg" width="720" alt="Selector de dificultad" loading="lazy"></a><br>
+  <sub>Selector de dificultad</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/EsaulTellez/freedom-knight/docs/img/arcade-dificil.png"><img src="proyectos/EsaulTellez/freedom-knight/docs/img/arcade-dificil.png" width="720" alt="Arcade en dificultad alta" loading="lazy"></a><br>
+  <sub>Arcade en dificultad alta</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/EsaulTellez/freedom-knight/docs/img/reaparicion.jpg"><img src="proyectos/EsaulTellez/freedom-knight/docs/img/reaparicion.jpg" width="720" alt="Reaparición" loading="lazy"></a><br>
+  <sub>Reaparición</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/17"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2317&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #17" loading="lazy"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>Alexis177</b> · Five Nights at ESCOM · Agenda IA</summary>
+
+<p align="center">
+  <a href="https://github.com/Alexis177"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/Alexis177/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Five Nights at ESCOM
+
+Evidencia de la Noche 4 con el Intruso, la caja musical y las señales de General Tecla.
+
+<p align="center">
+  <a href="proyectos/Alexis177/five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="proyectos/Alexis177/five-nights-at-escom/docs/noche-4-evidencia.mp4"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/03-intruso-cam01.jpg" width="480" alt="Ver video" loading="lazy"></a><br>
+  <a href="proyectos/Alexis177/five-nights-at-escom/docs/noche-4-evidencia.mp4"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver video" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/Alexis177/five-nights-at-escom/docs/img/03-intruso-cam01.jpg"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/03-intruso-cam01.jpg" width="720" alt="Intruso en cámara 1" loading="lazy"></a><br>
+  <sub>Intruso en cámara 1</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Alexis177/five-nights-at-escom/docs/img/04-caja-musical.jpg"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/04-caja-musical.jpg" width="720" alt="Caja musical" loading="lazy"></a><br>
+  <sub>Caja musical</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Alexis177/five-nights-at-escom/docs/img/06-screamer.jpg"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/06-screamer.jpg" width="720" alt="Secuencia de susto" loading="lazy"></a><br>
+  <sub>Secuencia de susto</sub>
+</p>
+
+### Agenda IA
+
+Ficha de la aportación al asistente de agenda, con capturas y demostración general del proyecto compartido.
+
+<p align="center">
+  <a href="proyectos/Alexis177/agenda-ia/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/jesusGoliat/Agenda_AI"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/hqdefault.jpg" width="480" alt="Ver video general del equipo" loading="lazy"></a><br>
+  <a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20general%20del%20equipo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video general del equipo" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/Alexis177/agenda-ia/docs/img/agenda-historial.png"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-historial.png" width="244" alt="Plan con confirmación" loading="lazy"></a>
+  <a href="proyectos/Alexis177/agenda-ia/docs/img/agenda-recordatorio.png"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-recordatorio.png" width="244" alt="Recordatorio" loading="lazy"></a>
+  <a href="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png" width="244" alt="Historial de acciones" loading="lazy"></a>
+  <br>
+  <sub>Plan con confirmación · Recordatorio · Historial de acciones</sub>
+</p>
+
+_Capturas del equipo y video general de la aplicación._
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/19"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2319&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #19" loading="lazy"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>jony-cr26</b> · Five Nights at ESCOM</summary>
+
+<p align="center">
+  <a href="https://github.com/jony-cr26"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/jony-cr26/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Five Nights at ESCOM
+
+Aportación a General Tecla con animaciones de advertencia, carga y secuencia de fin de partida.
+
+<p align="center">
+  <a href="proyectos/jony-cr26/five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/jony-cr26/five-nights-at-escom/docs/general-tecla-warning.gif"><img src="proyectos/jony-cr26/five-nights-at-escom/docs/general-tecla-warning.gif" width="720" alt="Advertencia de General Tecla" loading="lazy"></a><br>
+  <sub>Advertencia de General Tecla</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/jony-cr26/five-nights-at-escom/docs/general-tecla-music-box.gif"><img src="proyectos/jony-cr26/five-nights-at-escom/docs/general-tecla-music-box.gif" width="720" alt="Interacción con la caja musical" loading="lazy"></a><br>
+  <sub>Interacción con la caja musical</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/jony-cr26/five-nights-at-escom/docs/general-tecla-game-over.jpg"><img src="proyectos/jony-cr26/five-nights-at-escom/docs/general-tecla-game-over.jpg" width="720" alt="Fin de partida" loading="lazy"></a><br>
+  <sub>Fin de partida</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/24"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2324&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #24" loading="lazy"></a>
+</p>
+
+</details>
+
 ## Repositorios de cursos y portafolios
 
 | Curso o recurso | Repositorios públicos |
