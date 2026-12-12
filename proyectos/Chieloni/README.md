@@ -1,23 +1,51 @@
-# Portafolio DAMN 2027-1 · Chieloni
+# Chieloni · Portafolio DAMN 2027-1
 
-IPN · ESCOM · Desarrollo de Aplicaciones Móviles Nativas
+IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/Chieloni)
 
 ## Freedom Knight
 
-**ES.** Ampliación del modo historia con cuatro etapas narrativas y un prototipo independiente en Godot 4. El prototipo muestra movimiento, combate, controles táctiles, objetivos y progresión.
+**ES.** Prototipo del primer capítulo del modo historia en Godot 4, con combate, objetivos y progresión.
 
-**EN.** Story-mode extension with four narrative stages and a standalone Godot 4 prototype. The prototype demonstrates movement, combat, touch controls, objectives, and progression.
+**EN.** Godot 4 prototype of the first Story Mode chapter, with combat, objectives, and progression.
 
-[Ficha del proyecto / Project details](FreedomKnight/README.md) · [Repositorio / Repository](https://github.com/Chieloni/FreedomKnight) · [Aportación / Contribution PR #11](https://github.com/gabrielhuav/Freedom-Knight/pull/11)
+[Ficha del proyecto](FreedomKnight/README.md) · [PR #11](https://github.com/gabrielhuav/Freedom-Knight/pull/11)
 
-[Video de funcionamiento / Functionality video](https://youtu.be/Wf9zA7XW_Wg)
+**Video demostrativo / Demo video**
+
+<p>
+  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver video · portada con boceto — Freedom Knight"></a><br>
+  <a href="https://youtu.be/Wf9zA7XW_Wg">▶ Ver video · portada con boceto</a>
+</p>
+
+**Bocetos de diseño / Design mockups**
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg" width="148" loading="lazy" alt="Introducción de la historia"></a><br><sub>Introducción de la historia</sub></td>
+    <td align="center" valign="top"><a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="148" loading="lazy" alt="Diseño de la pantalla de juego"></a><br><sub>Diseño de la pantalla de juego</sub></td>
+    <td align="center" valign="top"><a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg" width="148" loading="lazy" alt="Cierre propuesto de la etapa"></a><br><sub>Cierre propuesto de la etapa</sub></td>
+  </tr>
+</table>
+
+_Bocetos de Chieloni. Las capturas de ejecución siguen pendientes._
+
+_Mockups by Chieloni. Runtime screenshots are pending._
 
 ## Ritmo Descontrolado
 
-**ES.** Videojuego musical 2D creado desde cero en Godot 4. Incluye cuatro jefes, batallas de ritmo, estética de grafiti, controles táctiles y pantallas de resultados.
+**ES.** Juego musical 2D original en Godot 4, con cuatro jefes, batallas de ritmo y controles táctiles.
 
-**EN.** Original 2D rhythm game built in Godot 4. It features four bosses, rhythm battles, graffiti-inspired visuals, touch controls, and results screens.
+**EN.** An original Godot 4 rhythm game with four bosses, rhythm battles, and touch controls.
 
-[Ficha del proyecto / Project details](RitmoDescontrolado/README.md) · [Repositorio / Repository](https://github.com/Chieloni/RitmoDescontrolado)
+[Ficha del proyecto](RitmoDescontrolado/README.md)
 
-[Video de jugabilidad / Gameplay video](https://youtu.be/FkVBnXNqU3s)
+**Video demostrativo / Demo video**
+
+<p>
+  <a href="https://youtu.be/FkVBnXNqU3s"><img src="../../.github/assets/demo-video.png" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Ritmo Descontrolado"></a><br>
+  <a href="https://youtu.be/FkVBnXNqU3s">▶ Ver video demostrativo</a>
+</p>
+
+_Las capturas de ejecución siguen pendientes._
+
+_Runtime screenshots are pending._

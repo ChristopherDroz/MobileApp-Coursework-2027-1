@@ -29,6 +29,11 @@ The linked gameplay video is the available demonstration. The public repository 
 
 ### Video de jugabilidad / Gameplay video
 
-Demostración proporcionada por la autora. / Demonstration provided by the contributor. [Ver video / Watch video](https://youtu.be/FkVBnXNqU3s)
+Demostración proporcionada por la autora. / Demonstration provided by the contributor.
+
+<p>
+  <a href="https://youtu.be/FkVBnXNqU3s"><img src="../../../.github/assets/demo-video.png" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Ritmo Descontrolado"></a><br>
+  <a href="https://youtu.be/FkVBnXNqU3s">▶ Ver video demostrativo</a>
+</p>
 
 **Documentation gaps / Pendientes:** source code, reproducible build, authorized full screenshots, detailed credits and license references, and IAS/CI/AI-use records where required by the course.

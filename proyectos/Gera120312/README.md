@@ -1,53 +1,78 @@
-# Portafolio de Gera120312
+# Gera120312 · Portafolio DAMN 2027-1
 
-Desarrollo de Aplicaciones Móviles Nativas · IPN–ESCOM · 7CV4 · 2027-1
-
-![Portafolio de Gera120312 con Freedom Knight, Politécnico Open World y Torre Pixel](docs/img/banner.svg)
+IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/Gera120312)
 
 ## Freedom Knight
 
-Juego de acción 2D en Godot para Android. La aportación de Gera120312 incluye el Modo Historia, el jefe Guardián de las Sombras y el sistema de inventario y equipamiento.
+**ES.** Modo historia con tres capítulos, guardianes, botín e inventario para el juego de acción 2D en Godot.
 
-*2D action game built with Godot. Gera120312 contributed Story Mode, the Shadow Guardian boss and the inventory and equipment system.*
+**EN.** Three Story Mode chapters, bosses, loot, and inventory for the Godot 2D action game.
 
-[Ficha del proyecto](freedom-knight/README.md) · [Video narrado (12:13)](https://youtu.be/pWk3d_x1iHk)
+[Ficha del proyecto](freedom-knight/README.md) · [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12) · [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)
+
+**Video demostrativo / Demo video**
+
+<p>
+  <a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Freedom Knight"></a><br>
+  <a href="https://youtu.be/pWk3d_x1iHk">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas / Screenshots**
 
 <table>
   <tr>
-    <td align="center" valign="top"><a href="freedom-knight/docs/img/historia_04_dialogo_aldric.jpg"><img src="freedom-knight/docs/img/historia_04_dialogo_aldric.jpg" width="235" loading="lazy" alt="El caballero conversa con Aldric en el capítulo uno"></a><br><sub>Diálogo con Aldric</sub></td>
-    <td align="center" valign="top"><a href="freedom-knight/docs/img/historia_10_lava_pozas.jpg"><img src="freedom-knight/docs/img/historia_10_lava_pozas.jpg" width="235" loading="lazy" alt="Combate entre pozas de lava en el capítulo tres"></a><br><sub>Pozas de lava animadas</sub></td>
-    <td align="center" valign="top"><a href="freedom-knight/docs/img/inventario_04.jpg"><img src="freedom-knight/docs/img/inventario_04.jpg" width="235" loading="lazy" alt="Mochila con una espada y una armadura equipadas"></a><br><sub>Inventario y equipo</sub></td>
+    <td align="center" valign="top"><a href="freedom-knight/docs/img/catalogo_aldric.jpg"><img src="freedom-knight/docs/img/catalogo_aldric.jpg" width="148" loading="lazy" alt="Inicio de la historia con Aldric"></a><br><sub>Inicio de la historia con Aldric</sub></td>
+    <td align="center" valign="top"><a href="freedom-knight/docs/img/catalogo_dragon.jpg"><img src="freedom-knight/docs/img/catalogo_dragon.jpg" width="148" loading="lazy" alt="Combate con Ascuarión"></a><br><sub>Combate con Ascuarión</sub></td>
+    <td align="center" valign="top"><a href="freedom-knight/docs/img/catalogo_inventario.jpg"><img src="freedom-knight/docs/img/catalogo_inventario.jpg" width="148" loading="lazy" alt="Inventario y equipo"></a><br><sub>Inventario y equipo</sub></td>
   </tr>
 </table>
 
 ## Politécnico Open World (POW)
 
-Juego de equipo en Kotlin Multiplatform. Gera120312 corrigió el aviso del botón de ataque del modo historia en español e inglés y documentó las pruebas del cambio.
+**ES.** Corrección en español e inglés de la indicación del botón de ataque del modo historia.
 
-*Team game built with Kotlin Multiplatform. Gera120312 corrected the Story Mode attack prompt in Spanish and English and documented the test results.*
+**EN.** Corrected the Story Mode attack hint in Spanish and English.
 
-[Ficha del proyecto](politecnico-open-world/README.md) · [Grabación de la prueba](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm)
+[Ficha del proyecto](politecnico-open-world/README.md) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)
+
+**Video demostrativo / Demo video**
+
+<p>
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm"><img src="politecnico-open-world/docs/img/03_despues_espanol.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Politécnico Open World (POW)"></a><br>
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas / Screenshots**
 
 <table>
   <tr>
-    <td align="center" valign="top"><a href="politecnico-open-world/docs/img/01_antes_hud.jpg"><img src="politecnico-open-world/docs/img/01_antes_hud.jpg" width="235" loading="lazy" alt="Aviso anterior del modo historia que indica mantener Y para atacar"></a><br><sub>Aviso anterior del HUD</sub></td>
-    <td align="center" valign="top"><a href="politecnico-open-world/docs/img/03_despues_espanol.jpg"><img src="politecnico-open-world/docs/img/03_despues_espanol.jpg" width="235" loading="lazy" alt="Aviso corregido en español que indica pulsar B para atacar"></a><br><sub>Corrección en español</sub></td>
-    <td align="center" valign="top"><a href="politecnico-open-world/docs/img/04_despues_ingles.jpg"><img src="politecnico-open-world/docs/img/04_despues_ingles.jpg" width="235" loading="lazy" alt="Aviso corregido en inglés que indica pulsar B para atacar"></a><br><sub>Corrección en inglés</sub></td>
+    <td align="center" valign="top"><a href="politecnico-open-world/docs/img/antes_hud_marcado.jpg"><img src="politecnico-open-world/docs/img/antes_hud_marcado.jpg" width="148" loading="lazy" alt="Indicación anterior"></a><br><sub>Indicación anterior</sub></td>
+    <td align="center" valign="top"><a href="politecnico-open-world/docs/img/03_despues_espanol.jpg"><img src="politecnico-open-world/docs/img/03_despues_espanol.jpg" width="148" loading="lazy" alt="Corrección en español"></a><br><sub>Corrección en español</sub></td>
+    <td align="center" valign="top"><a href="politecnico-open-world/docs/img/04_despues_ingles.jpg"><img src="politecnico-open-world/docs/img/04_despues_ingles.jpg" width="148" loading="lazy" alt="Corrección en inglés"></a><br><sub>Corrección en inglés</sub></td>
   </tr>
 </table>
 
 ## Torre Pixel
 
-Juego individual de plataformas en Flutter y Flame. El personaje salta automáticamente y el jugador lo guía inclinando el celular. El juego guarda el récord, las monedas y los aspectos comprados.
+**ES.** Juego de plataformas verticales con Flutter y Flame que se controla inclinando el teléfono.
 
-*Solo platformer built with Flutter and Flame. The character jumps automatically while the player steers by tilting the phone. High scores, coins and purchased skins persist between sessions.*
+**EN.** A Flutter and Flame vertical platformer controlled by tilting the phone.
 
-[Ficha del proyecto](torre-pixel/README.md) · [Video narrado (2:34)](https://youtu.be/3xWv-lUZhpg)
+[Ficha del proyecto](torre-pixel/README.md)
+
+**Video demostrativo / Demo video**
+
+<p>
+  <a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Torre Pixel"></a><br>
+  <a href="https://youtu.be/3xWv-lUZhpg">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas / Screenshots**
 
 <table>
   <tr>
-    <td align="center" valign="top"><a href="torre-pixel/docs/img/02_tienda.jpg"><img src="torre-pixel/docs/img/02_tienda.jpg" width="155" loading="lazy" alt="Tienda con aspectos del personaje y precios en monedas"></a><br><sub>Tienda de aspectos</sub></td>
-    <td align="center" valign="top"><a href="torre-pixel/docs/img/07_murcielago_resorte.jpg"><img src="torre-pixel/docs/img/07_murcielago_resorte.jpg" width="155" loading="lazy" alt="Partida con plataformas, murciélago y resorte"></a><br><sub>Plataformas y obstáculos</sub></td>
-    <td align="center" valign="top"><a href="torre-pixel/docs/img/10_nuevo_record.jpg"><img src="torre-pixel/docs/img/10_nuevo_record.jpg" width="155" loading="lazy" alt="Resumen de fin de partida con un récord nuevo"></a><br><sub>Nuevo récord</sub></td>
+    <td align="center" valign="top"><a href="torre-pixel/docs/img/02_tienda.jpg"><img src="torre-pixel/docs/img/02_tienda.jpg" width="148" loading="lazy" alt="Tienda de aspectos"></a><br><sub>Tienda de aspectos</sub></td>
+    <td align="center" valign="top"><a href="torre-pixel/docs/img/07_murcielago_resorte.jpg"><img src="torre-pixel/docs/img/07_murcielago_resorte.jpg" width="148" loading="lazy" alt="Murciélago y resorte"></a><br><sub>Murciélago y resorte</sub></td>
+    <td align="center" valign="top"><a href="torre-pixel/docs/img/10_nuevo_record.jpg"><img src="torre-pixel/docs/img/10_nuevo_record.jpg" width="148" loading="lazy" alt="Nuevo récord"></a><br><sub>Nuevo récord</sub></td>
   </tr>
 </table>

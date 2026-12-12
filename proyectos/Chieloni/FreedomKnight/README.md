@@ -34,7 +34,12 @@ To run, clone the linked repository, check out the submission commit below, open
 
 ### Video de funcionamiento / Functionality video
 
-Demostración del prototipo proporcionada por la autora. / Prototype demonstration provided by the contributor. [Ver video / Watch video](https://youtu.be/Wf9zA7XW_Wg)
+Demostración del prototipo proporcionada por la autora. / Prototype demonstration provided by the contributor.
+
+<p>
+  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver video · portada con boceto — Freedom Knight"></a><br>
+  <a href="https://youtu.be/Wf9zA7XW_Wg">▶ Ver video · portada con boceto</a>
+</p>
 
 ### Bocetos de la primera etapa / Stage one mockups
 

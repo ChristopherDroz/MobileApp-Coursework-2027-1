@@ -17,64 +17,132 @@ La [Actividad 6. Entrega final de proyectos y pruebas cerradas](ACTIVIDAD_06.md)
 ## Entrega por fork
 
 1. Haz **Fork** del repositorio desde tu cuenta de GitHub y crea una rama como `entrega/tu-usuario`.
-2. Presenta dos proyectos en `proyectos/tu-usuario/README.md` con la [plantilla de portafolio](plantillas/README_PORTAFOLIO.md). Incluye una breve descripción, un video y tres capturas de cada uno. Usa la [plantilla de ficha](plantillas/README_PROYECTO.md) para documentar cada proyecto. Enlaza el repositorio y el commit de origen cuando corresponda y conserva los créditos del equipo.
+2. Presenta dos proyectos en `proyectos/tu-usuario/README.md` con la [plantilla de portafolio](plantillas/README_PORTAFOLIO.md). Incluye una breve descripción, una miniatura enlazada a su video y tres capturas de cada uno. Usa la [plantilla de ficha](plantillas/README_PROYECTO.md) para documentar cada proyecto. Enlaza el repositorio y el commit de origen cuando corresponda y conserva los créditos del equipo.
 3. Abre un pull request de tu fork a `main` de este repositorio. **Escribe el título y la descripción en inglés.** Indica qué entregas, cómo se prueba y dónde está la evidencia. La [guía en español](.github/PULL_REQUEST_GUIDE.es.md) explica los campos sin cambiar el idioma de la entrega.
 4. Pega en Classroom la **liga del pull request** y sigue las [instrucciones de las pruebas cerradas](ACTIVIDAD_06.md#pruebas-cerradas-en-google-play).
 
 ## Catálogo del semestre
 
-Despliega una entrega para ver sus proyectos. Las fichas y sus evidencias están en [proyectos](proyectos/).
+Abre un portafolio para ver su descripción, sus videos y sus capturas. Selecciona una miniatura para abrir el video o la captura original.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
 
 [Portafolio completo](proyectos/Chieloni/README.md)
 
-| Proyecto | Descripción | Ficha y video |
-| --- | --- | --- |
-| Freedom Knight | Prototipo del primer capítulo del modo historia en Godot 4, con combate, objetivos y progresión. [PR #11](https://github.com/gabrielhuav/Freedom-Knight/pull/11) | [Ficha](proyectos/Chieloni/FreedomKnight/README.md) · [Video](https://youtu.be/Wf9zA7XW_Wg) |
-| Ritmo Descontrolado | Juego musical 2D en Godot 4 con batallas de ritmo, cuatro jefes y controles táctiles. | [Ficha](proyectos/Chieloni/RitmoDescontrolado/README.md) · [Video](https://youtu.be/FkVBnXNqU3s) |
+### Freedom Knight
+
+Prototipo del primer capítulo del modo historia en Godot 4, con combate, objetivos y progresión.
+
+[Ficha del proyecto](proyectos/Chieloni/FreedomKnight/README.md) · [PR #11](https://github.com/gabrielhuav/Freedom-Knight/pull/11)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver video · portada con boceto — Freedom Knight"></a><br>
+  <a href="https://youtu.be/Wf9zA7XW_Wg">▶ Ver video · portada con boceto</a>
+</p>
+
+**Bocetos de diseño**
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg" width="148" loading="lazy" alt="Introducción de la historia"></a><br><sub>Introducción de la historia</sub></td>
+    <td align="center" valign="top"><a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_Juego.jpeg" width="148" loading="lazy" alt="Diseño de la pantalla de juego"></a><br><sub>Diseño de la pantalla de juego</sub></td>
+    <td align="center" valign="top"><a href="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg"><img src="https://raw.githubusercontent.com/Chieloni/FreedomKnight/4a8730d2035c9fe8dafbe201e28d6b7e6a59719d/docs/story-mode/prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg" width="148" loading="lazy" alt="Cierre propuesto de la etapa"></a><br><sub>Cierre propuesto de la etapa</sub></td>
+  </tr>
+</table>
+
+_Bocetos de Chieloni. Las capturas de ejecución siguen pendientes._
+
+### Ritmo Descontrolado
+
+Juego musical 2D original en Godot 4, con cuatro jefes, batallas de ritmo y controles táctiles.
+
+[Ficha del proyecto](proyectos/Chieloni/RitmoDescontrolado/README.md)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/FkVBnXNqU3s"><img src=".github/assets/demo-video.png" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Ritmo Descontrolado"></a><br>
+  <a href="https://youtu.be/FkVBnXNqU3s">▶ Ver video demostrativo</a>
+</p>
+
+_Las capturas de ejecución siguen pendientes._
 
 </details>
 
 <details>
-<summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
+<summary><b>Gera120312</b> · Freedom Knight · Politécnico Open World (POW) · Torre Pixel</summary>
 
 [Portafolio completo](proyectos/Gera120312/README.md)
 
 ### Freedom Knight
 
-Modo historia con tres capítulos, guardianes, botín e inventario en el juego de acción 2D para Android. [Ficha del proyecto](proyectos/Gera120312/freedom-knight/README.md) · [Video demostrativo](https://youtu.be/pWk3d_x1iHk) · [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12) · [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)
+Modo historia con tres capítulos, guardianes, botín e inventario para el juego de acción 2D en Godot.
+
+[Ficha del proyecto](proyectos/Gera120312/freedom-knight/README.md) · [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12) · [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Freedom Knight"></a><br>
+  <a href="https://youtu.be/pWk3d_x1iHk">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas**
 
 <table>
   <tr>
-    <td align="center"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg" width="220" loading="lazy" alt="Inicio de la historia con Aldric"></a><br><sub>Inicio de la historia con Aldric</sub></td>
-    <td align="center"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg" width="220" loading="lazy" alt="Combate con Ascuarión"></a><br><sub>Combate con Ascuarión</sub></td>
-    <td align="center"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="220" loading="lazy" alt="Inventario y equipo"></a><br><sub>Inventario y equipo</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg" width="148" loading="lazy" alt="Inicio de la historia con Aldric"></a><br><sub>Inicio de la historia con Aldric</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg" width="148" loading="lazy" alt="Combate con Ascuarión"></a><br><sub>Combate con Ascuarión</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="148" loading="lazy" alt="Inventario y equipo"></a><br><sub>Inventario y equipo</sub></td>
   </tr>
 </table>
 
 ### Politécnico Open World (POW)
 
-Corrección de la indicación del botón de ataque en el HUD del modo historia, en español e inglés. [Ficha del proyecto](proyectos/Gera120312/politecnico-open-world/README.md) · [Video demostrativo](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)
+Corrección en español e inglés de la indicación del botón de ataque del modo historia.
+
+[Ficha del proyecto](proyectos/Gera120312/politecnico-open-world/README.md) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Politécnico Open World (POW)"></a><br>
+  <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/blob/main/Examen1/docs/Screen_recording_20260930_182438.webm">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas**
 
 <table>
   <tr>
-    <td align="center"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg" width="220" loading="lazy" alt="Indicación anterior"></a><br><sub>Indicación anterior</sub></td>
-    <td align="center"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="220" loading="lazy" alt="Indicación corregida en español"></a><br><sub>Indicación corregida en español</sub></td>
-    <td align="center"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg" width="220" loading="lazy" alt="Indicación corregida en inglés"></a><br><sub>Indicación corregida en inglés</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg" width="148" loading="lazy" alt="Indicación anterior"></a><br><sub>Indicación anterior</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="148" loading="lazy" alt="Corrección en español"></a><br><sub>Corrección en español</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/04_despues_ingles.jpg" width="148" loading="lazy" alt="Corrección en inglés"></a><br><sub>Corrección en inglés</sub></td>
   </tr>
 </table>
 
 ### Torre Pixel
 
-Juego de plataformas verticales con Flutter y Flame. Se controla inclinando el teléfono. [Ficha del proyecto](proyectos/Gera120312/torre-pixel/README.md) · [Video demostrativo](https://youtu.be/3xWv-lUZhpg)
+Juego de plataformas verticales con Flutter y Flame que se controla inclinando el teléfono.
+
+[Ficha del proyecto](proyectos/Gera120312/torre-pixel/README.md)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Torre Pixel"></a><br>
+  <a href="https://youtu.be/3xWv-lUZhpg">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas**
 
 <table>
   <tr>
-    <td align="center"><a href="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="220" loading="lazy" alt="Tienda de aspectos"></a><br><sub>Tienda de aspectos</sub></td>
-    <td align="center"><a href="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="220" loading="lazy" alt="Murciélago y plataforma de resorte"></a><br><sub>Murciélago y plataforma de resorte</sub></td>
-    <td align="center"><a href="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="220" loading="lazy" alt="Nuevo récord"></a><br><sub>Nuevo récord</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="148" loading="lazy" alt="Tienda de aspectos"></a><br><sub>Tienda de aspectos</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="148" loading="lazy" alt="Murciélago y resorte"></a><br><sub>Murciélago y resorte</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="148" loading="lazy" alt="Nuevo récord"></a><br><sub>Nuevo récord</sub></td>
   </tr>
 </table>
 
@@ -87,264 +155,107 @@ Juego de plataformas verticales con Flutter y Flame. Se controla inclinando el t
 
 ### EduTycoon
 
-QA en celular físico y declaración de uso de IA para el cambio de dificultad del rival. [Ficha del proyecto](proyectos/Javier-Gamez/edu-tycoon/README.md) · [Video demostrativo](https://youtu.be/24CzgLC0EOA) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10)
+Pruebas en un celular físico y declaración de uso de IA para el cambio de dificultad del rival.
+
+[Ficha del proyecto](proyectos/Javier-Gamez/edu-tycoon/README.md) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — EduTycoon"></a><br>
+  <a href="https://youtu.be/24CzgLC0EOA">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas**
 
 <table>
   <tr>
-    <td align="center"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg" width="220" loading="lazy" alt="Selector de dificultad"></a><br><sub>Selector de dificultad</sub></td>
-    <td align="center"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg" width="220" loading="lazy" alt="Panel de inteligencia del rival"></a><br><sub>Panel de inteligencia del rival</sub></td>
-    <td align="center"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg" width="220" loading="lazy" alt="Guardado de partida"></a><br><sub>Guardado de partida</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg" width="148" loading="lazy" alt="Selector de dificultad"></a><br><sub>Selector de dificultad</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/02_inteligencia_rival.jpg" width="148" loading="lazy" alt="Panel del rival"></a><br><sub>Panel del rival</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg"><img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/04_guardar_partida.jpg" width="148" loading="lazy" alt="Guardado de partida"></a><br><sub>Guardado de partida</sub></td>
   </tr>
 </table>
 
 ### Agenda IA
 
-Herramientas del asistente para editar o eliminar notas y consultar recordatorios pendientes. [Ficha del proyecto](proyectos/Javier-Gamez/agenda-ia/README.md) · [Video demostrativo](https://youtu.be/D8VQOgi1uKE) · [PR #7](https://github.com/jesusGoliat/Agenda_AI/pull/7) · [PR #8](https://github.com/jesusGoliat/Agenda_AI/pull/8)
+Herramientas del asistente para editar y eliminar notas, y consultar recordatorios pendientes.
+
+[Ficha del proyecto](proyectos/Javier-Gamez/agenda-ia/README.md) · [PR #7](https://github.com/jesusGoliat/Agenda_AI/pull/7) · [PR #8](https://github.com/jesusGoliat/Agenda_AI/pull/8)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Agenda IA"></a><br>
+  <a href="https://youtu.be/D8VQOgi1uKE">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas**
 
 <table>
   <tr>
-    <td align="center"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg" width="220" loading="lazy" alt="Plan de tres acciones"></a><br><sub>Plan de tres acciones</sub></td>
-    <td align="center"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg" width="220" loading="lazy" alt="Resultado de la ejecución"></a><br><sub>Resultado de la ejecución</sub></td>
-    <td align="center"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="220" loading="lazy" alt="Recordatorios pendientes"></a><br><sub>Recordatorios pendientes</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/01_plan_tres_acciones.jpg" width="148" loading="lazy" alt="Plan de tres acciones"></a><br><sub>Plan de tres acciones</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/02_resultado_confirmado.jpg" width="148" loading="lazy" alt="Resultado de la ejecución"></a><br><sub>Resultado de la ejecución</sub></td>
+    <td align="center" valign="top"><a href="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg"><img src="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="148" loading="lazy" alt="Recordatorios pendientes"></a><br><sub>Recordatorios pendientes</sub></td>
   </tr>
 </table>
 
 </details>
 
-<details open>
+<details>
 <summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
-<br>
 
-<p align="center"><img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-banner.svg" width="100%" alt="EduTycoon · IPN Tycoon"></p>
-<p align="center"><img src="https://img.shields.io/badge/Kotlin-libGDX-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin: libGDX"> <img src="https://img.shields.io/badge/Android-Google%20Play%201.4-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android: Google Play 1.4"> <img src="https://img.shields.io/badge/Pruebas%20unitarias-37-2EA043?style=for-the-badge" alt="Pruebas unitarias: 37"> <img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI: GitHub Actions"></p>
+[Portafolio completo](proyectos/JulioCesarCaballero/README.md)
 
-<table align="center">
-<tr>
-<td width="320" align="center" valign="middle">
-<a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/mqdefault.jpg" width="300" loading="lazy" alt="Video de demostración de EduTycoon"></a>
-<br>
-<sub>▶️ <a href="https://youtu.be/moZpKvzN_bs"><b>Ver la demostración en YouTube</b></a></sub>
-</td>
-<td valign="middle">
-<sub>Juego tycoon isométrico para Android · Kotlin · libGDX · Room · prueba cerrada de Google Play (versión 1.4)</sub>
-<br><br>
-Diseñé y entregué los sistemas que le dan al juego <b>tiempo, decisiones, reglas económicas y persistencia</b>. También configuré el CI del equipo e integré la versión de la Entrega 3.
-<br><br>
-<b>37 pruebas unitarias · 4 sistemas de juego · entrega integrada: 39 archivos · integrador del equipo</b>
-</td>
-</tr>
-</table>
-<br>
+### EduTycoon
 
-<h3 align="center">🌗 Ciclo día/noche</h3>
-<p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/31"><img src="https://img.shields.io/badge/Pull%20request-%2331-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #31"></a></p>
+Juego isométrico de gestión universitaria para Android. Julio aportó el ciclo día y noche, eventos de decisión, reglas de compra, autoguardado y la integración con CI.
 
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-01-day.jpg" width="280" loading="lazy" alt="Día: cielo, nubes y el reloj del juego"><br><sub>Día: cielo, nubes y el reloj del juego</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg" width="280" loading="lazy" alt="Noche: estrellas y luces del campus encendidas"><br><sub>Noche: estrellas y luces del campus encendidas</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/dn-04-dawn-summary.jpg" width="280" loading="lazy" alt="Resumen del día al amanecer"><br><sub>Resumen del día al amanecer</sub></td></tr></table>
+[Ficha del proyecto](proyectos/JulioCesarCaballero/README.md#detalle-técnico) · [PR #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13)
 
-<table align="center">
-<tr>
-<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Un reloj del juego va de 06:00 a 06:00 (4 ciclos por día) y muestra <i>Día N · HH:MM</i> en el HUD. El cielo pasa por 8 colores, las nubes se desplazan, aparecen las estrellas y el mapa se oscurece hasta 60 %. De noche los edificios producen a la <b>mitad</b>, salvo que el jugador pague por encender las luces del campus; el precio crece con el campus. Al amanecer, un resumen muestra el dinero ganado, el gastado, el balance y el cambio de reputación.</td>
-<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>Antes, todos los ciclos se veían y se jugaban igual, y el mapa estaba sobre un fondo negro. Ahora el tiempo le da ritmo al juego y una decisión económica real cada noche, y el resumen diario convierte los números en retroalimentación útil para el jugador.</td>
-</tr>
-</table>
-<br>
+**Video demostrativo**
 
-<h3 align="center">🎲 Eventos de decisión</h3>
-<p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/15"><img src="https://img.shields.io/badge/Pull%20request-%2315-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #15"></a></p>
-
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/de-01-decision-event.jpg" width="560" loading="lazy" alt="Ventana de decisión con sus opciones"><br><sub>Ventana de decisión con sus opciones</sub></td></tr></table>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Al terminar un ciclo, el motor puede lanzar un dilema (50 % de probabilidad, máximo 3 por día de juego), elegido solo entre los eventos que desbloquea el tamaño del campus. Por ejemplo: un soborno de un inspector, el patrocinio de una refresquera, ser sede de un hackathon nacional, un recorte de presupuesto o una donación condicionada. La ventana <b>pausa el juego</b>, muestra el efecto de cada opción en dinero y reputación, y deshabilita las que el jugador no puede pagar.</td>
-<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>Hasta entonces el jugador solo compraba edificios y esperaba. Los dilemas agregan las decisiones morales y estratégicas de un Director General, y la reputación se vuelve algo que el jugador administra a propósito. La fuente aleatoria se inyecta, así que las 8 pruebas son deterministas.</td>
-</tr>
-</table>
-<br>
-
-<h3 align="center">🛡️ Regla de compra</h3>
-<p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/7"><img src="https://img.shields.io/badge/Pull%20request-%237-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #7"></a></p>
-
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="560" loading="lazy" alt="Sin dinero suficiente: la ventana muestra cuánto falta y deshabilita el botón"><br><sub>Sin dinero suficiente: la ventana muestra cuánto falta y deshabilita el botón</sub></td></tr></table>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Una regla pura devuelve uno de tres resultados: <code>Permitida</code> (con el saldo restante), <code>SaldoInsuficiente</code> (con lo que falta) o <code>NivelMaximo</code>. La ventana del edificio muestra el costo, el saldo actual y el saldo después de la compra. Si no alcanza, el botón de compra se deshabilita y se muestra cuánto falta; la ventana se actualiza si el saldo cambia mientras está abierta.</td>
-<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>El jugador se enteraba de que no le alcanzaba hasta después de pulsar comprar. Ahora el juego se lo explica antes, y la regla vive en un solo lugar cubierto por 10 pruebas que el equipo después amplió con validaciones de rival y de conocimiento.</td>
-</tr>
-</table>
-<br>
-
-<h3 align="center">💾 Autoguardado</h3>
-<p align="center"><a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/18"><img src="https://img.shields.io/badge/Pull%20request-%2318-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #18"></a></p>
-
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-01-before-exit.jpg" width="340" loading="lazy" alt="El campus antes de salir del juego"><br><sub>El campus antes de salir del juego</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/as-02-after-reload.jpg" width="340" loading="lazy" alt="Espacios de guardado en el menú para volver a cargar"><br><sub>Espacios de guardado en el menú para volver a cargar</sub></td></tr></table>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>El juego guarda en el espacio actual al terminar cada ciclo, cuando la app pasa a segundo plano (<code>pause()</code>) y cuando el jugador sale de la partida (<code>hide()</code>). Un candado evita que dos guardados corran al mismo tiempo. Está cubierto por 5 pruebas con un gestor de guardado simulado.</td>
-<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>El progreso solo se guardaba desde el menú de pausa, así que salir del juego o cerrar la app perdía los cambios recientes. En un celular el sistema puede cerrar la app en cualquier momento; el guardado automático es lo que permite jugar en sesiones cortas sin perder nada.</td>
-</tr>
-</table>
-<br>
-
-<h3 align="center">⚙️ La ingeniería detrás</h3>
-
-<table align="center"><tr><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-game-cycle-architecture.png" width="340" loading="lazy" alt="Arquitectura del ciclo de juego: mis motores se conectan a este ciclo"><br><sub>Arquitectura del ciclo de juego: mis motores se conectan a este ciclo</sub></td><td align="center" valign="top"><img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-ci-checks.png" width="340" loading="lazy" alt="Checks de CI aprobados antes del merge"><br><sub>Checks de CI aprobados antes del merge</sub></td></tr></table>
-
-<p align="center">Todos los motores son independientes de libGDX, así que corren en pruebas unitarias de JVM. Configuré el flujo de GitHub Actions que corre las pruebas y compila el APK en cada pull request (<a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/9">PR #9</a>), dibujé los diagramas de arquitectura (<a href="https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/4">PR #4</a>), revisé y fusioné los PR de mis compañeros y entregué la versión integrada de la Entrega 3.</p>
-
-<p align="center">📄 <a href="proyectos/JulioCesarCaballero/README.md"><b>Ficha completa del proyecto</b></a> · 🔀 <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/13">PR integrado #13</a></p>
-
-</details>
-
-<details>
-<summary><b>jesusGoliat</b> · 🎮 EduTycoon · 📅 Agenda IA</summary>
-<br>
-
-### 🎮 EduTycoon — Campus en ruta
-
-**Juego tycoon para Android con Kotlin + libGDX** · [Repositorio](https://github.com/jesusGoliat/EDU_Tycoon) · [Ficha](proyectos/jesusGoliat/edutycoon/README.md)
-
-![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?logo=kotlin&logoColor=white)
-![libGDX](https://img.shields.io/badge/libGDX-1.14-E74A45)
-![Android](https://img.shields.io/badge/Android-API%2021%2B-3DDC84?logo=android&logoColor=white)
-
-Un tycoon de campus donde un Instituto Rival opcional compite por los alumnos. Mi trabajo:
-
-- 🛒 **Regla de compra:** impide comprar o mejorar por encima del saldo disponible, con pruebas unitarias y la CI del equipo.
-- 🤖 **Instituto Rival con IA:** modelo de cuota de mercado, máquina de estados con gdx-ai, HUD, migración de Room y pruebas.
-- 🎚️ **Dificultad y panel de inteligencia:** perfiles Fácil/Normal/Difícil, panel de próxima decisión, bitácora y simulador de balance.
-- 🧪 **Calidad:** 139 pruebas unitarias y QA en dispositivos Android físicos.
-
-| | | |
-|:---:|:---:|:---:|
-| <img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-victoria.png" width="250" loading="lazy" alt="Victoria en EduTycoon"><br><sub>🏆 Victoria</sub> | <img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-panel-rival.png" width="250" loading="lazy" alt="Panel del rival"><br><sub>🤖 Panel del rival</sub> | <img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-estadisticas.png" width="250" loading="lazy" alt="Cuota de mercado"><br><sub>📊 Cuota de mercado</sub> |
-
-<p align="center">
-<a href="https://youtu.be/m8nJje0Y58o"><img src="https://i.ytimg.com/vi/m8nJje0Y58o/mqdefault.jpg" width="420" loading="lazy" alt="Video de EduTycoon"></a><br>
-<sub>▶ Ver el video de EduTycoon</sub>
+<p>
+  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — EduTycoon"></a><br>
+  <a href="https://youtu.be/moZpKvzN_bs">▶ Ver video demostrativo</a>
 </p>
 
----
-
-### 📅 Agenda IA — Asistente de agenda con IA
-
-**Asistente Android nativo con OpenAI y function calling** · [Repositorio](https://github.com/jesusGoliat/Agenda_AI) · [Ficha](proyectos/jesusGoliat/agenda-ia/README.md)
-
-![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white)
-![Room](https://img.shields.io/badge/Room-SQLite-3DDC84?logo=android&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-412991?logo=openai&logoColor=white)
-
-Una instrucción o comando de voz se convierte en acciones reales en el teléfono. Mi trabajo:
-
-- 🧠 **Agente:** OpenAI `gpt-4o-mini` con function calling, plan visible y una sola confirmación.
-- 📅 **Acciones en el teléfono:** eventos, alarmas, recordatorios, notas, historial, dictado y lectura en voz alta.
-- 💰 **Control de costos:** modo simulado sin red, topes de tokens y gasto, y costo de la API visible en la interfaz.
-- 🧪 **Calidad:** 56 pruebas del agente, plan de pruebas y documentación de instalación.
-
-| | | |
-|:---:|:---:|:---:|
-| <img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-plan.png" width="170" loading="lazy" alt="Plan del agente"><br><sub>✅ Plan con una confirmación</sub> | <img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-recordatorio.png" width="170" loading="lazy" alt="Recordatorio"><br><sub>⏰ Recordatorio</sub> | <img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-historial.png" width="170" loading="lazy" alt="Historial del agente"><br><sub>🕘 Historial del agente</sub> |
-
-<p align="center">
-<a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="420" loading="lazy" alt="Video de Agenda IA"></a><br>
-<sub>▶ Ver el video de Agenda IA</sub>
-</p>
-
-</details>
-
-<details>
-<summary><b>ManuelAAM</b> · EduTycoon (HUD Interactivo · Easter Egg Vice City · Rework 60 FPS)</summary>
-<br>
-
-<div align="center">
-  <img src="proyectos/ManuelAAM/miami_banner_fondo.jpg" width="760" loading="lazy" alt="Banner EduTycoon Vice City">
-  <h3>🎮 EduTycoon — IPN Tycoon (Entrega 3 · Actualización Next-Gen)</h3>
-  <p>
-    <b>Autor:</b> Aragón Martínez Manuel Alejandro &nbsp;|&nbsp;
-    <b>Grupo:</b> <code>7CV4</code><br>
-    <b>Institución:</b> IPN · ESCOM &nbsp;|&nbsp;
-    <b>Asignatura:</b> Desarrollo de Aplicaciones Móviles Nativas (2027-1) &nbsp;|&nbsp;
-    <b>Origen:</b> <a href="https://github.com/gabrielhuav/EDU_Tycoon">gabrielhuav/EDU_Tycoon</a> → <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon">JulioCesarCaballero/EDU_Tycoon</a>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Proyecto-EduTycoon_(_IPN_Tycoon_)-0A66C2?style=for-the-badge" alt="EduTycoon">
-    <img src="https://img.shields.io/badge/Grupo-7CV4-6f42c1?style=for-the-badge" alt="7CV4">
-    <img src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.2.10">
-    <img src="https://img.shields.io/badge/libGDX-1.14.0-E74A45?style=for-the-badge" alt="libGDX 1.14.0">
-    <img src="https://img.shields.io/badge/Vice_City-Easter_Egg-C9349B?style=for-the-badge" alt="Vice City">
-    <img src="https://img.shields.io/badge/Pruebas_CI-65%2F65_Exitosas-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="65/65 Pruebas">
-  </p>
-</div>
-<br>
-
-| Proyecto | Qué se entrega | Ficha |
-|---|---|---|
-| **EduTycoon — HUD Interactivo y Monedas Voladoras** | Animación de monedas volando en curva Bézier hacia el HUD con rebote, contador progresivo exacto, modales clicables (Dinero, Alumnos, Reputación) e historial de sesión · [PR #25](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25) · [Issue #24](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/24) | [Ver](proyectos/ManuelAAM/edutycoon-interactive-hud/README.md) |
-| **EduTycoon — Easter Egg Vice City** | Tema secreto estilo GTA VI / Vice City (`Jason Duval` / `Lucia Caminos`), paleta Miami, monedas/burbujas **BuckMe** e ícono degradado de alumnos · [PR #27](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27) · [Issue #26](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/26) | [Ver](proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/README.md) |
-| **EduTycoon — Rework Next-Gen 60 FPS** | Optimización de FPS en zoom out, arrastre 1:1 + inercia `fling`, eliminación del fondo negro, terreno/árboles/cercas estilo *Los Sims 3* y pasto degradado Vice City · [PR #29](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29) · [Issue #28](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/28) | [Ver](proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/README.md) |
+**Capturas**
 
 <table>
   <tr>
-    <th colspan="3" align="center">🪙 1. HUD Interactivo y Monedas Voladoras (PR #25)</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg" width="230" loading="lazy" alt="EduTycoon: Monedas voladoras hacia el HUD"><br><sub>Monedas voladoras y rebote HUD</sub></td>
-    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/02_modal_dinero.jpg" width="230" loading="lazy" alt="EduTycoon: Modal de dinero"><br><sub>Modal de Dinero y Finanzas</sub></td>
-    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/04_modal_reputacion.jpg" width="230" loading="lazy" alt="EduTycoon: Modal de reputación"><br><sub>Modal reactivo de Reputación</sub></td>
-  </tr>
-  <tr>
-    <th colspan="3" align="center">🌴 2. Tema Easter Egg Vice City (PR #27)</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/01_vice_city_buckme_burbujas.jpg" width="230" loading="lazy" alt="EduTycoon: Burbujas BuckMe Vice City"><br><sub>Burbujas BuckMe y pasto degradado</sub></td>
-    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/02_vice_city_recoleccion_buckme.jpg" width="230" loading="lazy" alt="EduTycoon: Recolección BuckMe Vice City"><br><sub>Recolección con BuckMe</sub></td>
-    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/03_buckme_currency.png" width="110" loading="lazy" alt="EduTycoon: Ícono BuckMe"><br><sub>Recurso gráfico BuckMe</sub></td>
-  </tr>
-  <tr>
-    <th colspan="3" align="center">🚀 3. Rework Next-Gen 60 FPS (PR #29)</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/01_antes_fondo_negro.jpg" width="230" loading="lazy" alt="EduTycoon: Antes fondo negro"><br><sub>Antes: fondo negro y lag</sub></td>
-    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/02_despues_terreno_sims3.jpg" width="230" loading="lazy" alt="EduTycoon: Después terreno Sims 3"><br><sub>Después: terreno <i>Sims 3</i> y 60 FPS</sub></td>
-    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/03_edificios_cercas_sims3.jpg" width="230" loading="lazy" alt="EduTycoon: Edificios ampliados y cercas blancas"><br><sub>Edificios grandes y cercas blancas</sub></td>
+    <td align="center" valign="top"><a href="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/dn-03-night-lights.jpg" width="148" loading="lazy" alt="Luces del campus de noche"></a><br><sub>Luces del campus de noche</sub></td>
+    <td align="center" valign="top"><a href="proyectos/JulioCesarCaballero/docs/img/de-01-decision-event.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/de-01-decision-event.jpg" width="148" loading="lazy" alt="Evento de decisión"></a><br><sub>Evento de decisión</sub></td>
+    <td align="center" valign="top"><a href="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="148" loading="lazy" alt="Compra bloqueada por saldo"></a><br><sub>Compra bloqueada por saldo</sub></td>
   </tr>
 </table>
-
-<br>
-<hr>
-
-<div align="center">
-  <h4>🎬 Videos Demostrativos (YouTube)</h4>
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://youtu.be/izY2RKLvMDo"><img src="https://i.ytimg.com/vi/izY2RKLvMDo/mqdefault.jpg" width="240" loading="lazy" alt="Video demo Easter Egg Vice City"></a><br>
-        <a href="https://youtu.be/izY2RKLvMDo"><img src="https://img.shields.io/badge/▶_Easter_Egg_Vice_City-7B208F?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Vice City"></a>
-      </td>
-      <td align="center">
-        <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://i.ytimg.com/vi/EXZPWsRJTgE/mqdefault.jpg" width="240" loading="lazy" alt="Video demo Rework 60 FPS y HUD Interactivo"></a><br>
-        <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://img.shields.io/badge/▶_Rework_60_FPS_y_HUD-2ea44f?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Rework 60 FPS"></a>
-      </td>
-    </tr>
-  </table>
-</div>
 
 </details>
 
 <details>
 <summary><b>LEXI: Práctica Dual</b> · NyaSanchez · Angelricardotgc · GoldPanter21 · Lexi · POW</summary>
 
+Portafolios del equipo · [NyaSanchez](proyectos/NyaSanchez/README.md) · [Angelricardotgc](proyectos/Angelricardotgc/README.md) · [GoldPanter21](proyectos/GoldPanter21/README.md)
+
 ### Lexi
 
-Juego de vocabulario inglés–español para Android con Jetpack Compose y Room. [Video demostrativo](https://youtu.be/zM1knQq__Vo)
+Juego Android de vocabulario inglés y español, hecho con Jetpack Compose y Room.
+
+[Ficha de NyaSanchez](proyectos/NyaSanchez/lexi-android/README.md) · [Ficha de Angelricardotgc](proyectos/Angelricardotgc/lexi-android/README.md) · [Ficha de GoldPanter21](proyectos/GoldPanter21/lexi/README.md)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/zM1knQq__Vo"><img src="https://i.ytimg.com/vi/zM1knQq__Vo/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver demo de Lexi — Lexi"></a><br>
+  <a href="https://youtu.be/zM1knQq__Vo">▶ Ver demo de Lexi</a>
+</p>
+
+**Capturas**
 
 <table>
   <tr>
-    <td align="center"><a href="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg" width="150" loading="lazy" alt="Tutorial inicial"></a><br><sub>Tutorial inicial</sub></td>
-    <td align="center"><a href="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg"><img src="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg" width="150" loading="lazy" alt="Selector de niveles de práctica"></a><br><sub>Selector de niveles de práctica</sub></td>
-    <td align="center"><a href="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg" width="150" loading="lazy" alt="Resultado guardado y ejemplo bilingüe"></a><br><sub>Resultado guardado y ejemplo bilingüe</sub></td>
+    <td align="center" valign="top"><a href="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/01_tutorial.jpeg" width="148" loading="lazy" alt="Tutorial inicial"></a><br><sub>Tutorial inicial</sub></td>
+    <td align="center" valign="top"><a href="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg"><img src="proyectos/NyaSanchez/lexi-android/docs/img/lexi-niveles-v2.jpeg" width="148" loading="lazy" alt="Selector de nivel"></a><br><sub>Selector de nivel</sub></td>
+    <td align="center" valign="top"><a href="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg"><img src="proyectos/GoldPanter21/lexi/docs/img/02_meta_cumplida.jpeg" width="148" loading="lazy" alt="Resultado y ejemplo bilingüe"></a><br><sub>Resultado y ejemplo bilingüe</sub></td>
   </tr>
 </table>
 
@@ -352,36 +263,202 @@ _Capturas de GoldPanter21 y NyaSanchez._
 
 ### Politécnico Open World (POW)
 
-Aportaciones del equipo a la galería, voces y subtítulos del videojuego. [Video demostrativo](https://youtu.be/FmPemoPHijw)
+Aportaciones del equipo a la galería, las voces y los subtítulos del videojuego.
+
+[Ficha de NyaSanchez](proyectos/NyaSanchez/PolitecnicoOpenWorld/README.md) · [Ficha de Angelricardotgc](proyectos/Angelricardotgc/politecnico-open-world/README.md) · [Ficha de GoldPanter21](proyectos/GoldPanter21/politecnico-open-world/README.md)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/FmPemoPHijw"><img src="https://i.ytimg.com/vi/FmPemoPHijw/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver demo de POW — Politécnico Open World (POW)"></a><br>
+  <a href="https://youtu.be/FmPemoPHijw">▶ Ver demo de POW</a>
+</p>
+
+**Capturas**
 
 <table>
   <tr>
-    <td align="center"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png" width="220" loading="lazy" alt="Menú de la compilación de prueba"></a><br><sub>Menú de la compilación de prueba</sub></td>
-    <td align="center"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png" width="220" loading="lazy" alt="Lista de peleadores"></a><br><sub>Lista de peleadores</sub></td>
-    <td align="center"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png" width="220" loading="lazy" alt="Visor de imágenes"></a><br><sub>Visor de imágenes</sub></td>
+    <td align="center" valign="top"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-menu-2026-11-05.png" width="148" loading="lazy" alt="Menú de Coleccionables"></a><br><sub>Menú de Coleccionables</sub></td>
+    <td align="center" valign="top"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-peleadores-2026-11-05.png" width="148" loading="lazy" alt="Catálogo de peleadores"></a><br><sub>Catálogo de peleadores</sub></td>
+    <td align="center" valign="top"><a href="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png"><img src="proyectos/NyaSanchez/PolitecnicoOpenWorld/docs/img/pow-visor-2026-11-05.png" width="148" loading="lazy" alt="Visor de imágenes"></a><br><sub>Visor de imágenes</sub></td>
   </tr>
 </table>
 
 _Capturas de NyaSanchez de la compilación de prueba v1.0.0.21._
 
-| Integrante | Aportación | Fichas |
-| --- | --- | --- |
-| [NyaSanchez](proyectos/NyaSanchez/README.md) | Motor de práctica y entrada en el tablero de Lexi. Galería multimedia y visor de coleccionables de POW. | [Lexi](proyectos/NyaSanchez/lexi-android/README.md) · [POW](proyectos/NyaSanchez/PolitecnicoOpenWorld/README.md) |
-| [Angelricardotgc](proyectos/Angelricardotgc/README.md) | Vocabulario, niveles y repaso en Lexi. Voces y efectos de sonido de POW. | [Lexi](proyectos/Angelricardotgc/lexi-android/README.md) · [POW](proyectos/Angelricardotgc/politecnico-open-world/README.md) |
-| [GoldPanter21](proyectos/GoldPanter21/README.md) | Tutorial, meta diaria y versiones de prueba cerrada de Lexi. Voces y subtítulos de POW. | [Lexi](proyectos/GoldPanter21/lexi/README.md) · [POW](proyectos/GoldPanter21/politecnico-open-world/README.md) |
+</details>
+
+<details>
+<summary><b>ManuelAAM</b> · EduTycoon</summary>
+
+[Portafolio completo](proyectos/ManuelAAM/README.md)
+
+### EduTycoon
+
+Juego de gestión universitaria para Android. Manuel creó el HUD interactivo, el tema secreto de Vice City y mejoras de cámara y renderizado del campus.
+
+[HUD interactivo](proyectos/ManuelAAM/edutycoon-interactive-hud/README.md) · [Tema Vice City](proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/README.md) · [Optimización del campus](proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/README.md) · [PR #25](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25) · [PR #27](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27) · [PR #29](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29)
+
+**Videos demostrativos**
+
+<p>
+  <a href="https://youtu.be/izY2RKLvMDo"><img src="https://i.ytimg.com/vi/izY2RKLvMDo/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver tema Vice City — EduTycoon"></a><br>
+  <a href="https://youtu.be/izY2RKLvMDo">▶ Ver tema Vice City</a>
+</p>
+
+<p>
+  <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://i.ytimg.com/vi/EXZPWsRJTgE/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver HUD y optimización — EduTycoon"></a><br>
+  <a href="https://youtu.be/EXZPWsRJTgE">▶ Ver HUD y optimización</a>
+</p>
+
+**Capturas**
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg"><img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg" width="148" loading="lazy" alt="Monedas animadas y HUD"></a><br><sub>Monedas animadas y HUD</sub></td>
+    <td align="center" valign="top"><a href="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/02_vice_city_recoleccion_buckme.jpg"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/02_vice_city_recoleccion_buckme.jpg" width="148" loading="lazy" alt="Recolección de BuckMe"></a><br><sub>Recolección de BuckMe</sub></td>
+    <td align="center" valign="top"><a href="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/02_despues_terreno_sims3.jpg"><img src="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/02_despues_terreno_sims3.jpg" width="148" loading="lazy" alt="Campus con terreno actualizado"></a><br><sub>Campus con terreno actualizado</sub></td>
+  </tr>
+</table>
 
 </details>
 
 <details>
-<summary><b>BrandonVel47</b> · Politécnico Open World · EduTycoon · ESCOM Tycoon</summary>
+<summary><b>jesusGoliat</b> · EduTycoon · Agenda IA</summary>
+
+[Portafolio completo](proyectos/jesusGoliat/README.md)
+
+### EduTycoon
+
+Juego de gestión universitaria. Jesús desarrolló la regla de compra, el instituto rival controlado por IA, sus niveles de dificultad y el panel de inteligencia.
+
+[Ficha del proyecto](proyectos/jesusGoliat/edutycoon/README.md) · [PR #8](https://github.com/gabrielhuav/EDU_Tycoon/pull/8) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/m8nJje0Y58o"><img src="https://i.ytimg.com/vi/m8nJje0Y58o/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — EduTycoon"></a><br>
+  <a href="https://youtu.be/m8nJje0Y58o">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas**
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-victoria.png"><img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-victoria.png" width="148" loading="lazy" alt="Pantalla de victoria"></a><br><sub>Pantalla de victoria</sub></td>
+    <td align="center" valign="top"><a href="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-panel-rival.png"><img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-panel-rival.png" width="148" loading="lazy" alt="Panel de inteligencia del rival"></a><br><sub>Panel de inteligencia del rival</sub></td>
+    <td align="center" valign="top"><a href="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-estadisticas.png"><img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-estadisticas.png" width="148" loading="lazy" alt="Cuota de estudiantes"></a><br><sub>Cuota de estudiantes</sub></td>
+  </tr>
+</table>
+
+### Agenda IA
+
+Asistente Android que transforma instrucciones de voz o texto en eventos, notas y recordatorios. Jesús desarrolló el agente, las acciones del teléfono y los controles de costo.
+
+[Ficha del proyecto](proyectos/jesusGoliat/agenda-ia/README.md)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — Agenda IA"></a><br>
+  <a href="https://youtu.be/wlpjtbnskVs">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas**
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-plan.png"><img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-plan.png" width="148" loading="lazy" alt="Plan con confirmación única"></a><br><sub>Plan con confirmación única</sub></td>
+    <td align="center" valign="top"><a href="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-recordatorio.png"><img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-recordatorio.png" width="148" loading="lazy" alt="Recordatorio"></a><br><sub>Recordatorio</sub></td>
+    <td align="center" valign="top"><a href="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-historial.png"><img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-historial.png" width="148" loading="lazy" alt="Historial de acciones"></a><br><sub>Historial de acciones</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>BrandonVel47</b> · Politécnico Open World (POW) · EduTycoon · ESCOM Tycoon</summary>
 
 [Portafolio completo](proyectos/BrandonVel47/README.md)
 
-| Proyecto | Descripción | Ficha y video |
-| --- | --- | --- |
-| Politécnico Open World | Remates Extraordinarios y modo de práctica del Examen Extraordinario. | [Ficha](proyectos/BrandonVel47/politecnico-open-world/README.md) · [Videos de QA](https://github.com/BrandonVel47/Examen1-POW-QA) |
-| EduTycoon | Edificios fantasma, construcción animada y cuadrillas. | [Ficha](proyectos/BrandonVel47/edu-tycoon/README.md) · [Video](https://www.youtube.com/watch?v=ciAIxBPqX8M) |
-| ESCOM Tycoon | Día en curso y resumen del día en las prácticas 5 y 6. | [Ficha](proyectos/BrandonVel47/escom-tycoon-p5-p6/README.md) · [Video](https://www.youtube.com/watch?v=mmUcXaHatBA) |
+### Politécnico Open World (POW)
+
+Remates Extraordinarios y modo de práctica del Examen Extraordinario.
+
+[Ficha del proyecto](proyectos/BrandonVel47/politecnico-open-world/README.md) · [PR #151](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/151) · [Repositorio de QA](https://github.com/BrandonVel47/Examen1-POW-QA)
+
+**Videos demostrativos**
+
+<p>
+  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_2.mp4"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver prueba del selector — Politécnico Open World (POW)"></a><br>
+  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_2.mp4">▶ Ver prueba del selector</a>
+</p>
+
+<p>
+  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_3.mp4"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="256" loading="lazy" alt="Miniatura del video · Ver prueba de combate — Politécnico Open World (POW)"></a><br>
+  <a href="https://github.com/BrandonVel47/Examen1-POW-QA/blob/main/evidencias/Video_3.mp4">▶ Ver prueba de combate</a>
+</p>
+
+**Capturas**
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg" width="148" loading="lazy" alt="Selector de peleadores"></a><br><sub>Selector de peleadores</sub></td>
+    <td align="center" valign="top"><a href="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-boton-menu.jpeg"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-boton-menu.jpeg" width="148" loading="lazy" alt="Botón de regreso al menú"></a><br><sub>Botón de regreso al menú</sub></td>
+    <td align="center" valign="top"><a href="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png"><img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="148" loading="lazy" alt="Combate de práctica"></a><br><sub>Combate de práctica</sub></td>
+  </tr>
+</table>
+
+### EduTycoon
+
+Edificios fantasma, construcción animada y cuadrillas.
+
+[Ficha del proyecto](proyectos/BrandonVel47/edu-tycoon/README.md) · [PR #23](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23)
+
+**Videos demostrativos**
+
+<p>
+  <a href="https://github.com/user-attachments/assets/1fdafe35-536c-4e33-958d-492a23a6891e"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver construcción fantasma — EduTycoon"></a><br>
+  <a href="https://github.com/user-attachments/assets/1fdafe35-536c-4e33-958d-492a23a6891e">▶ Ver construcción fantasma</a>
+</p>
+
+<p>
+  <a href="https://youtu.be/ciAIxBPqX8M"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="256" loading="lazy" alt="Miniatura del video · Ver video de la aportación — EduTycoon"></a><br>
+  <a href="https://youtu.be/ciAIxBPqX8M">▶ Ver video de la aportación</a>
+</p>
+
+**Capturas**
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="148" loading="lazy" alt="Construcción animada y cuadrillas"></a><br><sub>Construcción animada y cuadrillas</sub></td>
+    <td align="center" valign="top"><a href="proyectos/BrandonVel47/edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg"><img src="proyectos/BrandonVel47/edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg" width="148" loading="lazy" alt="Mejoras y edificios fantasma"></a><br><sub>Mejoras y edificios fantasma</sub></td>
+    <td align="center" valign="top"><a href="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a"><img src="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a" width="148" loading="lazy" alt="Captura complementaria de la entrega"></a><br><sub>Captura complementaria de la entrega</sub></td>
+  </tr>
+</table>
+
+### ESCOM Tycoon
+
+Día en curso y resumen del día para las prácticas 5 y 6.
+
+[Ficha del proyecto](proyectos/BrandonVel47/escom-tycoon-p5-p6/README.md) · [PR #18](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18)
+
+**Video demostrativo**
+
+<p>
+  <a href="https://youtu.be/mmUcXaHatBA"><img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — ESCOM Tycoon"></a><br>
+  <a href="https://youtu.be/mmUcXaHatBA">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas**
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540"><img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="148" loading="lazy" alt="Resultado de la P5"></a><br><sub>Resultado de la P5</sub></td>
+    <td align="center" valign="top"><a href="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da"><img src="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da" width="148" loading="lazy" alt="Menú de pausa de la P5"></a><br><sub>Menú de pausa de la P5</sub></td>
+    <td align="center" valign="top"><a href="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37"><img src="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37" width="148" loading="lazy" alt="Resultado de la P6"></a><br><sub>Resultado de la P6</sub></td>
+  </tr>
+</table>
 
 </details>
 

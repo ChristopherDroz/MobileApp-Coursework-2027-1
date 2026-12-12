@@ -1,4 +1,36 @@
-# Julio César Caballero Pérez · Mobile Engineering Highlights
+# JulioCesarCaballero · Portafolio DAMN 2027-1
+
+IPN · ESCOM · 7CV4 · [Perfil de GitHub / GitHub profile](https://github.com/JulioCesarCaballero)
+
+## EduTycoon
+
+**ES.** Juego isométrico de gestión universitaria para Android. Julio aportó el ciclo día y noche, eventos de decisión, reglas de compra, autoguardado y la integración con CI.
+
+**EN.** An isometric campus management game for Android. Julio contributed the day and night cycle, decision events, purchase rules, autosave, and CI integration.
+
+[Ficha del proyecto](README.md#detalle-técnico) · [PR #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13)
+
+**Video demostrativo / Demo video**
+
+<p>
+  <a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/mqdefault.jpg" width="256" loading="lazy" alt="Miniatura del video · Ver video demostrativo — EduTycoon"></a><br>
+  <a href="https://youtu.be/moZpKvzN_bs">▶ Ver video demostrativo</a>
+</p>
+
+**Capturas / Screenshots**
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="docs/img/dn-03-night-lights.jpg"><img src="docs/img/dn-03-night-lights.jpg" width="148" loading="lazy" alt="Luces del campus de noche"></a><br><sub>Luces del campus de noche</sub></td>
+    <td align="center" valign="top"><a href="docs/img/de-01-decision-event.jpg"><img src="docs/img/de-01-decision-event.jpg" width="148" loading="lazy" alt="Evento de decisión"></a><br><sub>Evento de decisión</sub></td>
+    <td align="center" valign="top"><a href="docs/img/pc-01-building-window.jpg"><img src="docs/img/pc-01-building-window.jpg" width="148" loading="lazy" alt="Compra bloqueada por saldo"></a><br><sub>Compra bloqueada por saldo</sub></td>
+  </tr>
+</table>
+
+## Detalle técnico
+
+<details>
+<summary>Ver aportaciones y pruebas / See contributions and tests</summary>
 
 **Native Mobile Application Development (DAMN) 2027-1 · IPN ESCOM · Group 7CV4** · [@JulioCesarCaballero](https://github.com/JulioCesarCaballero)
 
@@ -11,11 +43,9 @@
 | 📦 Largest delivery | Integrated release PR to the course repo: **39 files, +4,194 lines** |
 | 🤝 Team role | Integrator for a 4-person team: reviewed and merged teammates' PRs |
 
-## 🎬 Demo video
+## What the demo shows
 
-<a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/hqdefault.jpg" width="480" alt="EduTycoon demo video"></a>
-
-▶️ [Watch the demo on YouTube](https://youtu.be/moZpKvzN_bs). It shows the day/night cycle, decision events, purchase rule, autosave and CI running in the game.
+The video shows the day and night cycle, decision events, the purchase rule, autosave, and CI.
 
 ---
 
@@ -103,3 +133,5 @@ En **EduTycoon**, un juego tycoon para Android publicado en prueba cerrada de Go
 ## Credits
 
 Team: Manuel Aragón Martínez ([@ManuelAAM](https://github.com/ManuelAAM)), Brandon Velázquez Beltrán ([@BrandonVel47](https://github.com/BrandonVel47)) and María Guadalupe Hernández Alvirde. The original game is by Emmanuel Juárez Palma ([MIT](https://github.com/EmmanuelJuarez14/EDU_Tycoon)). Course integration and releases by M. en C. Gabriel Hurtado Avilés. Source: [gabrielhuav/EDU_Tycoon@a7a0a52](https://github.com/gabrielhuav/EDU_Tycoon/tree/a7a0a52e7223430bf05384aa848ce15720ce9a2a).
+
+</details>
