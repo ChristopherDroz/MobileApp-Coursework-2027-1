@@ -1448,6 +1448,35 @@ Exit button for Free Roam with a confirmation dialog, plus fixes to the Android 
 
 </details>
 
+<details>
+<summary><b>luisAgt</b> · Five Nights at ESCOM</summary>
+
+<p align="center">
+  <a href="https://github.com/luisAgt"><img src="https://img.shields.io/static/v1?label=&amp;message=GitHub%20profile&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" loading="lazy"></a>
+  <a href="proyectos/luisAgt/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=View%20portfolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View portfolio" loading="lazy"></a>
+</p>
+
+### Five Nights at ESCOM
+
+A 2D mini-game after Night 1, where you chase a professor across three school scenes, and the in-game pause menu.
+
+<p align="center">
+  <a href="proyectos/luisAgt/five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/16"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2316&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #16" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/2"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%232&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="proyectos/luisAgt/five-nights-at-escom/docs/img/00_vista_previa.jpg"><img src="proyectos/luisAgt/five-nights-at-escom/docs/img/00_vista_previa.jpg" width="720" alt="Night 1 mini-game preview" loading="lazy"></a><br>
+  <sub>Composed from the mini-game sprites, not a gameplay capture.</sub>
+</p>
+
+</details>
+
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |
