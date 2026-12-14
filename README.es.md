@@ -1283,6 +1283,94 @@ Aportación a General Tecla con animaciones de advertencia, carga y secuencia de
 
 </details>
 
+<details>
+<summary><b>GusLV12</b> · Politécnico Open World (POW)</summary>
+
+<p align="center">
+  <a href="https://github.com/GusLV12"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/GusLV12/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Politécnico Open World (POW)
+
+Unificación de las reglas de colisión del mundo abierto para el jugador, los vehículos, el tráfico y las patrullas.
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20Multiplatform&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin Multiplatform" loading="lazy">
+</p>
+
+<p align="center">
+  <a href="proyectos/GusLV12/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/185"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23185&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #185" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/185"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20antes%20y%20despu%C3%A9s%20en%20el%20PR%20%23185&amp;color=226D91&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver antes y después en el PR #185" loading="lazy"></a>
+</p>
+
+_Los videos de antes y después están en el PR #185. Esta entrada todavía no tiene capturas._
+
+</details>
+
+<details>
+<summary><b>Jorge-Lopez-Avila</b> · Politécnico Open World (POW)</summary>
+
+<p align="center">
+  <a href="https://github.com/Jorge-Lopez-Avila"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/Jorge-Lopez-Avila/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Politécnico Open World (POW)
+
+Peleador invitado ficticio Alexis Syntaxis en Titulación por Combate.
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20Multiplatform&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin Multiplatform" loading="lazy">
+</p>
+
+<p align="center">
+  <a href="proyectos/Jorge-Lopez-Avila/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/158"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23158&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #158" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://github.com/Jorge-Lopez-Avila/PolitecnicoOpenWorld/blob/entrega/examen-parcial-1/docs/evidencias/TC-01_TC-02_partida_aleks.mp4"><img src="proyectos/Jorge-Lopez-Avila/politecnico-open-world/docs/img/00_portada.jpg" width="480" alt="Vista previa del video de Alexis Syntaxis" loading="lazy"></a><br>
+  <a href="https://github.com/Jorge-Lopez-Avila/PolitecnicoOpenWorld/blob/entrega/examen-parcial-1/docs/evidencias/TC-01_TC-02_partida_aleks.mp4"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20de%20QA&amp;color=226D91&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver video de QA" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/Jorge-Lopez-Avila/politecnico-open-world/docs/img/01_patada.jpg"><img src="proyectos/Jorge-Lopez-Avila/politecnico-open-world/docs/img/01_patada.jpg" width="720" alt="Ataque de pie" loading="lazy"></a><br>
+  <sub>Ataque de pie</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Jorge-Lopez-Avila/politecnico-open-world/docs/img/02_especial.jpg"><img src="proyectos/Jorge-Lopez-Avila/politecnico-open-world/docs/img/02_especial.jpg" width="720" alt="Ataque especial" loading="lazy"></a><br>
+  <sub>Ataque especial</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/Jorge-Lopez-Avila/politecnico-open-world/docs/img/03_super_arte.jpg"><img src="proyectos/Jorge-Lopez-Avila/politecnico-open-world/docs/img/03_super_arte.jpg" width="720" alt="Super Arte" loading="lazy"></a><br>
+  <sub>Super Arte</sub>
+</p>
+
+_Cuadros de la grabación de QA de Jorge del 30 de septiembre de 2026, antes del cambio de nombre._
+
+</details>
+
 ## Repositorios de cursos y portafolios
 
 | Curso o recurso | Repositorios públicos |
