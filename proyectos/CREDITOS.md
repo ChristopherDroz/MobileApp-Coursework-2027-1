@@ -17,6 +17,7 @@ Cada fila enlaza la entrega original, la revisión publicada en GitHub y el comm
 | [Alexis177](https://github.com/Alexis177) | [#19](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/19) | [Revisión](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/19#pullrequestreview-6314911117) | [`4d3c649`](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/commit/4d3c649c295b1713844e4220d36df078532a8623) |
 | [VictorMoreno-Code](https://github.com/VictorMoreno-Code) | [#21](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/21) | [Revisión](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/21#pullrequestreview-6314911124) | [`c663de9`](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/commit/c663de94877188d468a06f8c37b5a414e9c58378) |
 | [jony-cr26](https://github.com/jony-cr26) | [#24](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/24) | [Revisión](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/24#pullrequestreview-6314911214) | [`549fa75`](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/commit/549fa759cfa7501adb78d204004363edb067697f) |
+| [sofiaortegar01](https://github.com/sofiaortegar01) | [#26](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/26) | — | [`61255f3`](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/commit/61255f3653590ff9fedbaf02a1e28d84053aede3) |
 
 ## El Paso Final
 

@@ -1371,6 +1371,83 @@ _Cuadros de la grabación de QA de Jorge del 30 de septiembre de 2026, antes del
 
 </details>
 
+<details>
+<summary><b>sofiaortegar01</b> · Gatos vs. Fantasmas · Freedom Knight · Politécnico Open World (POW)</summary>
+
+<p align="center">
+  <a href="https://github.com/sofiaortegar01"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/sofiaortegar01/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Gatos vs. Fantasmas
+
+Pantalla principal, menús y animaciones de sprites del gato y de los fantasmas diurnos en este juego arcade de Godot.
+
+<p align="center">
+  <a href="proyectos/sofiaortegar01/gatos-vs-fantasmas/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/DiegxMG/GvF"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="proyectos/sofiaortegar01/gatos-vs-fantasmas/docs/videos/gatos-vs-fantasmas.mp4"><img src=".github/assets/demo-video.png" width="480" alt="▶ Ver video" loading="lazy"></a><br>
+  <a href="proyectos/sofiaortegar01/gatos-vs-fantasmas/docs/videos/gatos-vs-fantasmas.mp4"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver video" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/sofiaortegar01/gatos-vs-fantasmas/docs/img/principal_gvf.png"><img src="proyectos/sofiaortegar01/gatos-vs-fantasmas/docs/img/principal_gvf.png" width="244" alt="Pantalla principal" loading="lazy"></a>
+  <a href="proyectos/sofiaortegar01/gatos-vs-fantasmas/docs/img/menu_gvf.png"><img src="proyectos/sofiaortegar01/gatos-vs-fantasmas/docs/img/menu_gvf.png" width="244" alt="Menús" loading="lazy"></a>
+  <a href="proyectos/sofiaortegar01/gatos-vs-fantasmas/docs/img/enemigos_gvf.png"><img src="proyectos/sofiaortegar01/gatos-vs-fantasmas/docs/img/enemigos_gvf.png" width="244" alt="Personajes y enemigos" loading="lazy"></a>
+  <br>
+  <sub>Pantalla principal · Menús · Personajes y enemigos</sub>
+</p>
+
+### Freedom Knight
+
+Impide tomar una poción con la vida llena y muestra un aviso breve en pantalla.
+
+<p align="center">
+  <a href="proyectos/sofiaortegar01/freedom-knight/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Freedom-Knight"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/4"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%234&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #4" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/3"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%233&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #3" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/sofiaortegar01/freedom-knight/docs/img/gameplay_freedom.png"><img src="proyectos/sofiaortegar01/freedom-knight/docs/img/gameplay_freedom.png" width="244" alt="Gameplay" loading="lazy"></a>
+  <a href="proyectos/sofiaortegar01/freedom-knight/docs/img/freedom.png"><img src="proyectos/sofiaortegar01/freedom-knight/docs/img/freedom.png" width="244" alt="Aviso de vida llena" loading="lazy"></a>
+  <a href="proyectos/sofiaortegar01/freedom-knight/docs/img/QA_Freedom.png"><img src="proyectos/sofiaortegar01/freedom-knight/docs/img/QA_Freedom.png" width="244" alt="Revisión QA" loading="lazy"></a>
+  <br>
+  <sub>Gameplay · Aviso de vida llena · Revisión QA</sub>
+</p>
+
+### Politécnico Open World (POW)
+
+Botón para salir de Free Roam con diálogo de confirmación y ajustes al flujo de publicación para Android.
+
+<p align="center">
+  <a href="proyectos/sofiaortegar01/contribuciones/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20la%20contribuci%C3%B3n&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de la contribución" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/159"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23159&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #159" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/26"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2326&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #26" loading="lazy"></a>
+</p>
+
+</details>
+
 ## Repositorios de cursos y portafolios
 
 | Curso o recurso | Repositorios públicos |
