@@ -57,5 +57,5 @@ https://github.com/gabrielhuav/Freedom-Knight
 ![Aviso de vida llena](docs/img/freedom.png)
 
 ### Captura 3. QA
-![QA](QA_freedom.png)
+![QA](docs/img/QA_Freedom.png)
 

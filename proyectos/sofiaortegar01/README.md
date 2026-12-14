@@ -38,7 +38,7 @@ Videojuego desarrollado con Godot 4. Mi principal aportación fue implementar un
 
 ![Gameplay de Freedom Knight](freedom-knight/docs/img/gameplay_freedom.png)
 
-![Evidencia de QA](freedom-knight/docs/img/QA_freedom.png)
+![Evidencia de QA](freedom-knight/docs/img/QA_Freedom.png)
 
 ![Freedom Knight](freedom-knight/docs/img/freedom.png)
 
