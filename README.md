@@ -1449,7 +1449,7 @@ Exit button for Free Roam with a confirmation dialog, plus fixes to the Android 
 </details>
 
 <details>
-<summary><b>luisAgt</b> · Five Nights at ESCOM</summary>
+<summary><b>luisAgt</b> · Five Nights at ESCOM · Agenda IA</summary>
 
 <p align="center">
   <a href="https://github.com/luisAgt"><img src="https://img.shields.io/static/v1?label=&amp;message=GitHub%20profile&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" loading="lazy"></a>
@@ -1473,6 +1473,20 @@ A 2D mini-game after Night 1, where you chase a professor across three school sc
 <p align="center">
   <a href="proyectos/luisAgt/five-nights-at-escom/docs/img/00_vista_previa.jpg"><img src="proyectos/luisAgt/five-nights-at-escom/docs/img/00_vista_previa.jpg" width="720" alt="Night 1 mini-game preview" loading="lazy"></a><br>
   <sub>Composed from the mini-game sprites, not a gameplay capture.</sub>
+</p>
+
+### Agenda IA
+
+Reviewed and tested the team's notes and reminders improvements on his phone, and merged them into `main`.
+
+<p align="center">
+  <a href="proyectos/luisAgt/agenda-ia/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/jesusGoliat/Agenda_AI"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jesusGoliat/Agenda_AI/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
+  <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
 </p>
 
 </details>

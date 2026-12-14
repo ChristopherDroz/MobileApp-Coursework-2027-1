@@ -35,5 +35,6 @@ Aportaciones fusionadas en POW que se agregaron al portafolio sin una entrega pr
 Aportaciones fusionadas en Five Nights at ESCOM que se agregaron al portafolio sin una entrega propia en este repositorio.
 
 - [luisAgt](https://github.com/luisAgt) hizo el [minijuego de la Noche 1 y el menú de pausa](luisAgt/five-nights-at-escom/README.md). PRs de origen [#16](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/16) y [#2](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/2) · [`6d7b54f`](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/commit/6d7b54f39c311cb2754f99d52971edf117fca45d).
+- En [Agenda IA](luisAgt/agenda-ia/README.md), del equipo de [jesusGoliat](https://github.com/jesusGoliat), luisAgt revisó, probó y fusionó los PR [#7](https://github.com/jesusGoliat/Agenda_AI/pull/7) y [#8](https://github.com/jesusGoliat/Agenda_AI/pull/8). No aportó código a esa app, así que su autoría queda en el commit de Five Nights.
 
 [Ver el gráfico de contribuidores en GitHub](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/graphs/contributors)

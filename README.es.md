@@ -1449,7 +1449,7 @@ Botón para salir de Free Roam con diálogo de confirmación y ajustes al flujo 
 </details>
 
 <details>
-<summary><b>luisAgt</b> · Five Nights at ESCOM</summary>
+<summary><b>luisAgt</b> · Five Nights at ESCOM · Agenda IA</summary>
 
 <p align="center">
   <a href="https://github.com/luisAgt"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
@@ -1473,6 +1473,20 @@ Minijuego en 2D después de la Noche 1, en el que persigues a un profesor por tr
 <p align="center">
   <a href="proyectos/luisAgt/five-nights-at-escom/docs/img/00_vista_previa.jpg"><img src="proyectos/luisAgt/five-nights-at-escom/docs/img/00_vista_previa.jpg" width="720" alt="Vista previa del minijuego de la Noche 1" loading="lazy"></a><br>
   <sub>Composición hecha con los sprites del minijuego, no es una captura del juego.</sub>
+</p>
+
+### Agenda IA
+
+Revisó y probó en su celular las mejoras de notas y recordatorios del equipo, y las fusionó en `main`.
+
+<p align="center">
+  <a href="proyectos/luisAgt/agenda-ia/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/jesusGoliat/Agenda_AI"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jesusGoliat/Agenda_AI/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
+  <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
 </p>
 
 </details>
