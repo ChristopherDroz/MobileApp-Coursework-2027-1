@@ -22,4 +22,11 @@ Cada fila enlaza la entrega original, la revisión publicada en GitHub y el comm
 
 - [TheMike54](https://github.com/TheMike54) aportó las [pruebas de regresión de los controles táctiles](TheMike54/el-paso-final/README.md). [PR de origen #76](https://github.com/TheMike54/el-paso-final/pull/76) · [`a1a7310`](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/commit/a1a7310883a475ee0e3824d73b421beebae63f27).
 
+## Politécnico Open World (POW)
+
+Aportaciones fusionadas en POW que se agregaron al portafolio sin una entrega propia en este repositorio.
+
+- [GusLV12](https://github.com/GusLV12) unificó las [colisiones del mundo abierto](GusLV12/politecnico-open-world/README.md). [PR de origen #185](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/185) · [`3f28fc4`](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/commit/3f28fc424c85a7f1967a98b8d9d8becf19052a79).
+- [Jorge-Lopez-Avila](https://github.com/Jorge-Lopez-Avila) agregó el [peleador invitado Alexis Syntaxis](Jorge-Lopez-Avila/politecnico-open-world/README.md). [PR de origen #158](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/158) · [`44902de`](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/commit/44902deb93fb5538d36f7777e743449dd6938266).
+
 [Ver el gráfico de contribuidores en GitHub](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/graphs/contributors)
