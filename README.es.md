@@ -299,7 +299,7 @@ Herramientas del asistente para editar y eliminar notas, y consultar recordatori
 </details>
 
 <details>
-<summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
+<summary><b>JulioCesarCaballero</b> · EduTycoon · ESCOM Tycoon</summary>
 
 <p align="center"><img src="proyectos/JulioCesarCaballero/docs/img/edutycoon-banner.svg" width="760" alt="Banner original de EduTycoon" loading="lazy"></p>
 
@@ -348,6 +348,25 @@ Juego isométrico de gestión universitaria para Android. Julio aportó el ciclo
 <p align="center">
   <a href="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/pc-01-building-window.jpg" width="720" alt="Compra bloqueada por saldo" loading="lazy"></a><br>
   <sub>Compra bloqueada por saldo</sub>
+</p>
+
+### ESCOM Tycoon
+Juego de gestión del puesto de la cafetería de ESCOM, hecho en Flutter. Cada día el jugador compra insumos, fija precios entre el costo y tres veces el costo, y atiende el puesto de 7:00 a 15:00, con la hora pico en el receso de las 11:00. El resumen del día muestra ventas y sobrantes: las tortas, el café y los burritos que no se venden se pierden, el agua se guarda, y los clientes que se van sin comprar bajan la reputación. Proyecto en equipo.
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Flutter%20%2B%20Dart&amp;color=02569B&amp;style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter + Dart" loading="lazy">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Android&amp;color=237D52&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android" loading="lazy">
+</p>
+
+<p align="center">
+  <a href="https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/tree/main/escom_tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/JulioCesarCaballero/docs/img/escom-tycoon-screens.jpg"><img src="proyectos/JulioCesarCaballero/docs/img/escom-tycoon-screens.jpg" width="720" alt="Pantallas del juego ESCOM Tycoon" loading="lazy"></a><br>
+  <sub>Las seis pantallas del juego: inicio, mi puesto, comprar insumos, precios, día en curso y resumen del día</sub>
 </p>
 
 </details>
