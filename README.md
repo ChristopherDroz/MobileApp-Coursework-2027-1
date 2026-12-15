@@ -1799,6 +1799,40 @@ Contributed seven fixes with regression tests and QA evidence (PRs #204–#210, 
 
 </details>
 
+<details>
+<summary><b>MXYSL</b> · EduTycoon</summary>
+
+<p align="center">
+  <a href="https://github.com/MXYSL"><img src="https://img.shields.io/static/v1?label=&amp;message=GitHub%20profile&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" loading="lazy"></a>
+  <a href="proyectos/MXYSL/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=View%20portfolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View portfolio" loading="lazy"></a>
+</p>
+
+### EduTycoon
+
+Team work on the isometric campus: integration and testing of the campus and its buildings, the Android gameplay experience, and visual and interaction improvements.
+
+<p align="center">
+  <a href="proyectos/MXYSL/edu-tycoon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+  <a href="https://github.com/FiniteMusic/EDU_Tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20fork&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team fork" loading="lazy"></a>
+</p>
+
+**Representative image**
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/blob/main/assets/back_main.png"><img src="https://raw.githubusercontent.com/gabrielhuav/EDU_Tycoon/main/assets/back_main.png" width="720" alt="EDU Tycoon campus cover art" loading="lazy"></a><br>
+  <sub>Official art from the EDU Tycoon repository, not a run screenshot.</sub>
+</p>
+
+Pending: demo video and three run screenshots on Android.
+
+<p align="center">
+  <a href="https://github.com/FiniteMusic/EDU_Tycoon/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20integration%20PR%207&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Team integration PR 7" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/36"><img src="https://img.shields.io/static/v1?label=&amp;message=Submission%20%2336&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Submission #36" loading="lazy"></a>
+</p>
+
+</details>
+
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |

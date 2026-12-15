@@ -1799,6 +1799,40 @@ Siete mejoras con prueba de regresión y evidencia QA (PR #204–#210, todos fus
 
 </details>
 
+<details>
+<summary><b>MXYSL</b> · EduTycoon</summary>
+
+<p align="center">
+  <a href="https://github.com/MXYSL"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/MXYSL/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### EduTycoon
+
+Trabajo en equipo sobre el campus isométrico: integración y pruebas del campus y sus edificios, la experiencia de juego en Android y mejoras visuales y de interacción.
+
+<p align="center">
+  <a href="proyectos/MXYSL/edu-tycoon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+  <a href="https://github.com/FiniteMusic/EDU_Tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Fork%20del%20equipo&amp;color=6C1D45&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fork del equipo" loading="lazy"></a>
+</p>
+
+**Imagen representativa**
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/blob/main/assets/back_main.png"><img src="https://raw.githubusercontent.com/gabrielhuav/EDU_Tycoon/main/assets/back_main.png" width="720" alt="Portada del campus de EDU Tycoon" loading="lazy"></a><br>
+  <sub>Arte oficial del repositorio de EDU Tycoon, no es una captura de ejecución.</sub>
+</p>
+
+Pendiente: video de demostración y tres capturas de ejecución en Android.
+
+<p align="center">
+  <a href="https://github.com/FiniteMusic/EDU_Tycoon/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=Integraci%C3%B3n%20del%20equipo%20PR%207&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Integración del equipo PR 7" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/36"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2336&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #36" loading="lazy"></a>
+</p>
+
+</details>
+
 ## Repositorios de cursos y portafolios
 
 | Curso o recurso | Repositorios públicos |
