@@ -6,6 +6,7 @@
 **Tecnología:** Godot 4.7.2 (GDScript) · Android `arm64-v8a` y `armeabi-v7a`
 **Google Play:** [El Paso Final (beta abierta)](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal)
 **Origen:** [TheMike54/el-paso-final](https://github.com/TheMike54/el-paso-final), rama `main`, commit [`f0b5de3`](https://github.com/TheMike54/el-paso-final/commit/f0b5de3028118aa7d5d6b0440fe2b52dee447b0f) (30-nov-2026), con el [CI en verde](https://github.com/TheMike54/el-paso-final/actions/runs/47960444364)
+**Video:** [https://youtu.be/Aiyu65K8m48](https://youtu.be/Aiyu65K8m48)
 **Documentación de IA:** [README for IAS](docs/README-for-IAS.md) · **Pruebas de los controles táctiles:** [fragmentos del guion de regresión](pruebas-controles-tactiles.md)
 
 ## Español

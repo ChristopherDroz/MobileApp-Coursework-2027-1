@@ -30,6 +30,13 @@ Equipo: [@TheMike54](https://github.com/TheMike54) · [@VictorMoreno-Code](https
   <a href="https://github.com/TheMike54/el-paso-final/pull/76"><img src="https://img.shields.io/badge/PR_%2376_editor_táctil-6543A8?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #76 editor táctil" loading="lazy"></a>
 </p>
 
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/Aiyu65K8m48"><img src="https://i.ytimg.com/vi/Aiyu65K8m48/hqdefault.jpg" width="480" alt="Miniatura del video de El Paso Final" loading="lazy"></a><br>
+  <a href="https://youtu.be/Aiyu65K8m48"><img src="https://img.shields.io/badge/Ver_video-B42339?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Ver video" loading="lazy"></a>
+</p>
+
 **Capturas**
 
 <p align="center">
@@ -64,6 +71,13 @@ Equipo: [@TheMike54](https://github.com/TheMike54) · [@VictorMoreno-Code](https
   <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12"><img src="https://img.shields.io/badge/PR_%2312_Noche_3-6543A8?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #12 Noche 3" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6"><img src="https://img.shields.io/badge/PR_%236_Opciones-6543A8?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #6 Opciones" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5"><img src="https://img.shields.io/badge/PR_%235_auditoría-6543A8?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #5 auditoría" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/iS61FBB8YsU"><img src="https://i.ytimg.com/vi/iS61FBB8YsU/hqdefault.jpg" width="480" alt="Miniatura del video de Five Nights at ESCOM" loading="lazy"></a><br>
+  <a href="https://youtu.be/iS61FBB8YsU"><img src="https://img.shields.io/badge/Ver_video-B42339?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Ver video" loading="lazy"></a>
 </p>
 
 **Capturas**
