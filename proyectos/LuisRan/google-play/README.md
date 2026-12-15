@@ -42,8 +42,14 @@ Observaciones: buen rendimiento; conviene añadir pistas en el modo arcade para 
   <sub>Defensa ESCOM instalada (botón Jugar) · Salones IPN instalada (botón Abrir)</sub>
 </p>
 
+**Observaciones de uso.**
+- **Salones IPN:** bastante buena; las rutas son claras y la app se siente optimizada.
+- **Defensa ESCOM:** un remaster entretenido de *Plantas contra Zombis*.
+
 **Pendiente:** capturas de las funciones principales de Defensa ESCOM y Salones IPN en uso.
 
 ## English
 
 Confirmation that I joined each Activity 6 closed test with my Google account (browser screenshots, cropped to hide tabs). Gatos vs. Fantasmas was also installed and played on my Android phone during Activity 4 (10 Nov 2026; lower-resolution phone screenshot above). Observations: good performance; arcade mode needs hints for players who skipped the tutorial, and a darker map mood with lit zones would help. Defensa ESCOM and Salones IPN were installed from Google Play on my phone (screenshots above). Pending: screenshots of their main features in use.
+
+Use notes: Salones IPN is very good, with clear routes and good optimisation; Defensa ESCOM is an entertaining remaster of *Plants vs. Zombies*.
