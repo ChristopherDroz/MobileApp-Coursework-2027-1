@@ -41,3 +41,5 @@ Pregunta `Pasos para completar el plan del proyecto` y respuesta con «Fuente: R
 Partida de Cacería nocturna con escopeta, nivel 1/3 y controles táctiles.
 
 Las capturas de Google Play (instalación y actualización 0.1.0 → 0.2.0) están en [`docs/evidencia/entrega-2`](https://github.com/LuisRan/NextHelp/tree/main/docs/evidencia/entrega-2) del repositorio original.
+
+**Video / Vídeo:** [nexthelp-lanzamiento.mp4](docs/video/nexthelp-lanzamiento.mp4) (18 s, sin audio). Presentación tipo lanzamiento hecha con HyperFrames (HTML renderizado a video) a partir de las capturas reales de la app; asistida por Claude (Anthropic). / Launch-style presentation made with HyperFrames from the app's real screenshots, AI-assisted (Claude).

@@ -46,3 +46,5 @@ Después (PR #204): se conservan **Cache widget** apagado y **FPS widget** encen
 ![Controles, PR 205](docs/img/captura-3-controles-pr205.png)
 
 PR #205: Ajustes → Controls con el control de tamaño en pantalla acotado (100 % máximo en vertical). Más capturas en [`pr-screenshots`](https://github.com/LuisRan/PolitecnicoOpenWorld/tree/1318ee1c0cc5f6dd98bc1c15f0e897e0083780c2/pr-screenshots).
+
+**Video:** [pow-aportaciones.mp4](docs/video/pow-aportaciones.mp4) (18 s, sin audio). Resumen de mis PR #204–#210 hecho con HyperFrames a partir de las capturas reales de los PR; asistido por Claude (Anthropic). / Summary of my PRs #204–#210 made with HyperFrames from the PR screenshots, AI-assisted (Claude).

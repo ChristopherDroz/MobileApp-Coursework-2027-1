@@ -22,8 +22,8 @@ Asistente Android para preguntas de reuniones (respuestas de demostración sin I
 **Video**
 
 <p align="center">
-  <a href="VIDEO_URL_NEXTHELP"><img src="nexthelp/docs/img/miniatura-video.jpg" width="480" alt="Miniatura del video de NextHelp" loading="lazy"></a><br>
-  <a href="VIDEO_URL_NEXTHELP"><img src="https://img.shields.io/badge/Ver_video-B42339?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Ver video" loading="lazy"></a>
+  <a href="nexthelp/docs/video/nexthelp-lanzamiento.mp4"><img src="nexthelp/docs/img/miniatura-video.jpg" width="480" alt="Miniatura del video de NextHelp" loading="lazy"></a><br>
+  <a href="nexthelp/docs/video/nexthelp-lanzamiento.mp4"><img src="https://img.shields.io/badge/Ver_video-B42339?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Ver video" loading="lazy"></a>
 </p>
 
 **Capturas**
@@ -61,8 +61,8 @@ Juego de exploración 2D *top-down* para Android e iOS (Kotlin Multiplatform) co
 **Video**
 
 <p align="center">
-  <a href="VIDEO_URL_POW"><img src="pow/docs/img/miniatura-video.jpg" width="240" alt="Miniatura del video de mi aportación a POW" loading="lazy"></a><br>
-  <a href="VIDEO_URL_POW"><img src="https://img.shields.io/badge/Ver_video-B42339?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Ver video" loading="lazy"></a>
+  <a href="pow/docs/video/pow-aportaciones.mp4"><img src="pow/docs/img/miniatura-video.jpg" width="240" alt="Miniatura del video de mi aportación a POW" loading="lazy"></a><br>
+  <a href="pow/docs/video/pow-aportaciones.mp4"><img src="https://img.shields.io/badge/Ver_video-B42339?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Ver video" loading="lazy"></a>
 </p>
 
 **Capturas**
