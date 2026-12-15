@@ -9,14 +9,32 @@ Equipo El Paso Final · IanRey692 · VictorMoreno-Code · TheMike54
 
 ## El Paso Final
 
-**ES.** Videojuego de equipo con juego en Las Raíces, amuletos y una versión de prueba en Google Play.
+**ES.** Metroidvania 2D original para Android hecho por el equipo en Godot 4.7.2, en beta en Google Play: un alumno de ESCOM despierta debajo de la escuela y sube zona por zona hasta su salón. **Mi aportación:** siete íconos de amuletos, doce preguntas de la mochila, el enemigo Hongo Escupidor, la sala del impulso y la pantalla de cierre, la segunda mitad de Las Raíces, las capas de fondo y la música de cierre; además, las pruebas en tablet con control.
 
-**EN.** Team game with the Las Raíces level, amulets, and a Google Play beta listing.
+**EN.** Original 2D metroidvania for Android built by the team in Godot 4.7.2, in beta on Google Play. **My contribution:** seven charm icons, twelve backpack questions, the Spitting Mushroom enemy, the dash room and closing screen, the second half of Las Raíces, the background layers and the closing music; plus tablet and controller QA.
 
 <p align="center">
   <a href="el-paso-final/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
   <a href="../IanRey692/el-paso-final/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20de%20IanRey692&amp;color=6C498D&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha de IanRey692" loading="lazy"></a>
   <a href="https://github.com/TheMike54/el-paso-final"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.themike54.elpasofinal"><img src="https://img.shields.io/static/v1?label=&amp;message=Google%20Play&amp;color=1F4E79&amp;style=for-the-badge&amp;logo=googleplay&amp;logoColor=white" alt="Google Play" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TheMike54/el-paso-final/pull/32"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2332&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #32" loading="lazy"></a>
+  <a href="https://github.com/TheMike54/el-paso-final/pull/33"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2333&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #33" loading="lazy"></a>
+  <a href="https://github.com/TheMike54/el-paso-final/pull/35"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2335&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #35" loading="lazy"></a>
+  <a href="https://github.com/TheMike54/el-paso-final/pull/36"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2336&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #36" loading="lazy"></a>
+  <a href="https://github.com/TheMike54/el-paso-final/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
+  <a href="https://github.com/TheMike54/el-paso-final/pull/68"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2368&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #68" loading="lazy"></a>
+  <a href="https://github.com/TheMike54/el-paso-final/pull/69"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2369&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #69" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/_bED3wR-ohg"><img src="https://i.ytimg.com/vi/_bED3wR-ohg/hqdefault.jpg" width="480" alt="Miniatura del video de El Paso Final" loading="lazy"></a><br>
+  <a href="https://youtu.be/_bED3wR-ohg"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo" loading="lazy"></a>
 </p>
 
 **Capturas**
@@ -27,20 +45,20 @@ Equipo El Paso Final · IanRey692 · VictorMoreno-Code · TheMike54
 </p>
 
 <p align="center">
-  <a href="el-paso-final/docs/img/02_las_raices_gameplay.jpg"><img src="el-paso-final/docs/img/02_las_raices_gameplay.jpg" width="720" alt="Partida en Las Raíces" loading="lazy"></a><br>
-  <sub>Partida en Las Raíces</sub>
+  <a href="el-paso-final/docs/img/02_las_raices_gameplay.jpg"><img src="el-paso-final/docs/img/02_las_raices_gameplay.jpg" width="720" alt="Partida en Las Raíces con los controles táctiles" loading="lazy"></a><br>
+  <sub>Partida en Las Raíces con los controles táctiles</sub>
 </p>
 
 <p align="center">
-  <a href="el-paso-final/docs/img/04_amuletos_7_iconos.png"><img src="el-paso-final/docs/img/04_amuletos_7_iconos.png" width="720" alt="Diseños de amuletos" loading="lazy"></a><br>
-  <sub>Diseños de amuletos</sub>
+  <a href="el-paso-final/docs/img/09_ataque_katana.jpg"><img src="el-paso-final/docs/img/09_ataque_katana.jpg" width="720" alt="Ataque con katana y controles táctiles" loading="lazy"></a><br>
+  <sub>Ataque con katana y controles táctiles</sub>
 </p>
 
 ## Five Nights at ESCOM
 
-**ES.** Aportaciones del equipo al monitor, a la Operadora y a las llamadas durante la noche.
+**ES.** Juego de terror del curso hecho en GameMaker: se cuida la oficina de seguridad de la ESCOM de 10 PM a 6 AM con cámaras, láser y batería. **Mi aportación:** la Operadora de la Noche 3, el teléfono del escritorio con llamadas perdidas y la respiración con batería baja (PR #12), y aplicar el volumen de música y efectos del panel de Opciones (PR #6).
 
-**EN.** Team contributions to the monitor, the Operator, and nighttime calls.
+**EN.** The course's GameMaker horror game: guard ESCOM's security office from 10 PM to 6 AM with cameras, a laser and a battery. **My contribution:** the Night 3 Operator, the desk phone with missed calls and the low-battery breathing (PR #12), and applying the music and sound volume from the Options panel (PR #6).
 
 <p align="center">
   <a href="five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
@@ -48,21 +66,33 @@ Equipo El Paso Final · IanRey692 · VictorMoreno-Code · TheMike54
   <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%236&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #6" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2312&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #12" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/_oYe8SPoapE"><img src="https://i.ytimg.com/vi/_oYe8SPoapE/hqdefault.jpg" width="480" alt="Miniatura del video de Five Nights at ESCOM" loading="lazy"></a><br>
+  <a href="https://youtu.be/_oYe8SPoapE"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20demostrativo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Ver video demostrativo" loading="lazy"></a>
+</p>
+
 **Capturas**
 
 <p align="center">
-  <a href="five-nights-at-escom/docs/img/01_operadora_cam13.jpg"><img src="five-nights-at-escom/docs/img/01_operadora_cam13.jpg" width="720" alt="Operadora en cámara 13" loading="lazy"></a><br>
-  <sub>Operadora en cámara 13</sub>
+  <a href="five-nights-at-escom/docs/img/01_operadora_cam13.jpg"><img src="five-nights-at-escom/docs/img/01_operadora_cam13.jpg" width="720" alt="La Operadora en la cámara 13" loading="lazy"></a><br>
+  <sub>La Operadora en la cámara 13</sub>
 </p>
 
 <p align="center">
-  <a href="five-nights-at-escom/docs/img/03_operadora_puerta.jpg"><img src="five-nights-at-escom/docs/img/03_operadora_puerta.jpg" width="720" alt="Operadora en la puerta" loading="lazy"></a><br>
-  <sub>Operadora en la puerta</sub>
+  <a href="five-nights-at-escom/docs/img/03_operadora_puerta.jpg"><img src="five-nights-at-escom/docs/img/03_operadora_puerta.jpg" width="720" alt="La Operadora en la puerta de la oficina" loading="lazy"></a><br>
+  <sub>La Operadora en la puerta de la oficina</sub>
 </p>
 
 <p align="center">
-  <a href="five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg"><img src="five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg" width="720" alt="Llamada perdida en el teléfono" loading="lazy"></a><br>
-  <sub>Llamada perdida en el teléfono</sub>
+  <a href="five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg"><img src="five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg" width="720" alt="El teléfono del escritorio con una llamada perdida" loading="lazy"></a><br>
+  <sub>El teléfono del escritorio con una llamada perdida</sub>
 </p>
 
 <p align="center">

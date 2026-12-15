@@ -6,6 +6,7 @@
 **Tecnología:** Godot 4.7.2 (GDScript) · Android `arm64`
 **Google Play:** [El Paso Final (Beta)](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal)
 **Origen:** [TheMike54/el-paso-final](https://github.com/TheMike54/el-paso-final), rama `main`, commit [`f0b5de3`](https://github.com/TheMike54/el-paso-final/commit/f0b5de3) (30 nov 2026)
+**Video:** [https://youtu.be/_bED3wR-ohg](https://youtu.be/_bED3wR-ohg)
 **Documentación de IA:** [README for IAS](docs/README-for-IAS.md)
 
 ## Español
@@ -133,6 +134,20 @@ El código es MIT; el arte, la música y los textos son del equipo con todos los
 - **Credits and licenses:** code is MIT; art, music and story text belong to the team (all rights reserved); Cabin Sketch font under SIL OFL 1.1. AI use is disclosed in the [README for IAS](docs/README-for-IAS.md).
 
 ## Evidencias / Evidence
+
+Más capturas del juego en Android:
+
+<img src="docs/img/07_plataformas.jpg" alt="Saltos entre plataformas en una sala en ruinas" loading="lazy">
+
+Saltos entre plataformas en una sala en ruinas.
+
+<img src="docs/img/08_dialogo_eterno.jpg" alt="Diálogo con El Eterno" loading="lazy">
+
+Diálogo con El Eterno, el NPC que entrega los mapas.
+
+<img src="docs/img/09_ataque_katana.jpg" alt="Ataque con katana y joystick táctil" loading="lazy">
+
+Ataque con katana usando el joystick y los botones táctiles.
 
 Las dos capturas de arriba son del juego en Android (menú principal y Las Raíces). Abajo, recursos de las aportaciones de @VictorMoreno-Code tomados del repositorio en el commit entregado:
 
