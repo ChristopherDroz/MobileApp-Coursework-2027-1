@@ -6,8 +6,8 @@ Confirmación de mi inscripción como tester con mi cuenta de Google, desde la p
 
 | App | Estado |
 |---|---|
-| Defensa ESCOM | Inscrito: «You are a tester». |
-| Salones IPN | Inscrito: «You are a tester». |
+| Defensa ESCOM | Inscrito: «You are a tester»; instalada desde Google Play. |
+| Salones IPN | Inscrito: «You are a tester»; instalada desde Google Play. |
 | Gatos vs. Fantasmas | Inscrito: «You are a tester»; además lo instalé y abrí en mi Android durante la Actividad 4 (capturas abajo). |
 
 <p align="center">
@@ -34,8 +34,16 @@ Confirmación de mi inscripción como tester con mi cuenta de Google, desde la p
 
 Observaciones: buen rendimiento; conviene añadir pistas en el modo arcade para quien no hizo el tutorial y una ambientación de mapa más oscura con zonas iluminadas.
 
-**Pendiente:** capturas de Defensa ESCOM y Salones IPN instaladas y en uso en el teléfono.
+**Instaladas desde Google Play** en mi teléfono Android (la ficha muestra «Instalado» y «Tienes acceso anticipado a esta app»):
+
+<p align="center">
+  <a href="img/defensa-escom-instalada.jpg"><img src="img/defensa-escom-instalada.jpg" width="244" alt="Defensa ESCOM instalada" loading="lazy"></a>
+  <a href="img/salones-ipn-instalada.jpg"><img src="img/salones-ipn-instalada.jpg" width="244" alt="Salones IPN instalada" loading="lazy"></a><br>
+  <sub>Defensa ESCOM instalada (botón Jugar) · Salones IPN instalada (botón Abrir)</sub>
+</p>
+
+**Pendiente:** capturas de las funciones principales de Defensa ESCOM y Salones IPN en uso.
 
 ## English
 
-Confirmation that I joined each Activity 6 closed test with my Google account (browser screenshots, cropped to hide tabs). Gatos vs. Fantasmas was also installed and played on my Android phone during Activity 4 (10 Nov 2026; lower-resolution phone screenshot above). Observations: good performance; arcade mode needs hints for players who skipped the tutorial, and a darker map mood with lit zones would help. Pending: screenshots of Defensa ESCOM and Salones IPN installed and in use on the phone.
+Confirmation that I joined each Activity 6 closed test with my Google account (browser screenshots, cropped to hide tabs). Gatos vs. Fantasmas was also installed and played on my Android phone during Activity 4 (10 Nov 2026; lower-resolution phone screenshot above). Observations: good performance; arcade mode needs hints for players who skipped the tutorial, and a darker map mood with lit zones would help. Defensa ESCOM and Salones IPN were installed from Google Play on my phone (screenshots above). Pending: screenshots of their main features in use.
