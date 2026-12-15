@@ -96,3 +96,11 @@ Equipo: [@TheMike54](https://github.com/TheMike54) · [@VictorMoreno-Code](https
   <a href="five-nights-at-escom/docs/img/03_palanca_laser_activo.jpg"><img src="five-nights-at-escom/docs/img/03_palanca_laser_activo.jpg" width="720" alt="Láser activo detrás de la puerta" loading="lazy"></a><br>
   <sub>Al tocar la palanca, la luz pasa a verde y los rayos del láser aparecen detrás de la puerta</sub>
 </p>
+
+## Pruebas cerradas · Closed tests
+
+Defensa ESCOM, Salones IPN y Gatos vs. Fantasmas: qué probé y mis observaciones de cada una. What I tested in each app and my feedback.
+
+<p align="center">
+  <a href="pruebas-cerradas.md"><img src="https://img.shields.io/badge/Pruebas_cerradas-215E9E?style=for-the-badge&amp;logo=googleplay&amp;logoColor=white" alt="Pruebas cerradas" loading="lazy"></a>
+</p>
