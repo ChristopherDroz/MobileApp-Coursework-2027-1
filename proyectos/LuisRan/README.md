@@ -39,6 +39,8 @@ Asistente Android para preguntas de reuniones (respuestas de demostración sin I
   <sub>Cacería nocturna: héroe con escopeta, enemigo, vidas, nivel y controles táctiles</sub>
 </p>
 
+> Evidencia de mis pruebas cerradas de Google Play: [google-play/README.md](google-play/README.md).
+
 ## Politécnico Open World (POW)
 
 Juego de exploración 2D *top-down* para Android e iOS (Kotlin Multiplatform) con mapas de OpenStreetMap e interiores propios, del repositorio del profesor. Mi aportación fueron siete mejoras con prueba de regresión y evidencia QA (PR #204–#210, todos fusionados): persistencia de ajustes, acotado de la escala de controles y pruebas unitarias de reglas de tráfico, interiores, controles y rendimiento.
