@@ -1141,6 +1141,7 @@ Aportación a la Noche 2, con evidencia del Intruso en cámaras y su desenlace.
 
 <p align="center">
   <a href="https://github.com/TheMike54"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20TheMike54&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de TheMike54" loading="lazy"></a>
+  <a href="proyectos/TheMike54/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20de%20TheMike54&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio de TheMike54" loading="lazy"></a>
 </p>
 
 ### El Paso Final
@@ -1679,6 +1680,88 @@ Revisó y probó en su celular las mejoras de notas y recordatorios del equipo, 
 <p align="center">
   <a href="https://github.com/jesusGoliat/Agenda_AI/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
   <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>LuisRan</b> · NextHelp · Politécnico Open World (POW)</summary>
+
+<p align="center">
+  <a href="https://github.com/LuisRan"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/LuisRan/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### NextHelp
+
+Asistente Android para preguntas de reuniones (respuestas de demostración sin Internet, dictado por voz y API opcional) con un minijuego arcade lateral, «Cacería nocturna». Proyecto individual de idea propia: diseñó, programó y publicó la app en la prueba cerrada de Google Play (versiones 0.1.0 y 0.2.0), con CI y 13 archivos de pruebas JUnit.
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin&amp;color=7F52FF&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin" loading="lazy">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Android&amp;color=3DDC84&amp;style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android" loading="lazy">
+</p>
+
+<p align="center">
+  <a href="proyectos/LuisRan/nexthelp/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/LuisRan/NextHelp"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+  <a href="proyectos/LuisRan/google-play/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Pruebas%20cerradas%20de%20Google%20Play&amp;color=1F4E79&amp;style=for-the-badge&amp;logo=googleplay&amp;logoColor=white" alt="Pruebas cerradas de Google Play" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="proyectos/LuisRan/nexthelp/docs/video/nexthelp-lanzamiento.mp4"><img src="proyectos/LuisRan/nexthelp/docs/img/miniatura-video.jpg" width="480" alt="Miniatura del video de NextHelp" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/LuisRan/nexthelp/docs/img/captura-1-inicio.png"><img src="proyectos/LuisRan/nexthelp/docs/img/captura-1-inicio.png" width="244" alt="Pantalla de inicio" loading="lazy"></a>
+  <a href="proyectos/LuisRan/nexthelp/docs/img/captura-2-asistente.png"><img src="proyectos/LuisRan/nexthelp/docs/img/captura-2-asistente.png" width="244" alt="Respuesta del asistente" loading="lazy"></a><br>
+  <sub>Inicio con las dos funciones · Respuesta del asistente con su fuente</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/LuisRan/nexthelp/docs/img/captura-3-arcade.png"><img src="proyectos/LuisRan/nexthelp/docs/img/captura-3-arcade.png" width="720" alt="Partida de Cacería nocturna" loading="lazy"></a><br>
+  <sub>Cacería nocturna: héroe, enemigo, vidas, nivel y controles táctiles</sub>
+</p>
+
+### Politécnico Open World (POW)
+
+Siete mejoras con prueba de regresión y evidencia QA (PR #204–#210, todos fusionados): persistencia de ajustes, escala de controles acotada y pruebas unitarias de tráfico, interiores, controles y rendimiento.
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=&amp;message=Kotlin%20Multiplatform&amp;color=653FBC&amp;style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin Multiplatform" loading="lazy">
+</p>
+
+<p align="center">
+  <a href="proyectos/LuisRan/pow/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/204"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23204&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #204" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/205"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23205&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #205" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/206"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23206&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #206" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/207"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23207&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #207" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/208"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23208&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #208" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/209"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23209&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #209" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/210"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23210&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #210" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="proyectos/LuisRan/pow/docs/video/pow-aportaciones.mp4"><img src="proyectos/LuisRan/pow/docs/img/miniatura-video.jpg" width="480" alt="Miniatura del video de POW" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/LuisRan/pow/docs/img/captura-1-antes-pr204.png"><img src="proyectos/LuisRan/pow/docs/img/captura-1-antes-pr204.png" width="244" alt="Ajustes antes del PR 204" loading="lazy"></a>
+  <a href="proyectos/LuisRan/pow/docs/img/captura-2-despues-pr204.png"><img src="proyectos/LuisRan/pow/docs/img/captura-2-despues-pr204.png" width="244" alt="Ajustes después del PR 204" loading="lazy"></a>
+  <a href="proyectos/LuisRan/pow/docs/img/captura-3-controles-pr205.png"><img src="proyectos/LuisRan/pow/docs/img/captura-3-controles-pr205.png" width="244" alt="Ajustes de controles del PR 205" loading="lazy"></a><br>
+  <sub>PR #204 antes: los ajustes vuelven a fábrica · PR #204 después: los ajustes se conservan · PR #205: tamaño de controles acotado</sub>
 </p>
 
 </details>
