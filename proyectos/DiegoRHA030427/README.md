@@ -73,5 +73,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%237&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #7" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/31"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2331&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #31" loading="lazy"></a>
 </p>
