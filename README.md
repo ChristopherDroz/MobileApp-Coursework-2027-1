@@ -1134,6 +1134,13 @@ Team game with the Las Raíces level, amulets, and a Google Play beta listing.
   <a href="https://github.com/TheMike54/el-paso-final"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
 </p>
 
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/_bED3wR-ohg"><img src="https://i.ytimg.com/vi/_bED3wR-ohg/hqdefault.jpg" width="480" alt="El Paso Final video thumbnail" loading="lazy"></a><br>
+  <a href="https://youtu.be/_bED3wR-ohg"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Watch%20demo%20video&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Watch demo video" loading="lazy"></a>
+</p>
+
 **Screenshots**
 
 <p align="center">
@@ -1147,8 +1154,8 @@ Team game with the Las Raíces level, amulets, and a Google Play beta listing.
 </p>
 
 <p align="center">
-  <a href="proyectos/VictorMoreno-Code/el-paso-final/docs/img/04_amuletos_7_iconos.png"><img src="proyectos/VictorMoreno-Code/el-paso-final/docs/img/04_amuletos_7_iconos.png" width="720" alt="Amulet designs" loading="lazy"></a><br>
-  <sub>Amulet designs</sub>
+  <a href="proyectos/VictorMoreno-Code/el-paso-final/docs/img/09_ataque_katana.jpg"><img src="proyectos/VictorMoreno-Code/el-paso-final/docs/img/09_ataque_katana.jpg" width="720" alt="Katana attack with the touch controls" loading="lazy"></a><br>
+  <sub>Katana attack with the touch controls</sub>
 </p>
 
 ### Five Nights at ESCOM
@@ -1159,6 +1166,13 @@ Team contributions to the monitor, the Operator, and nighttime calls.
   <a href="proyectos/VictorMoreno-Code/five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
   <a href="proyectos/IanRey692/five-nights-at-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=IanRey692%E2%80%99s%20project%20page&amp;color=6C498D&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="IanRey692’s project page" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/Five-Nights-at-ESCOM"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://youtu.be/_oYe8SPoapE"><img src="https://i.ytimg.com/vi/_oYe8SPoapE/hqdefault.jpg" width="480" alt="Five Nights at ESCOM video thumbnail" loading="lazy"></a><br>
+  <a href="https://youtu.be/_oYe8SPoapE"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Watch%20demo%20video&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="▶ Watch demo video" loading="lazy"></a>
 </p>
 
 **Screenshots**

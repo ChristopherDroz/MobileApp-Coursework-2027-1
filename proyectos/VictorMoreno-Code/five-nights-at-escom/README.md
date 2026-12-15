@@ -5,6 +5,7 @@
 **Equipo:** [@TheMike54](https://github.com/TheMike54) · [@VictorMoreno-Code](https://github.com/VictorMoreno-Code) · [@IanRey692](https://github.com/IanRey692)
 **Tecnología:** GameMaker LTS (GML) · Windows y Android `arm64`
 **Origen:** [gabrielhuav/Five-Nights-at-ESCOM](https://github.com/gabrielhuav/Five-Nights-at-ESCOM) (fork del curso). PR integrados: [#6](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6) ([`ae1037c`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/ae1037c)), [#12](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12) ([`015dedd`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/015dedd)) y [#11](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/11) ([`5f0afd3`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/5f0afd3))
+**Video:** [https://youtu.be/_oYe8SPoapE](https://youtu.be/_oYe8SPoapE)
 **Documentación de IA:** [README for IAS](docs/README-for-IAS.md)
 
 ## Español
