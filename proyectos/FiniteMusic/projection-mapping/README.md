@@ -436,8 +436,8 @@ and does not represent a commercial release.
 ### 01 · Authentication
 
 <p align="center">
-       alt="User authentication" width="300">
-       alt="User registration" width="300">
+  <img src="docs/img/1.1-authentication.png" alt="User authentication" width="300" loading="lazy">
+  <img src="docs/img/1.2-authentication.png" alt="User registration" width="300" loading="lazy">
 </p>
 
 **Autenticación de usuarios / User authentication.**

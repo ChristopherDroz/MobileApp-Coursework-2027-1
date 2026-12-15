@@ -1127,7 +1127,7 @@ Aportación a la Noche 2, con evidencia del Intruso en cámaras y su desenlace.
 </details>
 
 <details>
-<summary><b>Equipo El Paso Final</b> · El Paso Final · Five Nights at ESCOM</summary>
+<summary><b>Equipo El Paso Final</b> · El Paso Final · Five Nights at ESCOM · Politécnico Open World (POW)</summary>
 
 <p align="center">
   <a href="https://github.com/IanRey692"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20IanRey692&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de IanRey692" loading="lazy"></a>
@@ -1211,6 +1211,39 @@ Aportaciones del equipo al monitor, a la Operadora y a las llamadas durante la n
   <a href="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg"><img src="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg" width="720" alt="Llamada perdida en el teléfono" loading="lazy"></a><br>
   <sub>Llamada perdida en el teléfono</sub>
 </p>
+
+### Politécnico Open World (POW)
+
+Aportaciones del equipo al modo Titulación por Combate: sirena de los policías (TheMike54), voz de reacción al conectar un especial (VictorMoreno-Code) y el escenario Planetario IPN (IanRey692).
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/145"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23145&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #145" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/154"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23154&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #154" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/146"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23146&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #146" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/01_sirena_policia.jpg"><img src="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/01_sirena_policia.jpg" width="720" alt="Especial de la policía con el subtítulo de la sirena (PR #145)" loading="lazy"></a><br>
+  <sub>Especial de la policía con el subtítulo de la sirena (PR #145)</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/02_reaccion_especial.jpg"><img src="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/02_reaccion_especial.jpg" width="720" alt="Un especial conecta y suena la voz de reacción (PR #154)" loading="lazy"></a><br>
+  <sub>Un especial conecta y suena la voz de reacción (PR #154)</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/03_planetario_dia.jpg"><img src="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/03_planetario_dia.jpg" width="720" alt="Pelea en el Planetario IPN, variante de día (PR #146)" loading="lazy"></a><br>
+  <sub>Pelea en el Planetario IPN, variante de día (PR #146)</sub>
+</p>
+
 
 <p align="center">
   <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/14"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2314&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #14" loading="lazy"></a>

@@ -97,6 +97,22 @@ Equipo: [@TheMike54](https://github.com/TheMike54) · [@VictorMoreno-Code](https
   <sub>Al tocar la palanca, la luz pasa a verde y los rayos del láser aparecen detrás de la puerta</sub>
 </p>
 
+## Politécnico Open World
+
+**ES.** Aportación del equipo al modo Titulación por Combate del juego del curso (Kotlin Multiplatform, Android). **Mi aportación:** sonido propio de sirena e impacto para el especial de los policías, con subtítulo según el idioma (PR #145).
+
+**EN.** Team contribution to the course game's Titulación por Combate fighting mode (Kotlin Multiplatform, Android). **My contribution:** a dedicated siren and impact sound for the police fighters' special, with a subtitle in the device language (PR #145).
+
+<p align="center">
+  <a href="../VictorMoreno-Code/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20equipo&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del equipo" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/145"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23145&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #145" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="../VictorMoreno-Code/politecnico-open-world/docs/img/01_sirena_policia.jpg"><img src="../VictorMoreno-Code/politecnico-open-world/docs/img/01_sirena_policia.jpg" width="720" alt="Especial de la policía con la sirena" loading="lazy"></a><br>
+  <sub>Especial de la policía con el subtítulo de la sirena</sub>
+</p>
+
 ## Pruebas cerradas · Closed tests
 
 Defensa ESCOM, Salones IPN y Gatos vs. Fantasmas: qué probé y mis observaciones de cada una. What I tested in each app and my feedback.

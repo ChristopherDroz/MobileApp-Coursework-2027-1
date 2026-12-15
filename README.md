@@ -1127,7 +1127,7 @@ Night 2 contribution showing the Intruder on cameras and the resulting gameplay 
 </details>
 
 <details>
-<summary><b>Equipo El Paso Final</b> · El Paso Final · Five Nights at ESCOM</summary>
+<summary><b>Equipo El Paso Final</b> · El Paso Final · Five Nights at ESCOM · Politécnico Open World (POW)</summary>
 
 <p align="center">
   <a href="https://github.com/IanRey692"><img src="https://img.shields.io/static/v1?label=&amp;message=GitHub%20profile%20for%20IanRey692&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile for IanRey692" loading="lazy"></a>
@@ -1211,6 +1211,39 @@ Team contributions to the monitor, the Operator, and nighttime calls.
   <a href="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg"><img src="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg" width="720" alt="Missed phone call" loading="lazy"></a><br>
   <sub>Missed phone call</sub>
 </p>
+
+### Politécnico Open World (POW)
+
+Team contributions to the Titulación por Combate fighting mode: police siren (TheMike54), special-hit reaction voice (VictorMoreno-Code) and the Planetario IPN stage (IanRey692).
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/145"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23145&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #145" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/154"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23154&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #154" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/146"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23146&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #146" loading="lazy"></a>
+</p>
+
+**Screenshots**
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/01_sirena_policia.jpg"><img src="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/01_sirena_policia.jpg" width="720" alt="Police special with the siren subtitle (PR #145)" loading="lazy"></a><br>
+  <sub>Police special with the siren subtitle (PR #145)</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/02_reaccion_especial.jpg"><img src="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/02_reaccion_especial.jpg" width="720" alt="A special lands and the reaction voice plays (PR #154)" loading="lazy"></a><br>
+  <sub>A special lands and the reaction voice plays (PR #154)</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/03_planetario_dia.jpg"><img src="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/03_planetario_dia.jpg" width="720" alt="Fight on the Planetario IPN stage, day variant (PR #146)" loading="lazy"></a><br>
+  <sub>Fight on the Planetario IPN stage, day variant (PR #146)</sub>
+</p>
+
 
 <p align="center">
   <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/14"><img src="https://img.shields.io/static/v1?label=&amp;message=Submission%20%2314&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Submission #14" loading="lazy"></a>

@@ -1,6 +1,6 @@
 # Politécnico Open World
 
-![Especial de la policía con el subtítulo de la sirena](docs/img/01_sirena_policia.jpg)
+<p align="center"><a href="docs/img/01_sirena_policia.jpg"><img src="docs/img/01_sirena_policia.jpg" width="720" alt="Especial de la policía con el subtítulo de la sirena" loading="lazy"></a></p>
 
 **Equipo:** [@TheMike54](https://github.com/TheMike54) · [@VictorMoreno-Code](https://github.com/VictorMoreno-Code) · [@IanRey692](https://github.com/IanRey692)
 **Tecnología:** Kotlin Multiplatform · Android
@@ -51,10 +51,10 @@ Usó Claude Code (Anthropic) para entender el código del juego y para generar e
 
 La captura de arriba muestra el especial de la policía con el subtítulo `SIREN` (PR #145).
 
-![Un especial conecta en una pelea](docs/img/02_reaccion_especial.jpg)
+<p align="center"><a href="docs/img/02_reaccion_especial.jpg"><img src="docs/img/02_reaccion_especial.jpg" width="720" alt="Un especial conecta en una pelea" loading="lazy"></a></p>
 
 Un especial conecta durante la revisión del PR #154; en ese momento suena la voz de reacción.
 
-![Pelea en el escenario Planetario IPN](docs/img/03_planetario_dia.jpg)
+<p align="center"><a href="docs/img/03_planetario_dia.jpg"><img src="docs/img/03_planetario_dia.jpg" width="720" alt="Pelea en el escenario Planetario IPN" loading="lazy"></a></p>
 
 Pelea en la variante de día del Planetario IPN (PR #146).

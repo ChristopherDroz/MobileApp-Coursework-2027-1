@@ -95,6 +95,41 @@ Equipo El Paso Final · IanRey692 · VictorMoreno-Code · TheMike54
   <sub>El teléfono del escritorio con una llamada perdida</sub>
 </p>
 
+## Politécnico Open World
+
+**ES.** Juego de exploración 2D del curso (Kotlin Multiplatform, Android). El equipo aportó tres cambios integrados al modo Titulación por Combate. **Mi aportación:** la voz de reacción cuando un ataque especial conecta sin ser bloqueado, con espera de 3 segundos y 7 pruebas unitarias (PR #154); además revisé el PR #145.
+
+**EN.** The course's 2D exploration game (Kotlin Multiplatform, Android). The team contributed three merged changes to the Titulación por Combate fighting mode. **My contribution:** the reaction voice when a special attack lands unblocked, with a 3-second cooldown and 7 unit tests (PR #154); I also reviewed PR #145.
+
+<p align="center">
+  <a href="politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/145"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23145&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #145" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/154"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23154&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #154" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/146"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23146&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #146" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="politecnico-open-world/docs/img/01_sirena_policia.jpg"><img src="politecnico-open-world/docs/img/01_sirena_policia.jpg" width="720" alt="Especial de la policía con el subtítulo de la sirena (PR #145)" loading="lazy"></a><br>
+  <sub>Especial de la policía con el subtítulo de la sirena (PR #145)</sub>
+</p>
+
+<p align="center">
+  <a href="politecnico-open-world/docs/img/02_reaccion_especial.jpg"><img src="politecnico-open-world/docs/img/02_reaccion_especial.jpg" width="720" alt="Un especial conecta y suena la voz de reacción (PR #154)" loading="lazy"></a><br>
+  <sub>Un especial conecta y suena la voz de reacción (PR #154)</sub>
+</p>
+
+<p align="center">
+  <a href="politecnico-open-world/docs/img/03_planetario_dia.jpg"><img src="politecnico-open-world/docs/img/03_planetario_dia.jpg" width="720" alt="Pelea en el Planetario IPN, variante de día (PR #146)" loading="lazy"></a><br>
+  <sub>Pelea en el Planetario IPN, variante de día (PR #146)</sub>
+</p>
+
+
 <p align="center">
   <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/14"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2314&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #14" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/21"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2321&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #21" loading="lazy"></a>

@@ -65,6 +65,22 @@ Equipo El Paso Final · IanRey692 · VictorMoreno-Code · TheMike54
   <sub>Llamada perdida en el teléfono</sub>
 </p>
 
+## Politécnico Open World
+
+**ES.** Aportación del equipo al modo Titulación por Combate del juego del curso (Kotlin Multiplatform, Android). **Mi aportación:** el escenario Planetario IPN con tres variantes: día, noche y noche 2 (PR #146).
+
+**EN.** Team contribution to the course game's Titulación por Combate fighting mode (Kotlin Multiplatform, Android). **My contribution:** the Planetario IPN stage with three variants: day, night and night 2 (PR #146).
+
+<p align="center">
+  <a href="../VictorMoreno-Code/politecnico-open-world/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20equipo&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del equipo" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/146"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23146&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #146" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="../VictorMoreno-Code/politecnico-open-world/docs/img/03_planetario_dia.jpg"><img src="../VictorMoreno-Code/politecnico-open-world/docs/img/03_planetario_dia.jpg" width="720" alt="Escenario Planetario IPN, variante de día" loading="lazy"></a><br>
+  <sub>Escenario Planetario IPN, variante de día</sub>
+</p>
+
 <p align="center">
   <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/14"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2314&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #14" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/21"><img src="https://img.shields.io/static/v1?label=&amp;message=Entrega%20%2321&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="Entrega #21" loading="lazy"></a>
