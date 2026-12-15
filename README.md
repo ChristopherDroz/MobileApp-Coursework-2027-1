@@ -870,6 +870,87 @@ Contributions to the campus-management simulator: non-negative balance rule, IPN
 </details>
 
 <details>
+<summary><b>DiegoRHA030427</b> · Defensa ESCOM · EduTycoon</summary>
+
+<p align="center">
+  <a href="https://github.com/DiegoRHA030427"><img src="https://img.shields.io/static/v1?label=&amp;message=GitHub%20profile&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" loading="lazy"></a>
+  <a href="proyectos/DiegoRHA030427/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=View%20portfolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View portfolio" loading="lazy"></a>
+</p>
+
+### Defensa ESCOM
+
+Tower-defense game updates covering defenders and the energy economy, the final boss and final art, the 2.0 foundations (campaign data, save v2, audio buses), and the IPN stages with audio.
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/defensa-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/2"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%232&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/6"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%236&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #6" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/12"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2312&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #12" loading="lazy"></a>
+</p>
+
+**Screenshots**
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.1-home.png"><img src="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.1-home.png" width="720" alt="Home screen" loading="lazy"></a><br>
+  <sub>Home screen</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.4-combat.png"><img src="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.4-combat.png" width="720" alt="Lane combat" loading="lazy"></a><br>
+  <sub>Lane combat</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.6-boss-phase2.png"><img src="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.6-boss-phase2.png" width="720" alt="Boss phase two" loading="lazy"></a><br>
+  <sub>Boss phase two</sub>
+</p>
+
+### EduTycoon
+
+Contributions to the campus-management simulator: non-negative balance rule, IPN campus decorations, popularity/welfare mechanics, and the Ing. Cárdenas advisor.
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/edu-tycoon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/11"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2311&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #11" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/c22e2dc0-0a20-489c-9561-c6d17210cd0b"><img src="proyectos/DiegoRHA030427/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="480" alt="Watch the Delivery 2 video" loading="lazy"></a><br>
+  <a href="https://github.com/user-attachments/assets/c22e2dc0-0a20-489c-9561-c6d17210cd0b"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Watch%20the%20Delivery%202%20video&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Watch the Delivery 2 video" loading="lazy"></a>
+</p>
+
+**Screenshots**
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/edu-tycoon/docs/img/01_entrega1_ejecucion.png"><img src="proyectos/DiegoRHA030427/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="720" alt="Delivery 1 run" loading="lazy"></a><br>
+  <sub>Delivery 1 run</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png"><img src="proyectos/DiegoRHA030427/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png" width="720" alt="Balance check" loading="lazy"></a><br>
+  <sub>Balance check</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png"><img src="proyectos/DiegoRHA030427/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png" width="720" alt="Zero-funds event" loading="lazy"></a><br>
+  <sub>Zero-funds event</sub>
+</p>
+
+</details>
+
+<details>
 <summary><b>DiegxMG</b> · Gatos vs. Fantasmas · Freedom Knight · Politécnico Open World (POW)</summary>
 
 <p align="center">

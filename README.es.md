@@ -870,6 +870,87 @@ Aportaciones al simulador de gestión universitaria: regla de saldo no negativo,
 </details>
 
 <details>
+<summary><b>DiegoRHA030427</b> · Defensa ESCOM · EduTycoon</summary>
+
+<p align="center">
+  <a href="https://github.com/DiegoRHA030427"><img src="https://img.shields.io/static/v1?label=&amp;message=Perfil%20de%20GitHub&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" loading="lazy"></a>
+  <a href="proyectos/DiegoRHA030427/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ver%20portafolio&amp;color=0B7065&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver portafolio" loading="lazy"></a>
+</p>
+
+### Defensa ESCOM
+
+Mejoras al juego de defensa: defensores y economía de energía, jefe final y arte final, cimientos 2.0 (datos de campaña, guardado v2, buses de audio) y escenarios del IPN con audio.
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/defensa-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/2"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%232&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/6"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%236&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #6" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
+  <a href="https://github.com/Julio-Olascoaga/defensa-escom/pull/12"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2312&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #12" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.1-home.png"><img src="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.1-home.png" width="720" alt="Pantalla de inicio" loading="lazy"></a><br>
+  <sub>Pantalla de inicio</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.4-combat.png"><img src="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.4-combat.png" width="720" alt="Combate por carriles" loading="lazy"></a><br>
+  <sub>Combate por carriles</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.6-boss-phase2.png"><img src="proyectos/DiegoRHA030427/defensa-escom/docs/img/v1.6-boss-phase2.png" width="720" alt="Segunda fase del jefe" loading="lazy"></a><br>
+  <sub>Segunda fase del jefe</sub>
+</p>
+
+### EduTycoon
+
+Aportaciones al simulador de gestión universitaria: regla de saldo no negativo, decoraciones del campus IPN, mecánicas de popularidad/bienestar y el asesor Ing. Cárdenas.
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/edu-tycoon/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Ficha%20del%20proyecto&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ficha del proyecto" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon"><img src="https://img.shields.io/static/v1?label=&amp;message=Repositorio&amp;color=0D766E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositorio" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/11"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2311&amp;color=6543A8&amp;style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #11" loading="lazy"></a>
+</p>
+
+**Video**
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/c22e2dc0-0a20-489c-9561-c6d17210cd0b"><img src="proyectos/DiegoRHA030427/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="480" alt="Ver video de la entrega 2" loading="lazy"></a><br>
+  <a href="https://github.com/user-attachments/assets/c22e2dc0-0a20-489c-9561-c6d17210cd0b"><img src="https://img.shields.io/static/v1?label=&amp;message=%E2%96%B6%20Ver%20video%20de%20la%20entrega%202&amp;color=215E9E&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="▶ Ver video de la entrega 2" loading="lazy"></a>
+</p>
+
+**Capturas**
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/edu-tycoon/docs/img/01_entrega1_ejecucion.png"><img src="proyectos/DiegoRHA030427/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="720" alt="Ejecución de la entrega 1" loading="lazy"></a><br>
+  <sub>Ejecución de la entrega 1</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png"><img src="proyectos/DiegoRHA030427/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png" width="720" alt="Validación de saldo" loading="lazy"></a><br>
+  <sub>Validación de saldo</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/DiegoRHA030427/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png"><img src="proyectos/DiegoRHA030427/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png" width="720" alt="Evento de fondos en cero" loading="lazy"></a><br>
+  <sub>Evento de fondos en cero</sub>
+</p>
+
+</details>
+
+<details>
 <summary><b>DiegxMG</b> · Gatos vs. Fantasmas · Freedom Knight · Politécnico Open World (POW)</summary>
 
 <p align="center">
