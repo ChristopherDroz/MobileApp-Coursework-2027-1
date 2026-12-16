@@ -2,6 +2,7 @@
 
 **Proyecto de equipo:** [gabrielhuav/PolitecnicoOpenWorld](https://github.com/gabrielhuav/PolitecnicoOpenWorld) · Android / Kotlin Multiplatform
 **Aportación:** individual (Gustavo Linares Villegas, [@GusLV12](https://github.com/GusLV12))
+**Fork del equipo:** [NagaPams/PolitecnicoOpenWorld](https://github.com/NagaPams/PolitecnicoOpenWorld), donde se desarrolló la aportación
 **PR:** [#185 — fix(map): add unified sandbox collision resolver](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/185) · fusionado el 07/11/2026
 
 ## Español
