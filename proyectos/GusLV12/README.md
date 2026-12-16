@@ -7,6 +7,8 @@
 
 ## Politécnico Open World (POW)
 
+**Autor / Author:** Gustavo Linares Villegas ([@GusLV12](https://github.com/GusLV12))
+
 **ES.** Unificación de las reglas de colisión del mundo abierto para el jugador, los vehículos, el tráfico y las patrullas.
 
 **EN.** Unified the Open World collision rules for the player, vehicles, traffic, and patrols.
